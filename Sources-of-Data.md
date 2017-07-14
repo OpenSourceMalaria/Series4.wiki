@@ -8,13 +8,17 @@
 [Visualisation of OSM molecules on Cheminfo](http://www.cheminfo.org/flavor/malaria/Display_data.html). The data may be visualized with
 [Vortex](http://www.macinchem.org/reviews/vortex/tut26/scripting_vortex26.php). The Series 4 SDF can be generated on Cheminfo - [here](http://malaria.ourexperiment.org/data/files/17162/malaria-2016-05-18.sdf) is a downloadable version from May 2016.
 
-'''Lab Notebooks'''
+# **Lab Notebooks**
 
-[http://malaria.ourexperiment.org/triazolopyrazine_se The principal Labtrove ELN]<br>
-[https://au-mynotebook.labarchives.com/share/Edwin%2520Tse/MTYzLjh8MTUwOS8xMjYvVHJlZU5vZGUvMjUxNDEwNDEwOHw0MTUuOA== Ed Tse's Labarchives ELN]<br>
-[http://tinyurl.com/OSM-Jasper Jasper Tyler's Lab Notebook]<br>
-[https://mynotebook.labarchives.com/share/MCPHS%2520MedChem/MzUxLjB8MzY3Ny8yNzAvVHJlZU5vZGUvNDA0ODg3Njc4OHw4OTEuMA== Chase Smith's Labarchives ELN]<br>
-[http://malaria.ourexperiment.org/data/files/7384/FINAL%20REPORT%20MMV670652.doc Old document from CRO describing synthetic chemistry of some members of series]<br>
+[The principal Labtrove ELN](http://malaria.ourexperiment.org/triazolopyrazine_se)<br>
+
+[Ed Tse's Labarchives ELN](https://au-mynotebook.labarchives.com/share/Edwin%2520Tse/MTYzLjh8MTUwOS8xMjYvVHJlZU5vZGUvMjUxNDEwNDEwOHw0MTUuOA==)<br>
+
+[Jasper Tyler's Lab Notebook](https://au-mynotebook.labarchives.com/share/Jasper%2520Tyler%2520OSM%2520Project/MC4wfDI1NDI0LzAvVHJlZU5vZGUvMTUwOTcxNjE4OXwwLjA=)<br>
+
+[Chase Smith's Labarchives ELN](https://mynotebook.labarchives.com/share/MCPHS%2520MedChem/MzUxLjB8MzY3Ny8yNzAvVHJlZU5vZGUvNDA0ODg3Njc4OHw4OTEuMA==)<br>
+
+[Old document from CRO describing synthetic chemistry of some members of series](http://malaria.ourexperiment.org/data/files/7384/FINAL%20REPORT%20MMV670652.doc)<br>
 
 '''Papers'''
 
