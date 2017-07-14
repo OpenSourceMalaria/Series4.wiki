@@ -1,6 +1,7 @@
 # **Resources**
 
 **Molecules and How to Visualize Them**
+
 <br>
 [OSIRIS DataWarrior](http://www.openmolecules.org/datawarrior/download.html) <br>
 
@@ -9,9 +10,7 @@
 [Sister sheet that explains column headings (i.e. assays used)](https://docs.google.com/spreadsheets/d/1CyF9O1zu46I-l2eRgRtMK8oBZRJV2um0482j17aVIC4/edit#gid=0).<br>
 
 [Visualisation of OSM molecules on Cheminfo](http://www.cheminfo.org/flavor/malaria/Display_data.html). The data may be visualized with
-[Vortex](http://www.macinchem.org/reviews/vortex/tut26/scripting_vortex26.php). The Series 4 SDF can be generated on Cheminfo - 
-
-[here](http://malaria.ourexperiment.org/data/files/17162/malaria-2016-05-18.sdf) is a downloadable version from May 2016.
+[Vortex](http://www.macinchem.org/reviews/vortex/tut26/scripting_vortex26.php). The Series 4 SDF can be generated on Cheminfo - [here](http://malaria.ourexperiment.org/data/files/17162/malaria-2016-05-18.sdf) is a downloadable version from May 2016.
 
 '''Lab Notebooks'''
 
