@@ -16,10 +16,10 @@
 [Chase Smith's Labarchives ELN](https://mynotebook.labarchives.com/share/MCPHS%2520MedChem/MzUxLjB8MzY3Ny8yNzAvVHJlZU5vZGUvNDA0ODg3Njc4OHw4OTEuMA==)<br>
 [Old document from CRO describing synthetic chemistry of some members of series](http://malaria.ourexperiment.org/data/files/7384/FINAL%20REPORT%20MMV670652.doc)<br>
 
-'''Papers'''
+# **Papers**
 
-First paper based on this series is [https://github.com/OpenSourceMalaria/OSMSeries4Paper1 being written up here].
-[http://www.nature.com/nrd/journal/v15/n10/full/nrd.2016.154.html Relevant 2016 review from MMV]. [https://malariajournal.biomedcentral.com/articles/10.1186/s12936-016-1675-x 2017 New developments in anti-malarial target candidate and product profiles]
+First paper based on this series is [being written up here](https://github.com/OpenSourceMalaria/OSMSeries4Paper1).
+[Relevant 2016 review from MMV](http://www.nature.com/nrd/journal/v15/n10/full/nrd.2016.154.html). [ 2017 New developments in anti-malarial target candidate and product profiles](https://malariajournal.biomedcentral.com/articles/10.1186/s12936-016-1675-x)
 
 '''How To Join In'''
 
