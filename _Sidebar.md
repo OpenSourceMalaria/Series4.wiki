@@ -1,7 +1,7 @@
 ### Background
 [[What is OSM Series 4?]]
 
-[[History of Series 4]]
+[[Aims, Concerns and Current Interest in Series 4]]
 
 [[Sources of Data]]
 
