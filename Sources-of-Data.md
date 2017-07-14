@@ -26,18 +26,18 @@ First paper based on this series is [being written up here](https://github.com/O
 [The To Do List](https://github.com/OpenSourceMalaria/OSM_To_Do_List/labels/Series%204)<br>
 How to involve yourself in OSM is described in the [Landing Page](http://opensourcemalaria.org/) under "Join the Team".
 
-'''Document Archive'''
+# **Document Archive**
 
-[http://malaria.ourexperiment.org/uri/404# Initial briefing document on the series written for MMV] and a [http://malaria.ourexperiment.org/uri/406 PDF summary of pharmacokinetics and efficacy]; largely folded into the page below. (A minor error in the briefing document referring to the amides has been [http://malaria.ourexperiment.org/uri/42d clarified].) 
+[Initial briefing document on the series written for MMV](http://malaria.ourexperiment.org/osdd_malaria_shared/7949/post.html#) and a [PDF summary of pharmacokinetics and efficacy](http://malaria.ourexperiment.org/biological_data/7960/post.html); largely folded into the page below. (A minor error in the briefing document referring to the amides has been [clarified](http://malaria.ourexperiment.org/triazolopyrazine_se/8079/post.html).) 
 
-[http://malaria.ourexperiment.org/biological_data/10041 PDF of the Compounds Originally Inherited from MMV] including structures and potencies ([http://malaria.ourexperiment.org/osdd_malaria_shared/8106/MMV_triazolopyrazine_data.html
+[PDF of the Compounds Originally Inherited from MMV](http://malaria.ourexperiment.org/biological_data/10041) including structures and potencies ([http://malaria.ourexperiment.org/osdd_malaria_shared/8106/MMV_triazolopyrazine_data.html](http://malaria.ourexperiment.org/osdd_malaria_shared/8106/MMV_triazolopyrazine_data.html)
 older version of this file])
 
-[http://malaria.ourexperiment.org/osdd_malaria_shared/8292/Collected_Amides_in_the_TP_Series_Triazolopyrazines_Series_4.html Old Summary of Data on Amides in the Series]<br>
+[Old Summary of Data on Amides in the Series](http://malaria.ourexperiment.org/osdd_malaria_shared/8292/Collected_Amides_in_the_TP_Series_Triazolopyrazines_Series_4.html)<br>
 
-[http://malaria.ourexperiment.org/osdd_malaria_shared/8585 ELN post containing many of the raw Chemdraw and picture files for this wiki page] - if you generate new pictures, add to the ELN page. This resource needs porting to Github.
+[ELN post containing many of the raw Chemdraw and picture files for this wiki page](http://malaria.ourexperiment.org/osdd_malaria_shared/8585) - if you generate new pictures, add to the ELN page. This resource needs porting to Github.
 
-Project Reports: [http://malaria.ourexperiment.org/osdd_malaria_shared/11335 Devon Scott and Eduvie Omene, University of Edinburgh], [https://figshare.com/articles/Developments_of_Routes_to_Access_and_Functionalise_1_2_4_Triazolo_4_3_a_pyrazine_Amides_as_New_Antimalarials/1301073/1 Tom MacDonald, The University of Sydney].
+Project Reports: [Devon Scott and Eduvie Omene, University of Edinburgh](http://malaria.ourexperiment.org/osdd_malaria_shared/11335), [ Tom MacDonald, The University of Sydney](https://figshare.com/articles/Developments_of_Routes_to_Access_and_Functionalise_1_2_4_Triazolo_4_3_a_pyrazine_Amides_as_New_Antimalarials/1301073/1).
 
 '''Online Meetings'''
 
