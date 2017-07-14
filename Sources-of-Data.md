@@ -8,7 +8,7 @@
 [Visualisation of OSM molecules on Cheminfo](http://www.cheminfo.org/flavor/malaria/Display_data.html). The data may be visualized with
 [Vortex](http://www.macinchem.org/reviews/vortex/tut26/scripting_vortex26.php). The Series 4 SDF can be generated on Cheminfo - [here](http://malaria.ourexperiment.org/data/files/17162/malaria-2016-05-18.sdf) is a downloadable version from May 2016.
 
-**Lab Notebooks**
+## **Lab Notebooks**
 
 [The principal Labtrove ELN](http://malaria.ourexperiment.org/triazolopyrazine_se)<br>
 [Ed Tse's Labarchives ELN](https://au-mynotebook.labarchives.com/share/Edwin%2520Tse/MTYzLjh8MTUwOS8xMjYvVHJlZU5vZGUvMjUxNDEwNDEwOHw0MTUuOA==)<br>
@@ -16,17 +16,17 @@
 [Chase Smith's Labarchives ELN](https://mynotebook.labarchives.com/share/MCPHS%2520MedChem/MzUxLjB8MzY3Ny8yNzAvVHJlZU5vZGUvNDA0ODg3Njc4OHw4OTEuMA==)<br>
 [Old document from CRO describing synthetic chemistry of some members of series](http://malaria.ourexperiment.org/data/files/7384/FINAL%20REPORT%20MMV670652.doc)<br>
 
-**Papers**
+## **Papers**
 
 First paper based on this series is [being written up here](https://github.com/OpenSourceMalaria/OSMSeries4Paper1).
 [Relevant 2016 review from MMV](http://www.nature.com/nrd/journal/v15/n10/full/nrd.2016.154.html). [ 2017 New developments in anti-malarial target candidate and product profiles](https://malariajournal.biomedcentral.com/articles/10.1186/s12936-016-1675-x)
 
-**How To Join In**
+## **How To Join In**
 
 [The To Do List](https://github.com/OpenSourceMalaria/OSM_To_Do_List/labels/Series%204)<br>
 How to involve yourself in OSM is described in the [Landing Page](http://opensourcemalaria.org/) under "Join the Team".
 
-**Document Archive**
+## **Document Archive**
 
 [Initial briefing document on the series written for MMV](http://malaria.ourexperiment.org/osdd_malaria_shared/7949/post.html#) and a [PDF summary of pharmacokinetics and efficacy](http://malaria.ourexperiment.org/biological_data/7960/post.html); largely folded into the page below. (A minor error in the briefing document referring to the amides has been [clarified](http://malaria.ourexperiment.org/triazolopyrazine_se/8079/post.html).) 
 
@@ -39,7 +39,7 @@ older version of this file])
 
 Project Reports: [Devon Scott and Eduvie Omene, University of Edinburgh](http://malaria.ourexperiment.org/osdd_malaria_shared/11335), [ Tom MacDonald, The University of Sydney](https://figshare.com/articles/Developments_of_Routes_to_Access_and_Functionalise_1_2_4_Triazolo_4_3_a_pyrazine_Amides_as_New_Antimalarials/1301073/1).
 
-**Online Meetings**
+## **Online Meetings**
 
 [Most recent online meeting (May 2016) relevant to this series](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/386). [Recording](https://www.dropbox.com/s/9643p9d7mer8vfa/2016-05-24%2013.02%20Malaria%20open%20source%20drug%20discovery%20design%20meeting.mp4?dl=0).
 
