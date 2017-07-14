@@ -1,7 +1,7 @@
 # **Current Series Aims**
 
 1. Lead optimisation, to improve solubility and metabolic stability while maintaining potency.<br>
-2. Validation of PfATP4 activity as mechanism of action _via _ experimental and computational means.<br>
+2. Validation of PfATP4 activity as mechanism of action _via_ experimental and computational means.<br>
 3. To source more chemical and biological inputs from the widest possible community.<br>
 
 # **Notable Points about The Series**
