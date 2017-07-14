@@ -2,7 +2,7 @@
 
 **Molecules and How to Visualize Them**
 
-[OSIRIS DataWarrior](http://www.openmolecules.org/datawarrior/download.html) (general purpose open-source chemoinformatics software) <br>
+[OSIRIS DataWarrior](http://www.openmolecules.org/datawarrior/download.html) (general purpose open-source chemoinformatics software). <br>
 [Google Sheet of all OSM Compounds](https://docs.google.com/spreadsheets/d/1Rvy6OiM291d1GN_cyT6eSw_C3lSuJ1jaR7AJa8hgGsc/edit#gid=510297618) (Can filter Series 4).<br>
 [Sister sheet that explains column headings (i.e. assays used)](https://docs.google.com/spreadsheets/d/1CyF9O1zu46I-l2eRgRtMK8oBZRJV2um0482j17aVIC4/edit#gid=0).<br>
 [Visualisation of OSM molecules on Cheminfo](http://www.cheminfo.org/flavor/malaria/Display_data.html). The data may be visualized with
