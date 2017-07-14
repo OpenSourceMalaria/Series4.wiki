@@ -2,10 +2,16 @@
 
 **Molecules and How to Visualize Them**
 <br>
-[OSIRIS DataWarrior](http://www.openmolecules.org/datawarrior/download.html) (general purpose open-source chemoinformatics software) <br>
+[OSIRIS DataWarrior](http://www.openmolecules.org/datawarrior/download.html) <br>
+
 [Google Sheet of all OSM Compounds](https://docs.google.com/spreadsheets/d/1Rvy6OiM291d1GN_cyT6eSw_C3lSuJ1jaR7AJa8hgGsc/edit#gid=510297618) (Can filter Series 4).<br>
-.<br>
-[http://www.cheminfo.org/flavor/malaria/Display_data.html Visualisation of OSM molecules on Cheminfo]. The data may be visualized with [http://macinchem.org/reviews/vortex/tut26/scripting_vortex26.php Vortex]. The Series 4 SDF can be generated on Cheminfo - [http://malaria.ourexperiment.org/data/files/17162/malaria-2016-05-18.sdf here] is a downloadable version from May 2016.
+
+[Sister sheet that explains column headings (i.e. assays used)](https://docs.google.com/spreadsheets/d/1CyF9O1zu46I-l2eRgRtMK8oBZRJV2um0482j17aVIC4/edit#gid=0).<br>
+
+[Visualisation of OSM molecules on Cheminfo](http://www.cheminfo.org/flavor/malaria/Display_data.html). The data may be visualized with
+[Vortex](http://www.macinchem.org/reviews/vortex/tut26/scripting_vortex26.php). The Series 4 SDF can be generated on Cheminfo - 
+
+[here](http://malaria.ourexperiment.org/data/files/17162/malaria-2016-05-18.sdf) is a downloadable version from May 2016.
 
 '''Lab Notebooks'''
 
@@ -43,4 +49,3 @@ Project Reports: [http://malaria.ourexperiment.org/osdd_malaria_shared/11335 Dev
 [https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/386 Most recent online meeting (May 2016) relevant to this series]. [https://www.dropbox.com/s/9643p9d7mer8vfa/2016-05-24%2013.02%20Malaria%20open%20source%20drug%20discovery%20design%20meeting.mp4?dl=0 Recording].
 
 This page is at http://tinyurl.com/OSM-Series4
-
