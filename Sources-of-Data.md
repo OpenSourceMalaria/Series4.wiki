@@ -29,13 +29,18 @@ How to involve yourself in OSM is described in the [Landing Page](http://opensou
 # **Document Archive**
 
 [Initial briefing document on the series written for MMV](http://malaria.ourexperiment.org/osdd_malaria_shared/7949/post.html#) and a [PDF summary of pharmacokinetics and efficacy](http://malaria.ourexperiment.org/biological_data/7960/post.html); largely folded into the page below. (A minor error in the briefing document referring to the amides has been [clarified](http://malaria.ourexperiment.org/triazolopyrazine_se/8079/post.html).) 
+
 [PDF of the Compounds Originally Inherited from MMV](http://malaria.ourexperiment.org/biological_data/10041) including structures and potencies ([http://malaria.ourexperiment.org/osdd_malaria_shared/8106/MMV_triazolopyrazine_data.html](http://malaria.ourexperiment.org/osdd_malaria_shared/8106/MMV_triazolopyrazine_data.html)
 older version of this file])
+
 [Old Summary of Data on Amides in the Series](http://malaria.ourexperiment.org/osdd_malaria_shared/8292/Collected_Amides_in_the_TP_Series_Triazolopyrazines_Series_4.html)<br>
+
 [ELN post containing many of the raw Chemdraw and picture files for this wiki page](http://malaria.ourexperiment.org/osdd_malaria_shared/8585) - if you generate new pictures, add to the ELN page. This resource needs porting to Github.
+
 Project Reports: [Devon Scott and Eduvie Omene, University of Edinburgh](http://malaria.ourexperiment.org/osdd_malaria_shared/11335), [ Tom MacDonald, The University of Sydney](https://figshare.com/articles/Developments_of_Routes_to_Access_and_Functionalise_1_2_4_Triazolo_4_3_a_pyrazine_Amides_as_New_Antimalarials/1301073/1).
 
 # **Online Meetings**
 
 [Most recent online meeting (May 2016) relevant to this series](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/386). [Recording](https://www.dropbox.com/s/9643p9d7mer8vfa/2016-05-24%2013.02%20Malaria%20open%20source%20drug%20discovery%20design%20meeting.mp4?dl=0).
+
 This page is at [http://tinyurl.com/OSM-Series4](http://www.openwetware.org/wiki/OpenSourceMalaria:Triazolopyrazine_(TP)_Series)
