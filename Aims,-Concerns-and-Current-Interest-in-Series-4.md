@@ -25,4 +25,4 @@ The biggest issue is metabolic stability, as measured in rat in particular. Ther
 
 ![MMV670437](http://www.openwetware.org/images/8/87/MMV670437.png)
 
-3. More significant structural changes. Of the changes made to the basic skeleton, the most successful might be the recent evaluation of the substitution position changes (''e.g.,'' MMV670945), ''possibly'' in combination with modifying the disposition of the N atoms in the core (though the triazolopyrazine has shown the best data, below).
+3. More significant structural changes. Of the changes made to the basic skeleton, the most successful might be the recent evaluation of the substitution position changes (_e.g._, MMV670945), _possibly_ in combination with modifying the disposition of the N atoms in the core (though the triazolopyrazine has shown the best data, below).
