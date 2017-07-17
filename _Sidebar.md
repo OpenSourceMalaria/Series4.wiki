@@ -18,4 +18,6 @@
 
 [[Pyrazine Side Chain Modifications - Others]]
 
+[[Vito Spadavecchio's Potency Predictor]]
+
 ### Physicochemical/Metabolic Parameters
