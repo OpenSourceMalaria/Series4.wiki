@@ -16,6 +16,6 @@
 
 [[Pyrazine Side Chain Modifications - Amides]]
 
-### Pyrazine Side Chain Modifications - Others
+[[Pyrazine Side Chain Modifications - Others]]
 
 ### Physicochemical/Metabolic Parameters
