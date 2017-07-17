@@ -6,7 +6,6 @@
 [[Sources of Data]]
 
 ### Structure-Activity Relationships
-
 [[Modification of Core Triazolopyrazine]]
 
 [[Modification of Pyrazine Substitution Pattern]]
