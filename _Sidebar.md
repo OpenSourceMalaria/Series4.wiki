@@ -21,3 +21,9 @@
 [[Vito Spadavecchio's Potency Predictor]]
 
 ### Physicochemical/Metabolic Parameters
+
+[[Physicochem/metabolism/PK]]
+
+[[Metabolism ID]]
+
+[[Aldehyde Oxidase Assay]]
