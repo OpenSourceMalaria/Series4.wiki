@@ -1,1 +1,3 @@
-[Vito Spadavecchio's Potency Predictor](https://github.com/OpenSourceMalaria/Series4/wiki/Vito-Spadavecchio%27s-Potency-Predictor)
+# **Vito Spadavecchio's potency predictor**
+
+This is a Linux based tool that uses regression to predict the potency of a arbitrary series 4 molecule: [https://github.com/spadavec/OSM-ML-](https://github.com/spadavec/OSM-ML-)
