@@ -1,0 +1,1 @@
+[Vito Spadavecchio's Potency Predictor](https://github.com/OpenSourceMalaria/Series4/wiki/Vito-Spadavecchio%27s-Potency-Predictor)
