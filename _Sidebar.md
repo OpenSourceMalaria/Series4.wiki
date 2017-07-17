@@ -9,4 +9,14 @@
 
 [[Modification of Core Triazolopyrazine]]
 
+[[Modification of Pyrazine Substitution Pattern]]
+
+[[Modification of the Triazole Substitution]]
+
+[[Pyrazine Side Chain Modifications - Ethers]]
+
+[[Pyrazine Side Chain Modifications - Amides]]
+
+[[Pyrazine Side Chain Modifications - Others]]
+
 ### Physicochemical/Metabolic Parameters
