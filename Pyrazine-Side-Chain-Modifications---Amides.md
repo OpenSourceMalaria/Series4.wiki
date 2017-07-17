@@ -1,1 +1,1 @@
-[Pyrazine Side Chain Modifications - Amides](https://github.com/OpenSourceMalaria/Series4/wiki/Pyrazine-Side-Chain-Modifications---Amides)
+Pyrazine Side Chain Modifications   Amides
