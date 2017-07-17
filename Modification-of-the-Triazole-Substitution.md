@@ -1,1 +1,17 @@
-Modification of the Triazole Substitution page
+# **Modification of the Triazole Substitution**
+
+Attempts at lowering the lipophilicity of the compounds by replacing the triazole aryl substituent with a cyclo(hetero)aliphatic group, linked either by the heteroatom or otherwise (e.g. piperidine, tetrahydropyran, indoline or isoindoline) lowered the potency against PfNF54, as did an aniline substituent. A dimethylpyrazole substituent was also deleterious - note the comparison with MMV670944, which is potent. 
+
+![Major Changes to the Triazole's Aromatic Substituent](http://www.openwetware.org/images/e/e1/Cycloaliphatic_Triazole_Subst_v3.png)
+
+[One of the original inherited documents](http://malaria.ourexperiment.org/biological_data/7960/post.html) for Series 4 indicated that "heteroaryl" was not tolerated in this position, but the data do not currently support this as a blanket conclusion. Pyridinyl has been found to be a poor substituent, but one inherited compound containing a substituted pyridine was active.
+
+![Heteroaryl as the Triazole's Aromatic Substituent](http://www.openwetware.org/images/e/e1/Aromatic_Variants_in_Northeast.png)
+
+Where an aromatic ring has been used in this position, it appears that a para-OCF<sub>3</sub> and -OCHF<sub>2</sub> groups generate higher potency than -OCH<sub>3</sub>.
+
+![Sensitivity to Methoxy Substitution of the Triazole's Aromatic Substituent](http://www.openwetware.org/images/a/a6/CH3_vs_CHF2_vs_CF3_Northeast.png)
+
+A selection of benzylic alcohols were synthesised containing different substitution on the triazole ring. Once again, a paraphenyl-OCHF<sub>2</sub> group led to potency whereas interestingly, a phenyl substituent led to inactivity, 2-substituted pyridine displayed micromolar activity, again suggesting that substituted pyridines could be further explored. Both cyclic and acyclic aliphatic compounds were inactive.
+
+![Sensitivity to different aromatic and aliphatic substituents](http://www.openwetware.org/images/b/bd/Benzylic_Alcohols.png)
