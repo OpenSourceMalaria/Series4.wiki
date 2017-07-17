@@ -1,0 +1,1 @@
+[Physicochem metabolism PK](https://github.com/OpenSourceMalaria/Series4/wiki/Physicochem-metabolism-PK)
