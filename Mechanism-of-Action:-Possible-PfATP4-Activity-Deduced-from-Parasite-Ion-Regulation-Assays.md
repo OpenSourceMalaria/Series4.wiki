@@ -1,0 +1,1 @@
+[Mechanism of Action: Possible PfATP4 Activity Deduced from Parasite Ion Regulation Assays](https://github.com/OpenSourceMalaria/Series4/wiki/Mechanism-of-Action%3A-Possible-PfATP4-Activity-Deduced-from-Parasite-Ion-Regulation-Assays)
