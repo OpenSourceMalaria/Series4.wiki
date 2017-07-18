@@ -37,3 +37,11 @@
 [[In Vivo Efficacy]]
 
 [[Other Observations]]
+
+# **Mechanism of Action, Activity and Toxicity** 
+
+[[Mechanism of Action: Possible PfATP4 Activity Deduced from Parasite Ion Regulation Assays]]
+
+[[hERG Activity]]
+
+[[Toxicity]]
