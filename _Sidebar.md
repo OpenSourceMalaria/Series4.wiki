@@ -45,3 +45,19 @@
 [[hERG Activity]]
 
 [[Toxicity]]
+
+### Synthetic Chemistry 
+
+[[Synthetic Design]]
+
+[[Synthesis of the Ether-Linked Series]]
+
+[[Synthesis of the Amide-Linked Series]]
+
+[[Alternative Routes to the Triazolopyrazine Core]]
+
+[[Fluoroalkene Isostere]]
+
+[[Spectroscopy]]
+
+
