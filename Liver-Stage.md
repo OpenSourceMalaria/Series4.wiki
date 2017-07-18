@@ -1,0 +1,1 @@
+[Liver Stage](https://github.com/OpenSourceMalaria/Series4/wiki/Liver-Stage)
