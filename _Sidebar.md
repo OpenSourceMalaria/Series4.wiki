@@ -27,3 +27,13 @@
 [[Metabolism ID]]
 
 [[Aldehyde Oxidase Assay]]
+
+### Stages and Efficacy 
+
+[[Liver Stage]]
+
+[[Gametocyte Stage]]
+
+[[In Vivo Efficacy]]
+
+[[Other Observations]]
