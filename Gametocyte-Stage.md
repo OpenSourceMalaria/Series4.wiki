@@ -1,0 +1,1 @@
+[Gametocyte Stage](https://github.com/OpenSourceMalaria/Series4/wiki/Gametocyte-Stage)
