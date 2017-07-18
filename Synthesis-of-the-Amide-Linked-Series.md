@@ -1,0 +1,1 @@
+[Synthesis of the Amide Linked Series](https://github.com/OpenSourceMalaria/Series4/wiki/Synthesis-of-the-Amide-Linked-Series)
