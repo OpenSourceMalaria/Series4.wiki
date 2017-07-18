@@ -1,0 +1,1 @@
+[Synthetic Design](https://github.com/OpenSourceMalaria/Series4/wiki/Synthetic-Design)
