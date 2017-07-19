@@ -67,3 +67,7 @@
 [[Other Sources of Compounds Relevant to this Series]]
 
 [[Desirable Compounds Not Yet Synthesised]]
+
+# **Strings** 
+
+[[Strings for Google]]
