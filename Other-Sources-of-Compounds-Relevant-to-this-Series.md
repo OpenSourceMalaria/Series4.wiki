@@ -1,0 +1,1 @@
+[Other Sources of Compounds Relevant to this Series](https://github.com/OpenSourceMalaria/Series4/wiki/Other-Sources-of-Compounds-Relevant-to-this-Series)
