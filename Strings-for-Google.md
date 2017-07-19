@@ -1,0 +1,1 @@
+[Strings for Google](https://github.com/OpenSourceMalaria/Series4/wiki/Strings-for-Google)
