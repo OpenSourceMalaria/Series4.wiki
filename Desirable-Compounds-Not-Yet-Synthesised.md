@@ -1,10 +1,10 @@
 # **Desirable Compounds Not Yet Synthesised**
 
-[[Image:Tianyi compound.png|thumb|right|80px|Tianyi]]
-[[Image:Heterooxazole.png|thumb|right|80px|Heterooxazole]]
-[[Image:Heterooxadiazole.png|thumb|right|80px|Heterooxadiazole]]
-[[Image:HERG Evador.png|thumb|right|80px|hERG Evador]]
-[[Image:The Alkyl.png|thumb|right|80px|Alkyl]]
+![http://www.openwetware.org/images/4/4e/Tianyi_compound.png](Tianyi)
+![Heterooxazole](http://www.openwetware.org/images/e/e0/Heterooxazole.png)
+![Heterooxadiazole](http://www.openwetware.org/images/5/53/Heterooxadiazole.png)
+![hERG Evador](http://www.openwetware.org/images/0/03/HERG_Evador.png)
+![Alkyl](http://www.openwetware.org/images/b/b8/The_Alkyl.png)
 [[Image:Internal Alkyne.png|thumb|right|80px|Internal Alkyne]]
 [[Image:Internal Alkene.png|thumb|right|80px|Internal Alkene]]
 [[Image:The 6.png|thumb|right|80px|The 6]]
