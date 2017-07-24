@@ -54,6 +54,8 @@
 
 [[Synthesis of the Amide-Linked Series]]
 
+[[Synthesis of the Reverse Amide- Linked Series]]
+
 [[Alternative Routes to the Triazolopyrazine Core]]
 
 [[Fluoroalkene Isostere]]
