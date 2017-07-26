@@ -1,1 +1,5 @@
-OSM-W-6 was marginally active Dd2 EC50=2.931uM and 3D7 EC50=5.418uM. OSM-W-7 was inactive with EC50's >10 for both cell lines. We used OSM-S-272 (OSM-W-272) as the internal standard and it repeated as it did from an earlier screen (Dd2 EC50=0.0467uM and 3D7 EC50=0.0918uM)
+# **Pyrazine Side Chain Modifications - Reverse Amides**
+
+OSM-W-272 was used as the internal standard and it repeated as it did from an earlier screen. The amides showed little activity, with OSM-W-6 being marginally active, and OSM-W-7 being inactive for both cell lines (Dd2 and 3D7).
+
+IMAGE
