@@ -16,6 +16,8 @@
 
 [[Pyrazine Side Chain Modifications - Amides]]
 
+[[Pyrazine Side Chain Modifications - Reverse Amides]]
+
 [[Pyrazine Side Chain Modifications - Others]]
 
 [[Vito Spadavecchio's Potency Predictor]]
