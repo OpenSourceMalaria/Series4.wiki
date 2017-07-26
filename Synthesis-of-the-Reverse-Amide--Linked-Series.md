@@ -8,6 +8,6 @@ The amine however, proved to be unreactive with standard coupling conditions (Ex
 
 # **Para-cyanophenyl core**
 
-A para-cyanophenyl core was used to avoid any competition with a metal catalysed substitution at that position, compared to the chloride on the pyrazole ring. (Experiments [JH-5-1](https://mynotebook.labarchives.com/share/MCPHS%2520MedChem/Nzk4LjJ8MzY3Ny82MTQvVHJlZU5vZGUvMjIxMTA1ODAyMHwyMDI2LjI=), [JH-5-2](https://mynotebook.labarchives.com/share/MCPHS%2520MedChem/ODAzLjR8MzY3Ny82MTgvVHJlZU5vZGUvMzY3NDc2MDIxNHwyMDM5LjQ=) and [JH-7-1](https://mynotebook.labarchives.com/share/MCPHS%2520MedChem/ODA2LjB8MzY3Ny82MjAvVHJlZU5vZGUvMTI5MTY3NTQ4NXwyMDQ2LjA=)). OSM-W-6 and OSM-W-7 will be sent for testing.
+A para-cyanophenyl core was used to avoid any competition with a metal catalysed substitution at that position, compared to the chloride on the pyrazole ring. (Experiments [JH-5-1](https://mynotebook.labarchives.com/share/MCPHS%2520MedChem/Nzk4LjJ8MzY3Ny82MTQvVHJlZU5vZGUvMjIxMTA1ODAyMHwyMDI2LjI=), [JH-5-2](https://mynotebook.labarchives.com/share/MCPHS%2520MedChem/ODAzLjR8MzY3Ny82MTgvVHJlZU5vZGUvMzY3NDc2MDIxNHwyMDM5LjQ=) and [JH-7-1](https://mynotebook.labarchives.com/share/MCPHS%2520MedChem/ODA2LjB8MzY3Ny82MjAvVHJlZU5vZGUvMTI5MTY3NTQ4NXwyMDQ2LjA=)). OSM-W-6 and OSM-W-7 (below) will be sent for testing.
 
 IMAGE 2
