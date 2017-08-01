@@ -3,7 +3,7 @@
 (Synthetic planning from Nov 2015 can be seen [here](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/358))
 
 Side chain derived from phenylalanine: GHI [254](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/254), [ELN](http://malaria.ourexperiment.org/triazolopyrazine_se/10883/), [OSM-S-261](http://malaria.ourexperiment.org/osm_procedures/10911/OSMS261.html)<br>
-ClC(C=C1)=CC=C1C2=NN=C3C=NC=C(OC[C@H](N)CC4=CC=CC=C4)N32 InChI=1S/C20H18ClN5O/c21-16-8-6-15(7-9-16)20-25-24-18-11-23-12-19(26(18)20)27-13-17(22)10-14-4-2-1-3-5-14/h1-9,11-12,17H,10,13,22H2/t17-/m1/s1
+ClC(C=C1)=CC=C1C2=NN=C3C=NC=C(OCCH(N)CC4=CC=CC=C4)N32 InChI=1S/C20H18ClN5O/c21-16-8-6-15(7-9-16)20-25-24-18-11-23-12-19(26(18)20)27-13-17(22)10-14-4-2-1-3-5-14/h1-9,11-12,17H,10,13,22H2/t17-/m1/s1
 
 The **Tianyi** compound (contains methylated imidazopyrazine core, analogous to MMV669846): Discussion of Desirability: [GHI358](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/358), [GHI390](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/390) [Haverford Planning](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/410)
 OC(C1=CC=CC=C1)COC2=CN=CC3=NC(C)=C(C4=CC=C(OC(F)F)C=C4)N32 InChI=1S/C22H19F2N3O3/c1-14-21(16-7-9-17(10-8-16)30-22(23)24)27-19(26-14)11-25-12-20(27)29-13-18(28)15-5-3-2-4-6-15/h2-12,18,22,28H,13H2,1H3 VGNPLLBRBOUQAA-UHFFFAOYSA-N
