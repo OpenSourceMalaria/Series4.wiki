@@ -86,3 +86,10 @@ InChI=1S/C20H14F2N4O2/c21-20(22)28-15-8-6-14(7-9-15)19-25-24-18-12-23-11-16(26(1
 KALFSUSYOZTBSP-UHFFFAOYSA-N
 
 ![The Ketone](http://www.openwetware.org/images/3/31/The_Ketone.png)
+
+The **Urea** was suggested [here](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/487).
+ClC(C=C1)=CC=C1C2=NN=C3C=NC=C(NC(NC4=CC=CC=C4)=O)N32
+InChI=1S/C18H13ClN6O/c19-13-8-6-12(7-9-13)17-24-23-16-11-20-10-15(25(16)17)22-18(26)21-14-4-2-1-3-5-14/h1-11H,(H2,21,22,26)
+MNPRTDCYYNHGPG-UHFFFAOYSA-N
+
+IMAGE
