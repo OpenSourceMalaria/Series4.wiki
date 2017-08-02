@@ -36,28 +36,28 @@ FC(F)OC(C=C1)=CC=C1C2=NN=C3C=NC=C(CCC4=CC=CC=C4)N32
 InChI=1S/C20H16F2N4O/c21-20(22)27-17-10-7-15(8-11-17)19-25-24-18-13-23-12-16(26(18)19)9-6-14-4-2-1-3-5-14/h1-5,7-8,10-13,20H,6,9H2
 QKTHSIJWBSHMDZ-UHFFFAOYSA-N
 
-<img src="http://www.openwetware.org/images/b/b8/The_Alkyl.png" alt="Alkyl" width="200" height="300">
+<img src="http://www.openwetware.org/images/b/b8/The_Alkyl.png" alt="Alkyl" width="170" height="280">
 
 The **Internal Alkyne** (related to alkyl): [Opening synthesis](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/423), [ELN](http://malaria.ourexperiment.org/internal_alkyl), [discussion of rationale](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/455)
 FC(F)OC1=CC=C(C2=NN=C3C=NC=C(C#CC4=CC=CC=C4)N32)C=C1
 InChI=1S/C20H12F2N4O/c21-20(22)27-17-10-7-15(8-11-17)19-25-24-18-13-23-12-16(26(18)19)9-6-14-4-2-1-3-5-14/h1-5,7-8,10-13,20H
 KNVACGGMAGPRRW-UHFFFAOYSA-N
 
-<img src="http://www.openwetware.org/images/6/6a/Internal_Alkyne.png" alt="Internal Alkyne" width="200" height="300">
+<img src="http://www.openwetware.org/images/6/6a/Internal_Alkyne.png" alt="Internal Alkyne" width="140" height="220">
 
 The **Internal Alkene/Reduced Alkyl** (synthetically related to alkyne and alkyl compounds; [discussion of rationale of all three](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/457); The SMILES string is only for the _cis_ isomer: [Discussed](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/403), [starting synthesis](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/431), [Discussion of NMR spectrum of intermediate](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/454), [ELN](http://malaria.ourexperiment.org/reduced_alkyl)
 FC(F)OC(C=C1)=CC=C1C2=NN=C3C=NC=C(/C=C\C4=CC=CC=C4)N32
 InChI=1S/C20H14F2N4O/c21-20(22)27-17-10-7-15(8-11-17)19-25-24-18-13-23-12-16(26(18)19)9-6-14-4-2-1-3-5-14/h1-13,20H/b9-6-
 SGPCUHISMIPDDU-TWGQIWQCSA-N
 
-<img src="http://www.openwetware.org/images/7/75/Internal_Alkene.png" alt="Internal Alkene" width="200" height="300">
+<img src="http://www.openwetware.org/images/7/75/Internal_Alkene.png" alt="Internal Alkene" width="180" height="260">
 
 The **6** (probe of tolerance to ring substitution): [Synthesis proposal](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/401), [Start of synthesis](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/428), [ELN](http://malaria.ourexperiment.org/synthesis_of__the_6). [Second phase Haverford attempt](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/461) with [second ELN](http://malaria.ourexperiment.org/haverford_college_s)
 FC(F)OC(C=C1)=CC=C1C2=NN=C3C=NC(C)=C(OCC(O)C4=CC=CC=C4)N32
 InChI=1S/C21H18F2N4O3/c1-13-20(29-12-17(28)14-5-3-2-4-6-14)27-18(11-24-13)25-26-19(27)15-7-9-16(10-8-15)30-21(22)23/h2-11,17,21,28H,12H2,1H3
 ZYFKQWHTACKGJR-UHFFFAOYSA-N
 
-<img src="http://www.openwetware.org/images/f/f3/The_6.png" alt="The 6" width="200" height="300">
+<img src="http://www.openwetware.org/images/f/f3/The_6.png" alt="The 6" width="200" height="280">
 
 The **8** (also a probe of tolerance to ring substitution): [Haverford synthesis plan](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/402), [Start of Haverford synthesis](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/429), [ELN](http://malaria.ourexperiment.org/superlabthe8), [Rationale](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/444), [Summary and closure of first attempt](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/456), [cross-link to new attempt at 6- and 8-](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/461)
 FC(F)OC(C=C1)=CC=C1C2=NN=C3C(C)=NC=C(OCC(O)C4=CC=CC=C4)N32
@@ -71,21 +71,21 @@ FC(F)OC(C=C1)=CC=C1C2=NN=C3C=NC=C(C(C(F)(F)F)NCC4=CC=CC=C4)N32
 InChI=1S/C21H16F5N5O/c22-20(23)32-15-8-6-14(7-9-15)19-30-29-17-12-27-11-16(31(17)19)18(21(24,25)26)28-10-13-4-2-1-3-5-13/h1-9,11-12,18,20,28H,10H2
 NYRGMZUFRGWPBF-UHFFFAOYSA-N
 
-<img src="http://www.openwetware.org/images/3/35/The_Burns.png" alt="The Burns" width="200" height="300">
+<img src="http://www.openwetware.org/images/3/35/The_Burns.png" alt="The Burns" width="200" height="280">
 
 The **Nemesis** (deplanarisation of right-hand-side): [Haverford College synthetic plan](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/409), [Start of first Haverford synthesis](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/430), [ELN](http://malaria.ourexperiment.org/hcnemesis16), [Second phase of synthesis with same ELN](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/466).
 OC(C1=CC=CC=C1)C OC2=CN=CC3=NN=C(C4CNCCC4)N32
 InChI=1S/C18H21N5O2/c24-15(13-5-2-1-3-6-13)12-25-17-11-20-10-16-21-22-18(23(16)17)14-7-4-8-19-9-14/h1-3,5-6,10-11,14-15,19,24H,4,7-9,12H2
 SNDLBGDEOQPBOQ-UHFFFAOYSA-N
 
-<img src="http://www.openwetware.org/images/0/04/The_Nemesis.png" alt="The Nemesis" width="200" height="300">
+<img src="http://www.openwetware.org/images/0/04/The_Nemesis.png" alt="The Nemesis" width="200" height="250">
 
 The **Ketone** (analog of amide linker): [Haverford College proposed syntheses](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/408), [Start of synthesis](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/425), [ELN](http://malaria.ourexperiment.org/ketone_synthesis). Also "ketone linker" folder in [Ed Tse's lab notebook](https://au-mynotebook.labarchives.com/share/Edwin%2520Tse/MTYzLjh8MTUwOS8xMjYvVHJlZU5vZGUvMjUxNDEwNDEwOHw0MTUuOA==). [Second Haverford College campaign](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/460) with [new ELN](http://malaria.ourexperiment.org/ketone_q2).
 FC(F)OC(C=C1)=CC=C1C2=NN=C3C=NC=C(C(CC4=CC=CC=C4)=O)N32
 InChI=1S/C20H14F2N4O2/c21-20(22)28-15-8-6-14(7-9-15)19-25-24-18-12-23-11-16(26(18)19)17(27)10-13-4-2-1-3-5-13/h1-9,11-12,20H,10H2
 KALFSUSYOZTBSP-UHFFFAOYSA-N
 
-<img src="http://www.openwetware.org/images/3/31/The_Ketone.png" alt="The Ketone" width="200" height="300">
+<img src="http://www.openwetware.org/images/3/31/The_Ketone.png" alt="The Ketone" width="140" height="230">
 
 
 The **Urea** was suggested [here](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/487).
