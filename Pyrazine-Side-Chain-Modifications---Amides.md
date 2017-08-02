@@ -6,6 +6,6 @@ A small library of amides (including the _m_-Cl benzylamide, MMV668958) showed p
 
 The _p_-Cl benzanilide MMV670246, although not active against PfNF54, showed good RLM stability perhaps due to lack of benzylic metabolism. However, its rat PK showed high clearance. The potent _m_-Cl (MMV669542) analog had poor RLM stability.
 
-![Further PK Details on MMV670246](http://www.openwetware.org/images/b/b8/MMV670246.png)
+<img src="http://www.openwetware.org/images/b/b8/MMV670246.png" alt="Further PK Details on MMV670246" width="430" height="230">
 
 Planning of amide analogs: GH Issues [110](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/110), [101](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/101), [123](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/123), [207](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/207), [Joie Garfunkel's suggestions](http://malaria.ourexperiment.org/osdd_malaria_shared/8039). Planning of more amide analogs in July 2014: GHI [232](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/232).
