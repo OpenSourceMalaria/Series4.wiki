@@ -17,6 +17,6 @@ Considering that the benzylic position in the phenethyl side-chain is prone to m
 
 Chris Swain suggested the synthesis of some benzyl ethers. MMV675959 was found to possess moderate activity. More of these compounds may be synthesised in July/Aug 2015, pending online consultation. In particular, 2-, 3- and 4-chlorosubstituted benzene and alpha-substituted benzylic ethers are of interest.
 
-![Ethers Synthesised and Tested pre-OSM](http://www.openwetware.org/images/9/94/Benzylic_Ethers.png)
+<img src="http://www.openwetware.org/images/9/94/Benzylic_Ethers.png" alt="Ethers Synthesised and Tested pre-OSM" width="195" height="250">
 
 Planning of ether analogs: GHI [174](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/174) and [blog appeal](http://malaria.ourexperiment.org/the_osm_blog/9601). Planning of more analogs in July 2014: GHI [232](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/232).
