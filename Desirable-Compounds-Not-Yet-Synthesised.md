@@ -57,7 +57,7 @@ FC(F)OC(C=C1)=CC=C1C2=NN=C3C=NC(C)=C(OCC(O)C4=CC=CC=C4)N32
 InChI=1S/C21H18F2N4O3/c1-13-20(29-12-17(28)14-5-3-2-4-6-14)27-18(11-24-13)25-26-19(27)15-7-9-16(10-8-15)30-21(22)23/h2-11,17,21,28H,12H2,1H3
 ZYFKQWHTACKGJR-UHFFFAOYSA-N
 
-<img src="http://www.openwetware.org/images/f/f3/The_6.png" alt="The 6" width="200" height="280">
+<img src="http://www.openwetware.org/images/f/f3/The_6.png" alt="The 6" width="200" height="250">
 
 The **8** (also a probe of tolerance to ring substitution): [Haverford synthesis plan](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/402), [Start of Haverford synthesis](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/429), [ELN](http://malaria.ourexperiment.org/superlabthe8), [Rationale](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/444), [Summary and closure of first attempt](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/456), [cross-link to new attempt at 6- and 8-](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/461)
 FC(F)OC(C=C1)=CC=C1C2=NN=C3C(C)=NC=C(OCC(O)C4=CC=CC=C4)N32
