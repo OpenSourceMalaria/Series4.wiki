@@ -95,7 +95,7 @@ MNPRTDCYYNHGPG-UHFFFAOYSA-N
 
 IMAGE
 
-The **Dimethyl** the proposed synthesis from Haverford College is found [here](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/475).
+The **Dimethyl** proposed synthesis from Haverford College is found [here](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/475).
 FC(F)OC(C=C1)=CC=C1C2=NN=C3C(C)=NC(C)=C(OCC(O)C4=CC=CC=C4)N32
 InChI=1S/C22H20F2N4O3/c1-13-19-26-27-20(16-8-10-17(11-9-16)31-22(23)24)28(19)21(14(2)25-13)30-12-18(29)15-6-4-3-5-7-15/h3-11,18,22,29H,12H2,1-2H3
 SPPBNNNUJINLLF-UHFFFAOYSA-N
