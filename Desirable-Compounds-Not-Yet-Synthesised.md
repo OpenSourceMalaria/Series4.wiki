@@ -1,5 +1,7 @@
 # **Desirable Compounds Not Yet Synthesised**
 
+This part of the wiki tracks suggestions of molecules that have yet to be completed. To suggest a molecule, it's best to start an Issue (tab above) so that the suggestion can be explained/justified/debated. If the suggestion is good, the molecule can be added below, the original Issue can be linked and the Issue can be closed.
+
 (Synthetic planning from Nov 2015 can be seen [here](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/358))
 
 Side chain derived from phenylalanine: GHI [254](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/254), [ELN](http://malaria.ourexperiment.org/triazolopyrazine_se/10883/), [OSM-S-261](http://malaria.ourexperiment.org/osm_procedures/10911/OSMS261.html)<br>
