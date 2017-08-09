@@ -8,4 +8,4 @@ A second AO assay was done, discussed in issue [#512](https://github.com/OpenSou
 
 The details of each assay are summarised below.
 
-IMAGE
+![assay 1 and 2](https://raw.githubusercontent.com/OpenSourceMalaria/Series4/master/Wiki%20Files/Files%20from%20Claire%20Littler/aldehyde%20oxidase%20assay%201%20and%202.png)
