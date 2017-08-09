@@ -44,4 +44,3 @@ Project Reports: [Devon Scott and Eduvie Omene, University of Edinburgh](http://
 
 [Most recent online meeting (May 2016) relevant to this series](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/386). [Recording](https://www.dropbox.com/s/9643p9d7mer8vfa/2016-05-24%2013.02%20Malaria%20open%20source%20drug%20discovery%20design%20meeting.mp4?dl=0).
 
-This page is at [http://tinyurl.com/OSM-Series4](http://www.openwetware.org/wiki/OpenSourceMalaria:Triazolopyrazine_(TP)_Series)
