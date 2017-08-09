@@ -1,6 +1,6 @@
 # **Desirable Compounds Not Yet Synthesised**
 
-This part of the wiki tracks suggestions of molecules that have yet to be completed. To suggest a molecule, it's best to start an Issue (tab above) so that the suggestion can be explained/justified/debated. If the suggestion is good, the molecule can be added below, the original Issue can be linked and the Issue can be closed.
+This part of the wiki tracks suggestions of molecules that have yet to be completed. To suggest a molecule, it's best to start an Issue (tab above; use the tag "Molecule Suggestion") so that the suggestion can be explained/justified/debated. If the suggestion is good, the molecule can be added below, the original Issue can be linked and the Issue can be closed.
 
 (Synthetic planning from Nov 2015 can be seen [here](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/358))
 
