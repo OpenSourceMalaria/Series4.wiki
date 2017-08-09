@@ -93,18 +93,18 @@ ClC(C=C1)=CC=C1C2=NN=C3C=NC=C(NC(NC4=CC=CC=C4)=O)N32
 InChI=1S/C18H13ClN6O/c19-13-8-6-12(7-9-13)17-24-23-16-11-20-10-15(25(16)17)22-18(26)21-14-4-2-1-3-5-14/h1-11H,(H2,21,22,26)
 MNPRTDCYYNHGPG-UHFFFAOYSA-N
 
-IMAGE
+<img src="https://raw.githubusercontent.com/OpenSourceMalaria/Series4/master/Wiki%20Files/Files%20from%20Claire%20Littler/The%20urea.png" alt="The Urea" width="190" height="220">
 
 The **Dimethyl** [proposed synthesis from Haverford College](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/475).
 FC(F)OC(C=C1)=CC=C1C2=NN=C3C(C)=NC(C)=C(OCC(O)C4=CC=CC=C4)N32
 InChI=1S/C22H20F2N4O3/c1-13-19-26-27-20(16-8-10-17(11-9-16)31-22(23)24)28(19)21(14(2)25-13)30-12-18(29)15-6-4-3-5-7-15/h3-11,18,22,29H,12H2,1-2H3
 SPPBNNNUJINLLF-UHFFFAOYSA-N
 
-IMAGE
+<img src="https://raw.githubusercontent.com/OpenSourceMalaria/Series4/master/Wiki%20Files/Files%20from%20Claire%20Littler/The%20dimethyl.png" alt="The Dimethyl" width="200" height="260">
 
 The **Chase Hop1** was suggested [here](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/398).
 ClC(C=C1)=CC=C1C2=NN=NN2C3=CN=CC(OCCC4=CC(F)=C(F)C=C4)=N3
 InChI=1S/C19H13ClF2N6O/c20-14-4-2-13(3-5-14)19-25-26-27-28(19)17-10-23-11-18(24-17)29-8-7-12-1-6-15(21)16(22)9-12/h1-6,9-11H,7-8H2
 HHZUPBCYYAXEQO-UHFFFAOYSA-N
 
-IMAGE
+<img src="https://raw.githubusercontent.com/OpenSourceMalaria/Series4/master/Wiki%20Files/Files%20from%20Claire%20Littler/the%20chase%20hop1.png" alt="The Chase Hop1" width="210" height="240">
