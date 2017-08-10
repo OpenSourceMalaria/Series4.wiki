@@ -8,6 +8,6 @@ The amine (OSM-W-2) proved to be unreactive to carboxylic acids under standard c
 
 An alternative synthetic route was successfully employed using a Pd-catalysed amidation of a chloro-substituted triazolopyrazine core to give OSM-W-6 and OSM-W-7 ([JH-5-1](https://mynotebook.labarchives.com/share/MCPHS%2520MedChem/Nzk4LjJ8MzY3Ny82MTQvVHJlZU5vZGUvMjIxMTA1ODAyMHwyMDI2LjI=), [JH-5-2](https://mynotebook.labarchives.com/share/MCPHS%2520MedChem/ODAzLjR8MzY3Ny82MTgvVHJlZU5vZGUvMzY3NDc2MDIxNHwyMDM5LjQ=), [JH-7-1](https://mynotebook.labarchives.com/share/MCPHS%2520MedChem/ODA2LjB8MzY3Ny82MjAvVHJlZU5vZGUvMTI5MTY3NTQ4NXwyMDQ2LjA=)). (Note a _para_-cyanophenyl ring was used (instead of _para_-chloro) in these reactions to avoid any possible competing reaction).
 
-<a href="url"><img src="https://github.com/OpenSourceMalaria/Series4/blob/master/Wiki%20Files/Files%20from%20Claire%20Littler/Reverse%20Amide%20Synthesis%202v2.png" align="center" height="250" ></a>
+<a href="url"><img src="https://github.com/OpenSourceMalaria/Series4/blob/master/Wiki%20Files/Files%20from%20Claire%20Littler/Reverse%20Amide%20Synthesis%202v2.png" align="centre" height="150" ></a>
 
 
