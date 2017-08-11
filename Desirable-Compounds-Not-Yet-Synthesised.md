@@ -95,7 +95,8 @@ ClC(C=C1)=CC=C1C2=NN=C3C=NC=C(NC(NC4=CC=CC=C4)=O)N32
 InChI=1S/C18H13ClN6O/c19-13-8-6-12(7-9-13)17-24-23-16-11-20-10-15(25(16)17)22-18(26)21-14-4-2-1-3-5-14/h1-11H,(H2,21,22,26)
 MNPRTDCYYNHGPG-UHFFFAOYSA-N
 
-<img src="https://raw.githubusercontent.com/OpenSourceMalaria/Series4/master/Wiki%20Files/Files%20from%20Claire%20Littler/The%20urea.png" alt="The Urea" width="190" height="220">
+<img src="https://raw.githubusercontent.com/OpenSourceMalaria/Series4/master/Wiki%20Files/Files%20from%20Claire%20Littler/The%20urea.png" alt="The Urea" height="220">
+
 
 The **Dimethyl** [proposed synthesis from Haverford College](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/475).
 FC(F)OC(C=C1)=CC=C1C2=NN=C3C(C)=NC(C)=C(OCC(O)C4=CC=CC=C4)N32
