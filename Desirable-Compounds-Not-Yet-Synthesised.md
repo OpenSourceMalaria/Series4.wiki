@@ -10,21 +10,21 @@ ClC(C=C1)=CC=C1C2=NN=C3C=NC=C(OCCH(N)CC4=CC=CC=C4)N32 InChI=1S/C20H18ClN5O/c21-1
 The **Tianyi** compound (contains methylated imidazopyrazine core, analogous to MMV669846): Discussion of Desirability: [GHI358](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/358), [GHI390](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/390) [Haverford Planning](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/410)
 OC(C1=CC=CC=C1)COC2=CN=CC3=NC(C)=C(C4=CC=C(OC(F)F)C=C4)N32 InChI=1S/C22H19F2N3O3/c1-14-21(16-7-9-17(10-8-16)30-22(23)24)27-19(26-14)11-25-12-20(27)29-13-18(28)15-5-3-2-4-6-15/h2-12,18,22,28H,13H2,1H3 VGNPLLBRBOUQAA-UHFFFAOYSA-N
 
-<img src="http://www.openwetware.org/images/4/4e/Tianyi_compound.png" alt="Tianyi" width="200" height="300">
+<img src="http://www.openwetware.org/images/4/4e/Tianyi_compound.png" alt="Tianyi" height="220">
 
 The **Heterooxazole** (unexplored amide isostere in side chain): [General discussion of the idea](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/358), [Proposed synthesis](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/407), [start of the synthesis](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/462), [ELN](http://malaria.ourexperiment.org/synthesis_of_hetero)
 FC(F)OC(C=C1)=CC=C1C2=NN=C3C=NC=C(C4=CN=C(C5=CC=CC=C5)O4)N32 (free acid)
 InChI=1S/C21H13F2N5O2/c22-21(23)29-15-8-6-13(7-9-15)19-27-26-18-12-24-10-16(28(18)19)17-11-25-20(30-17)14-4-2-1-3-5-14/h1-12,21H
 FBTBZFMQUBZDSN-UHFFFAOYSA-N
 
-<img src="http://www.openwetware.org/images/e/e0/Heterooxazole.png" alt="Heterooxazole" width="200" height="300">
+<img src="http://www.openwetware.org/images/e/e0/Heterooxazole.png" alt="Heterooxazole" height="220">
 
 The **Heterooxadiazole** (unexplored amide isostere in side chain): [General discussion of the idea](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/358), [Rationale](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/453), [Proposed synthesis](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/406), [Synthesis progress report by Haverford College](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/446), [Relevant ELN](http://malaria.ourexperiment.org/haverford_superlab_), [Revised synthetic route(s)](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/448), [Problems with imine formation](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/447), [Discussion of potentially anomalous NMR spectrum](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/449), [Second phase introduction](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/463) and [new ELN](http://malaria.ourexperiment.org/hc_q2_het_oxadiazole)
 FC(F)OC(C=C1)=CC=C1C2=NN=C3C=NC=C(C4=NC(C5=CC=CC=C5)=NO4)N32
 InChI=1S/C20H12F2N6O2/c21-20(22)29-14-8-6-13(7-9-14)18-26-25-16-11-23-10-15(28(16)18)19-24-17(27-30-19)12-4-2-1-3-5-12/h1-11,20H
 HFPKPTYSFARKAA-UHFFFAOYSA-N
 
-<img src="http://www.openwetware.org/images/5/53/Heterooxadiazole.png" alt="Heterooxadiazole" width="200" height="300">
+<img src="http://www.openwetware.org/images/5/53/Heterooxadiazole.png" alt="Heterooxadiazole" height="220">
 
 The **hERG Evador/Acid Test** (carboxylic acid analogue of MMV688896): [Comment on desirability](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/390), [Synthesis proposal](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/405), [First synthesis attempt, summary and suggestions of ways forward](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/427) with [ELN](http://malaria.ourexperiment.org/chem_301_fall_2016_a), [Discussion of synthetic roadblock](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/451), [Discussion of Rationale](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/452). 
 FC(F)OC(C=C1)=CC=C1C2=NN=C3C=NC=C(OCC(C(O)=O)C4=CC=CC=C4)N32
