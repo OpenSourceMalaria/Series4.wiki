@@ -118,5 +118,5 @@ HHZUPBCYYAXEQO-UHFFFAOYSA-N
 
 The **Reading Uni Northeasts** by way of Buchwald-Hartwig aminations. [Initial Progress Oct 2016](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/439), [progress update from Sept 2017](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/541), [new campaign in Oct 2017](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/544).
 
-<img src="https://github.com/OpenSourceMalaria/Series4/blob/master/Wiki%20Files/DCNYS/Reading%20Uni%20Targets%202017.png" alt="The Reading Uni Northeasts" height="200">
+<img src="https://github.com/OpenSourceMalaria/Series4/blob/master/Wiki%20Files/DCNYS/Reading%20Uni%20Targets%202017.png" alt="The Reading Uni Northeasts" height="180">
 
