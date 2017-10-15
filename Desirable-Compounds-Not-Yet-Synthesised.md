@@ -115,3 +115,7 @@ InChI=1S/C19H13ClF2N6O/c20-14-4-2-13(3-5-14)19-25-26-27-28(19)17-10-23-11-18(24-
 HHZUPBCYYAXEQO-UHFFFAOYSA-N
 
 <img src="https://raw.githubusercontent.com/OpenSourceMalaria/Series4/master/Wiki%20Files/Files%20from%20Claire%20Littler/the%20chase%20hop1.png" alt="The Chase Hop1" width="210" height="240">
+
+The **Reading Uni Northeasts** by way of Buchwald-Hartwig aminations. [Initial Progress Oct 2016](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/439), [progress update from Sept 2017](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/541), [new campaign in Oct 2017](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/544).
+
+<img src="https://user-images.githubusercontent.com/32780705/31573668-67426c06-b0b8-11e7-9428-726916fa17fb.jpg alt="The Reading Uni Northeasts" width="210" height="240">
