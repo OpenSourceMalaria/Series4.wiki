@@ -22,7 +22,7 @@
 
 [[Vito Spadavecchio's Potency Predictor]]
 
-[[Biological Data currently not incorporated into the main Wiki sections]]
+[[Biological Data Currently not Incorporated into the Main Wiki Sections]]
 
 ### Physicochemical/Metabolic Parameters
 
