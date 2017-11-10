@@ -22,6 +22,8 @@
 
 [[Vito Spadavecchio's Potency Predictor]]
 
+[[Biological Data currently not incorporated into main Wiki sections]]
+
 ### Physicochemical/Metabolic Parameters
 
 [[Physicochem/metabolism/PK]]
