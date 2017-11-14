@@ -1,5 +1,10 @@
 Once new biological data has been received on new compounds, the data will be put here in the interim before it is incorporated into the relevant main Wiki section.
 
+Syngene-Kirk PfATP4 Nov 2016
+------------------------
+![](https://raw.githubusercontent.com/OpenSourceMalaria/Series4/master/Wiki%20Files/Syngene-Kirk%20Nov%202016.png)
+
+
 Dundee July 2017 batch
 ------------------------
-![Dundee July 2017 batch](https://raw.githubusercontent.com/OpenSourceMalaria/Series4/master/Wiki%20Files/Dundee%20July%202017.png)
+![](https://raw.githubusercontent.com/OpenSourceMalaria/Series4/master/Wiki%20Files/Dundee%20July%202017.png)
