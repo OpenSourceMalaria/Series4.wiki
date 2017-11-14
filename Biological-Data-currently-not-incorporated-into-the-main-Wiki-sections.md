@@ -7,3 +7,7 @@ Dundee July 2017 batch
 Syngene-Kirk PfATP4 Nov 2016
 ------------------------
 ![](https://raw.githubusercontent.com/OpenSourceMalaria/Series4/master/Wiki%20Files/Syngene-Kirk%20Nov%202016.png)
+
+Syngene May 2016 batch
+------------------------
+![](https://raw.githubusercontent.com/OpenSourceMalaria/Series4/master/Wiki%20Files/Syngene%20May%202016.png)
