@@ -40,6 +40,8 @@
 
 [[In Vivo Efficacy]]
 
+[[Potency vs. Resistant Strains]]
+
 [[Other Observations]]
 
 ### Mechanism of Action, Activity and Toxicity 
