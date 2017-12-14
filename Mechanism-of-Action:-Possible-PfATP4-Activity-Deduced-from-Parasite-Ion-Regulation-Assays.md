@@ -8,7 +8,7 @@ The following five compounds were evaluated in parasite ion regulation assays in
 
 There is a correlation: compounds inactive in these assays are not potent vs the parasite.
 
-Testing was carried out vs. PfATP4-resistant mutants ([ELN entry](http://malaria.ourexperiment.org/biological_data/10943) and GHI [251](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/251)) in the laboratories of Kiaran Kirk and David Fidock [data here](http://malaria.ourexperiment.org/biological_data/11448/post.html). Also GHI[251](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/251)
+Testing was carried out vs. PfATP4-resistant mutants ([ELN entry](http://malaria.ourexperiment.org/biological_data/10943) and GHI [251](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/251)) in the laboratories of Kiaran Kirk and David Fidock [data here](http://malaria.ourexperiment.org/biological_data/11448/post.html). These results have more recently been complemented by a similar experiment from [Chase Smith and the Broad Institute](https://github.com/OpenSourceMalaria/Series4/issues/16), also indicating a shared MoA.
 
 [PfATP4 is the apparent target of a number of different chemotypes](http://www.sciencedirect.com/science/article/pii/S2211320715300051).
 
