@@ -10,6 +10,8 @@ Dundee July 2017
 ------------------------
 ![](https://raw.githubusercontent.com/OpenSourceMalaria/Series4/master/Wiki%20Files/Dundee%20July%202017.png)
 
+[Also Dundee Jan 2017 re-evaluation of Frontrunners](https://malaria.ourexperiment.org/biological_data/15747/Biological_Data_from_Dundee__Frontrunner_Compounds.html)
+
 Syngene-Kirk Correlation Nov 2016
 ------------------------
 ![](https://raw.githubusercontent.com/OpenSourceMalaria/Series4/master/Wiki%20Files/Syngene-Kirk%20Nov%202016.png)
