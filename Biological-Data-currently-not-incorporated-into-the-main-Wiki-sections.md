@@ -19,6 +19,7 @@ Syngene-Kirk Correlation Nov 2016
 Syngene Nov 2016
 ------------------------
 ![](https://raw.githubusercontent.com/OpenSourceMalaria/Series4/master/Wiki%20Files/Syngene%20Nov%202016.png)
+[Labtrove](https://malaria.ourexperiment.org/biological_data/15741/Biological_Data_from_Dundee__November_2016_Compounds.html)
 
 Syngene May 2016
 ------------------------
