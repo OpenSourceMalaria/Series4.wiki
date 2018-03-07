@@ -23,4 +23,4 @@ Syngene Nov 2016
 Syngene May 2016
 ------------------------
 ![](https://raw.githubusercontent.com/OpenSourceMalaria/Series4/master/Wiki%20Files/Syngene%20May%202016.png)
-[Data](https://malaria.ourexperiment.org/biological_data/14142/Biological_Data_Received_from_Syngene.html)
+[Labtrove](https://malaria.ourexperiment.org/biological_data/14142/Biological_Data_Received_from_Syngene.html)
