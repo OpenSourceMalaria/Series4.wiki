@@ -1,5 +1,7 @@
 Once new biological data has been received on new compounds, the data will be put here in the interim before it is incorporated into the relevant main Wiki section.
 
+[Syngene Nov 2015](https://malaria.ourexperiment.org/biological_data/13863/Activity_Data_from_Syngene__November_2015_Compounds.html)
+
 [Single shot potencies GSK 2014](https://malaria.ourexperiment.org/biological_data/10252/Single_Shot_Potencies_for_Compounds_Submitted_to_GSK.html)
 
 [Metabolic/Physchem Data from Monash](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/484)
