@@ -26,13 +26,6 @@ HFPKPTYSFARKAA-UHFFFAOYSA-N
 
 <img src="http://www.openwetware.org/images/5/53/Heterooxadiazole.png" alt="Heterooxadiazole" height="220">
 
-The **hERG Evador/Acid Test** (carboxylic acid analogue of MMV688896): [Comment on desirability](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/390), [Synthesis proposal](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/405), [First synthesis attempt, summary and suggestions of ways forward](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/427) with [ELN](http://malaria.ourexperiment.org/chem_301_fall_2016_a), [Discussion of synthetic roadblock](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/451), [Discussion of Rationale](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/452), [Griffith Uni proposed synthesis](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/521). [Some comments on progress from Haverford College student](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/508). 
-FC(F)OC(C=C1)=CC=C1C2=NN=C3C=NC=C(OCC(C(O)=O)C4=CC=CC=C4)N32
-InChI=1S/C21H16F2N4O4/c22-21(23)31-15-8-6-14(7-9-15)19-26-25-17-10-24-11-18(27(17)19)30-12-16(20(28)29)13-4-2-1-3-5-13/h1-11,16,21H,12H2,(H,28,29)
-FICNFVPYGUTYFV-UHFFFAOYSA-N
-
-<img src="http://www.openwetware.org/images/0/03/HERG_Evador.png" alt="hERG Evador" width="200" height="300">
-
 The **Alkyl** (Test to see if heteroatoms are needed on left-hand-side). Length may need tweaking - MMV669304 is potent): [1st proposed synthesis](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/403) with [commencement](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/424) and [ELN](http://malaria.ourexperiment.org/morrison_and_milder), [2nd proposed synthesis](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/418) with [ELN](http://malaria.ourexperiment.org/synthesis_of_the_al), [3rd proposed synthesis (Griffith Uni)](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/520)
 FC(F)OC(C=C1)=CC=C1C2=NN=C3C=NC=C(CCC4=CC=CC=C4)N32
 InChI=1S/C20H16F2N4O/c21-20(22)27-17-10-7-15(8-11-17)19-25-24-18-13-23-12-16(26(18)19)9-6-14-4-2-1-3-5-14/h1-5,7-8,10-13,20H,6,9H2
