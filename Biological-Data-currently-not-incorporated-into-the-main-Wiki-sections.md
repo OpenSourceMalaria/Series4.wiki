@@ -8,7 +8,7 @@ Once new biological data has been received on new compounds, the data will be pu
 
 Pfizer Jan 2018
 ------------------------
-
+![](https://user-images.githubusercontent.com/30584472/37750876-3c932196-2de3-11e8-936a-aa4bc2acdaa4.jpg)
 
 Dundee Oct 2017
 ------------------------
