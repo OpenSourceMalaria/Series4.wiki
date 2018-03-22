@@ -6,6 +6,10 @@ Once new biological data has been received on new compounds, the data will be pu
 
 [Metabolic/Physchem Data from Monash](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/484)
 
+Pfizer Jan 2018
+------------------------
+
+
 Dundee Oct 2017
 ------------------------
 ![](https://raw.githubusercontent.com/OpenSourceMalaria/Series4/master/Wiki%20Files/Dundee%20Oct%202017.png)
