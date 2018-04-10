@@ -19,7 +19,7 @@ Chris Swain suggested the synthesis of some benzyl ethers. MMV675959 was found t
 
 <img src="http://www.openwetware.org/images/9/94/Benzylic_Ethers.png" alt="Ethers Synthesised and Tested pre-OSM" width="195" height="250">
 
-Benzylic ethers executed thus far: MMV693148 (OSM-S-346), MMV693149 (OSM-S-347) and MMV693150 (OSM-S-348) were evaluated at Syngene in 2016 in https://malaria.ourexperiment.org/biological_data/14142/Biological_Data_Received_from_Syngene.html
+Benzylic ethers executed thus far: MMV693148 (OSM-S-346), MMV693149 (OSM-S-347) and MMV693150 (OSM-S-348) [were evaluated at Syngene in 2016](https://malaria.ourexperiment.org/biological_data/14142/Biological_Data_Received_from_Syngene.html).
 
 <a href="url"><img src="https://github.com/OpenSourceMalaria/Series4/blob/master/Wiki%20Files/Benzylic%20Ethers.png?raw=true" align="centre" height="400" ></a>
 
