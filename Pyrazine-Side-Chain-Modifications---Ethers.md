@@ -7,7 +7,7 @@ The phenethyl ether side-chain on the pyrazine ring was flagged as a metabolic h
 * Heteroatoms in the side-chain lowered potency with the exception of MMV669848 (not an ether - features an isoindolino-methyl group on the pyrazine ring - see later section) although this compound had poor RLM stability.
 * Constraining the linear side-chain into ring systems (e.g, azetidines, pyrrolidines, pyrazoles) severely reduced potency.
 
-<a href="url"><img src="https://github.com/OpenSourceMalaria/Series4/blob/master/Wiki%20Files/The_Ether_Library_June15_update.png?raw=true" align="centre" height="500" ></a>
+<a href="url"><img src="https://github.com/OpenSourceMalaria/Series4/blob/master/Wiki%20Files/The_Ether_Library_June15_update.png?raw=true" align="centre" height="650" ></a>
 
 A 2-naphthol substituent on the pyrazine ring showed reasonable potency against Pfal (IC50 114 nM) but suffered from poor RLM stability _(what is the number?)_. Hetero-analogs of 2-naphthol e.g. indole, indazole, quinoline, chroman, benzisoxazole, quinazoline, exhibited reduced potency.
 
