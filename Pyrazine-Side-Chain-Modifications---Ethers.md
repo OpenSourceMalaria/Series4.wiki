@@ -11,7 +11,7 @@ The phenethyl ether side-chain on the pyrazine ring is a metabolic hot-spot and 
 
 High potency observed with a number of variants of the Ar-C-C-O side chain. The benzylic position in the phenethyl side-chain is expected to be prone to metabolic oxidation, so several compounds having mono- and di-substitution in this position were made. Di-substitution lowered the potency considerably whereas mono-substitution with OMe, OCHF<sub>2</sub>, CH<sub>2</sub>OH, NMe<sub>2</sub> groups retained good potency. This pattern was confirmed with the synthesis of phenyl analogues (MMV6888-96, -98 and 99) _add amines_. Additional substitution alpha- to the ether oxygen led to complete loss of potency (_single?_ example MMV672626). The alpha-OCHF<sub>2</sub> compound MMV670652, with a p-CN-phenyl group on the triazole ring, showed better RLM stability (cLogP effect). _(Inherited, what is the number?)_
 
-<a href="url"><img src="https://github.com/OpenSourceMalaria/Series4/blob/master/Wiki%20Files/SAR%20Pyrazine%20Side%20Chain%20CCO%20spacer.png" align="centre" height="650" ></a>
+<a href="url"><img src="https://github.com/OpenSourceMalaria/Series4/blob/master/Wiki%20Files/SAR%20Pyrazine%20Side%20Chain%20CCO%20spacer.png" align="centre" height="600" ></a>
 
 **SAR related to Ar-C-O side chains (i.e. benzylic ethers)**
 
