@@ -63,13 +63,6 @@ NYRGMZUFRGWPBF-UHFFFAOYSA-N
 
 <img src="http://www.openwetware.org/images/3/35/The_Burns.png" alt="The Burns" width="200" height="280">
 
-The **Nemesis** (deplanarisation of right-hand-side): [Haverford College synthetic plan](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/409), [Start of first Haverford synthesis](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/430), [ELN](http://malaria.ourexperiment.org/hcnemesis16), [Second phase of synthesis with same ELN](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/466).
-OC(C1=CC=CC=C1)C OC2=CN=CC3=NN=C(C4CNCCC4)N32
-InChI=1S/C18H21N5O2/c24-15(13-5-2-1-3-6-13)12-25-17-11-20-10-16-21-22-18(23(16)17)14-7-4-8-19-9-14/h1-3,5-6,10-11,14-15,19,24H,4,7-9,12H2
-SNDLBGDEOQPBOQ-UHFFFAOYSA-N
-
-<img src="http://www.openwetware.org/images/0/04/The_Nemesis.png" alt="The Nemesis" width="200" height="250">
-
 The **Ketone** (analog of amide linker): [Haverford College proposed syntheses](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/408), [Start of synthesis](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/425), [ELN](http://malaria.ourexperiment.org/ketone_synthesis). Also "ketone linker" folder in [Ed Tse's lab notebook](https://au-mynotebook.labarchives.com/share/Edwin%2520Tse/MTYzLjh8MTUwOS8xMjYvVHJlZU5vZGUvMjUxNDEwNDEwOHw0MTUuOA==). [Second Haverford College campaign](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/460) with [new ELN](http://malaria.ourexperiment.org/ketone_q2).
 FC(F)OC(C=C1)=CC=C1C2=NN=C3C=NC=C(C(CC4=CC=CC=C4)=O)N32
 InChI=1S/C20H14F2N4O2/c21-20(22)28-15-8-6-14(7-9-15)19-25-24-18-12-23-11-16(26(18)19)17(27)10-13-4-2-1-3-5-13/h1-9,11-12,20H,10H2
