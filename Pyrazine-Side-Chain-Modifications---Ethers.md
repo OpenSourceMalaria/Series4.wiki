@@ -19,6 +19,10 @@ Chris Swain suggested the synthesis of some benzyl ethers. A single benzyl ether
 
 <a href="url"><img src="https://github.com/OpenSourceMalaria/Series4/blob/master/Wiki%20Files/Benzylic%20Ethers.png?raw=true" align="centre" height="400" ></a>
 
+The undesirability of these benzylic ethers was underscored by a further exploration of structures around MMV689977, in which a further three analogs with a pyridyl benzyl ether were evaluated against their counterparts with a simple phenethyl ether, clearly indicating that the benzylic ether eliminated potency.
+
+<a href="url"><img src="https://github.com/OpenSourceMalaria/Series4/blob/master/Wiki%20Files/SAR%20Pyrazine%20Ethers%20Benzyl%20Pyridyl.png?raw=true" align="centre" height="400" ></a>
+
 (Online activity related to these compounds: planning of ether analogs: GHI [174](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/174) and [blog appeal](http://malaria.ourexperiment.org/the_osm_blog/9601). Planning of more analogs in July 2014: GHI [232](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/232).)
 
 **SAR related to Ar-O side chains (i.e. phenolic)**
