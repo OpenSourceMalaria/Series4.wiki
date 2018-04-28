@@ -12,6 +12,10 @@ Where an aromatic ring has been used in this position, it appears that a para-OC
 
 ![Sensitivity to Methoxy Substitution of the Triazole's Aromatic Substituent](http://www.openwetware.org/images/a/a6/CH3_vs_CHF2_vs_CF3_Northeast.png)
 
+A set of (undergraduate-derived) compounds were [evaluated](https://malaria.ourexperiment.org/biological_data/13863/Activity_Data_from_Syngene__November_2015_Compounds.html) with variation in the phenyl ring attached to the triazole while holding the phenethyl ether pyrazine substituent constant, revealing a high level of dependence of potency on the substitution of the phenyl ring. Thus while a _para_-chloro substitution pattern (MMV663915) gave rise to high potency, the other isomers and the des-chloro compound (MMV689970) were not potent. Some (low) potency was observed when there was anything other than C-H in the _para_ position.
+
+
+
 A selection of benzylic alcohols were synthesised containing different substitution on the triazole ring. Once again, a paraphenyl-OCHF<sub>2</sub> group led to potency whereas interestingly, a phenyl substituent led to inactivity, 2-substituted pyridine displayed micromolar activity, again suggesting that substituted pyridines could be further explored. Both cyclic and acyclic aliphatic compounds were inactive.
 
 ![Sensitivity to different aromatic and aliphatic substituents](http://www.openwetware.org/images/b/bd/Benzylic_Alcohols.png)
