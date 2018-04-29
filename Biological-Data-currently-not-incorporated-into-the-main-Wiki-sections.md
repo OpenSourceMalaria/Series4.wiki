@@ -40,4 +40,4 @@ Syngene May 2016
 
 Below this line are biological evaluations that have been installed on the wiki, and are listed as such in the section on [Sources of Data](https://github.com/OpenSourceMalaria/Series4/wiki/Sources-of-Data#biological-evaluations)
 
-[Syngene Nov 2015](https://malaria.ourexperiment.org/biological_data/13863/Activity_Data_from_Syngene__November_2015_Compounds.html) [File Mirror on Github](https://github.com/OpenSourceMalaria/Series4/tree/master/Molecule%20Evaluations/2015%20Nov%20Syngene)
+[Syngene Nov 2015](https://malaria.ourexperiment.org/biological_data/13863/Activity_Data_from_Syngene__November_2015_Compounds.html) and the [File Mirror on Github](https://github.com/OpenSourceMalaria/Series4/tree/master/Molecule%20Evaluations/2015%20Nov%20Syngene)
