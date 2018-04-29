@@ -1,7 +1,5 @@
 Once new biological data has been received on new compounds, the data will be put here in the interim before it is incorporated into the relevant main Wiki section.
 
-[Syngene Nov 2015](https://malaria.ourexperiment.org/biological_data/13863/Activity_Data_from_Syngene__November_2015_Compounds.html)
-
 [Single shot potencies GSK 2014](https://malaria.ourexperiment.org/biological_data/10252/Single_Shot_Potencies_for_Compounds_Submitted_to_GSK.html)
 
 [Metabolic/Physchem Data from Monash](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/484)
@@ -37,3 +35,9 @@ Syngene May 2016
 ------------------------
 ![](https://raw.githubusercontent.com/OpenSourceMalaria/Series4/master/Wiki%20Files/Syngene%20May%202016.png)
 [Labtrove](https://malaria.ourexperiment.org/biological_data/14142/Biological_Data_Received_from_Syngene.html)
+
+## Done
+
+Below this line are biological evaluations that have been installed on the wiki, and are listed as such in the section on [Sources of Data](https://github.com/OpenSourceMalaria/Series4/wiki/Sources-of-Data#biological-evaluations)
+
+[Syngene Nov 2015](https://malaria.ourexperiment.org/biological_data/13863/Activity_Data_from_Syngene__November_2015_Compounds.html) [File Mirror on Github](https://github.com/OpenSourceMalaria/Series4/tree/master/Molecule%20Evaluations/2015%20Nov%20Syngene)
