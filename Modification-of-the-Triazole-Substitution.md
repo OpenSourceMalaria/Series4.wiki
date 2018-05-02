@@ -19,3 +19,7 @@ A set of (undergraduate-derived) compounds were [evaluated](https://malaria.oure
 A selection of benzylic alcohols were synthesised containing different substitution on the triazole ring. Once again, a paraphenyl-OCHF<sub>2</sub> group led to potency whereas interestingly, a phenyl substituent led to inactivity, 2-substituted pyridine displayed micromolar activity, again suggesting that substituted pyridines could be further explored. Both cyclic and acyclic aliphatic compounds were inactive.
 
 ![Sensitivity to different aromatic and aliphatic substituents](http://www.openwetware.org/images/b/bd/Benzylic_Alcohols.png)
+
+Generally speaking CN and Cl are well tolerated in the _para_ position of an aromatic ring attached to the triazole, leading to highly potent compounds.
+
+<a href="url"><img src="https://github.com/OpenSourceMalaria/Series4/blob/master/Wiki%20Files/SAR%20Triazole%20Subst%20Cyanide%20OK.png?raw=true" align="centre" height="300" ></a>
