@@ -22,4 +22,4 @@ A selection of benzylic alcohols were synthesised containing different substitut
 
 Generally speaking CN and Cl are well tolerated in the _para_ position of an aromatic ring attached to the triazole, leading to highly potent compounds.
 
-<a href="url"><img src="https://github.com/OpenSourceMalaria/Series4/blob/master/Wiki%20Files/SAR%20Triazole%20Subst%20Cyanide%20OK.png?raw=true" align="centre" height="300" ></a>
+<a href="url"><img src="https://github.com/OpenSourceMalaria/Series4/blob/master/Wiki%20Files/SAR%20Triazole%20Subst%20Cyanide%20OK.png?raw=true" align="centre" height="500" ></a>
