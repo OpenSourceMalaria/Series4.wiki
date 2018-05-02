@@ -3,7 +3,6 @@
 The phenethyl ether side-chain on the pyrazine ring is a metabolic hot-spot and so several strategies were adopted to mitigate this risk. Some general trends are:
 
 * Changing the length of the side-chain to anything other than 3 atoms severely lowers potency (much of the inherited data supporting this is against strain PfNF54)
-* The linker atom to the pyrazine ring is crucial (O>>C>N) (_link needed to separate section dealing with this_).
 * Heteroatoms within the linking side-chain lower potency with the exception of MMV669848 (not an ether - features an isoindolino-methyl group on the pyrazine ring - see later section) although this compound had poor RLM stability.
 * Constraining the linear side-chain into ring systems (e.g, azetidines, pyrrolidines, pyrazoles) severely reduces potency.
 
