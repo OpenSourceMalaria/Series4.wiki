@@ -14,6 +14,7 @@
 [Ed Tse's Labarchives ELN](https://au-mynotebook.labarchives.com/share/Edwin%2520Tse/MTYzLjh8MTUwOS8xMjYvVHJlZU5vZGUvMjUxNDEwNDEwOHw0MTUuOA==)<br>
 [Jasper Tyler's Lab Notebook](https://au-mynotebook.labarchives.com/share/Jasper%2520Tyler%2520OSM%2520Project/MC4wfDI1NDI0LzAvVHJlZU5vZGUvMTUwOTcxNjE4OXwwLjA=)<br>
 [Marat Korsik's Lab Notebook](http://tinyurl.com/OSM-Marat)<br>
+[David Smith's Lab Notebook]([https://au-mynotebook.labarchives.com/share/David%2520Smith%2520OSM/NTAuN3wzMDE3MS8zOS9UcmVlTm9kZS8yNDQ0Njg5OTg2fDEyOC43)<br>)<br>
 [Joshua Maxwell's Lab Notebook](https://au-mynotebook.labarchives.com/share/Joshua%2520Maxwell%2520Denison/MC4wfDM0NTQ3LzAvVHJlZU5vZGUvMjU4NzEyMTgzfDAuMA==)<br>
 [Chase Smith's Labarchives ELN](https://mynotebook.labarchives.com/share/MCPHS%2520MedChem/MzUxLjB8MzY3Ny8yNzAvVHJlZU5vZGUvNDA0ODg3Njc4OHw4OTEuMA==)<br>
 [Mark Coster's group (Griffith Uni) ELN](https://eln.mcoster.net) - "Login as anonymous visitor" to view  
