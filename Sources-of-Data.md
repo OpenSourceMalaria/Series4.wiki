@@ -16,6 +16,7 @@
 [Marat Korsik's Lab Notebook](http://tinyurl.com/OSM-Marat)<br>
 [Joshua Maxwell's Lab Notebook](https://au-mynotebook.labarchives.com/share/Joshua%2520Maxwell%2520Denison/MC4wfDM0NTQ3LzAvVHJlZU5vZGUvMjU4NzEyMTgzfDAuMA==)<br>
 [Chase Smith's Labarchives ELN](https://mynotebook.labarchives.com/share/MCPHS%2520MedChem/MzUxLjB8MzY3Ny8yNzAvVHJlZU5vZGUvNDA0ODg3Njc4OHw4OTEuMA==)<br>
+[Mark Coster's group (Griffith Uni) ELN](https://eln.mcoster.net) - "Login as anonymous visitor" to view  
 [Old document from CRO describing synthetic chemistry of some members of series](http://malaria.ourexperiment.org/data/files/7384/FINAL%20REPORT%20MMV670652.doc)<br>
 
 ## **Biological Evaluations**
