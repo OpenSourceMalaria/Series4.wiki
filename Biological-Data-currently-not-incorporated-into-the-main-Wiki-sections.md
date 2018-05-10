@@ -43,4 +43,4 @@ Below this line are biological evaluations that have been installed on the wiki,
 
 [Single shot potencies GSK June 2014](https://malaria.ourexperiment.org/biological_data/10252/Single_Shot_Potencies_for_Compounds_Submitted_to_GSK.html) plus [July analysis of the actives](https://malaria.ourexperiment.org/biological_data/10456/IC50_determination_of_Compounds_Sent_to_GSK.html) and the [File Mirror on Github](https://github.com/OpenSourceMalaria/Series4/tree/master/Molecule%20Evaluations/2014%20Jun%20GSK%20Single%20Shot)
 
-hERG 2014 potency data (figure in terms of [IC50](https://malaria.ourexperiment.org/biological_data/11075) or [pIC50](https://malaria.ourexperiment.org/biological_data/11081))
+2014 hERG data (figure in terms of [IC50](https://malaria.ourexperiment.org/biological_data/11075) or [pIC50](https://malaria.ourexperiment.org/biological_data/11081)) [file mirror](https://github.com/OpenSourceMalaria/Series4/tree/master/Molecule%20Evaluations/2014%20hERG)
