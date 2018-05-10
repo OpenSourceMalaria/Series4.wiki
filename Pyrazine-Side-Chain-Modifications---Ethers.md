@@ -16,7 +16,7 @@ High potency observed with a number of variants of the Ar-C-C-O side chain. The 
 
 Chris Swain suggested the synthesis of some benzyl ethers. A single benzyl ether was present in the inherited compound set. MMV675959 was made and found to possess moderate activity (By Jo Ubels, [thesis](https://github.com/OpenSourceMalaria/Series4/blob/master/Student%20Reports/2014%20Honours%20Thesis%20Ubels.pdf)). Other benzylic ethers executed thus far are shown below. MMV693148 (OSM-S-346), MMV693149 (OSM-S-347) and MMV693150 (OSM-S-348) [were evaluated at Syngene in 2016](https://malaria.ourexperiment.org/biological_data/14142/Biological_Data_Received_from_Syngene.html).
 
-<a href="url"><img src="https://github.com/OpenSourceMalaria/Series4/blob/master/Wiki%20Files/Benzylic%20Ethers.png?raw=true" align="centre" height="400" ></a>
+<a href="url"><img src="https://github.com/OpenSourceMalaria/Series4/blob/master/Wiki%20Files/SAR%20Pyrazine%20Side%20Chain%20Benzylic%20Spacer.png?raw=true" align="centre" height="400" ></a>
 
 The undesirability of these benzylic ethers was underscored by a further exploration of structures around MMV689977, in which a further three analogs with a pyridyl benzyl ether were evaluated against their counterparts with a simple phenethyl ether, clearly indicating that the benzylic ether eliminated potency.
 
