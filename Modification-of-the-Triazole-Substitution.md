@@ -8,7 +8,7 @@ Attempts at lowering the lipophilicity of the compounds by replacing the triazol
 
 ![Heteroaryl as the Triazole's Aromatic Substituent](http://www.openwetware.org/images/e/e1/Aromatic_Variants_in_Northeast.png)
 
-Where an aromatic ring has been used in this position, it appears that a para-OCF<sub>3</sub> and -OCHF<sub>2</sub> groups generate higher potency than -OCH<sub>3</sub>.
+Where an aromatic ring has been used in this position, it appears that a _para_-OCF<sub>3</sub> and -OCHF<sub>2</sub> groups generate higher potency than -OCH<sub>3</sub> (data from 2014, [ELN entry](https://malaria.ourexperiment.org/biological_data/11216/Evaluation_of_Latest_Series_4_Analogs_in_Ether_and_Amide_Series.html), [file mirror](https://github.com/OpenSourceMalaria/Series4/tree/master/Molecule%20Evaluations/2014%20Nov%20Syngene))
 
 ![Sensitivity to Methoxy Substitution of the Triazole's Aromatic Substituent](http://www.openwetware.org/images/a/a6/CH3_vs_CHF2_vs_CF3_Northeast.png)
 
