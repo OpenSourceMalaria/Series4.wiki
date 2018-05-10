@@ -49,7 +49,7 @@ Syngene May 2016
 
 [Labtrove](https://malaria.ourexperiment.org/biological_data/14142/Biological_Data_Received_from_Syngene.html)
 
-hERG [IC50](https://malaria.ourexperiment.org/biological_data/11075), [pIC50](https://malaria.ourexperiment.org/biological_data/11081)
+hERG 2014 potency data (image in terms of [IC50](https://malaria.ourexperiment.org/biological_data/11075) or [pIC50](https://malaria.ourexperiment.org/biological_data/11081))
 
 ## **Papers**
 
