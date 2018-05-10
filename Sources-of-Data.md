@@ -24,7 +24,9 @@
 
 [2014 (Jun) GSK Single shot potencies](https://malaria.ourexperiment.org/biological_data/10252/Single_Shot_Potencies_for_Compounds_Submitted_to_GSK.html) and [July analysis of the actives](https://malaria.ourexperiment.org/biological_data/10456/IC50_determination_of_Compounds_Sent_to_GSK.html) (all data on Wiki and in Master List, checked by MHT)
 
-[2014 Syngene Potency Received (Nov)](https://malaria.ourexperiment.org/biological_data/11216/Evaluation_of_Latest_Series_4_Analogs_in_Ether_and_Amide_Series.html) and [Sent (Sept)](http://malaria.ourexperiment.org/biological_data/11018/Samples_sent_for_in_vitro_efficacy_evaluation_against_Plasmodium_falciparum_asexual_blood_stage.html)
+[2014 Syngene Potency Received (Nov)](https://malaria.ourexperiment.org/biological_data/11216/Evaluation_of_Latest_Series_4_Analogs_in_Ether_and_Amide_Series.html) and [Sent (Sept)](http://malaria.ourexperiment.org/biological_data/11018/Samples_sent_for_in_vitro_efficacy_evaluation_against_Plasmodium_falciparum_asexual_blood_stage.html) (all data on Wiki and in Master List, checked by MHT)
+
+2014 hERG data (figure in terms of [IC50](https://malaria.ourexperiment.org/biological_data/11075) or [pIC50](https://malaria.ourexperiment.org/biological_data/11081)) [file mirror](https://github.com/OpenSourceMalaria/Series4/tree/master/Molecule%20Evaluations/2014%20hERG)
 
 [2015 (Nov) Syngene Potency](https://malaria.ourexperiment.org/biological_data/13863/Activity_Data_from_Syngene__November_2015_Compounds.html) (all data on Wiki and in Master List, checked by MHT)
 
@@ -49,7 +51,7 @@ Syngene May 2016
 
 [Labtrove](https://malaria.ourexperiment.org/biological_data/14142/Biological_Data_Received_from_Syngene.html)
 
-hERG 2014 potency data (figure in terms of [IC50](https://malaria.ourexperiment.org/biological_data/11075) or [pIC50](https://malaria.ourexperiment.org/biological_data/11081))
+
 
 ## **Papers**
 
