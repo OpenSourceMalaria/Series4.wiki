@@ -49,6 +49,8 @@ Syngene May 2016
 
 [Labtrove](https://malaria.ourexperiment.org/biological_data/14142/Biological_Data_Received_from_Syngene.html)
 
+hERG [IC50](https://malaria.ourexperiment.org/biological_data/11075), [pIC50](https://malaria.ourexperiment.org/biological_data/11081)
+
 ## **Papers**
 
 First paper based on this series is [being written up here](https://github.com/OpenSourceMalaria/OSMSeries4Paper1).
