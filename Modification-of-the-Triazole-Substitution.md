@@ -4,9 +4,9 @@ Attempts at lowering the lipophilicity of the compounds by replacing the triazol
 
 ![Major Changes to the Triazole's Aromatic Substituent](http://www.openwetware.org/images/e/e1/Cycloaliphatic_Triazole_Subst_v3.png)
 
-[One of the original inherited documents](http://malaria.ourexperiment.org/biological_data/7960/post.html) for Series 4 indicated that "heteroaryl" was not tolerated in this position, but the data do not currently support this as a blanket conclusion. Pyridinyl has been found to be a poor substituent, but one inherited compound containing a substituted pyridine was active.
+[One of the original inherited documents](http://malaria.ourexperiment.org/biological_data/7960/post.html) for Series 4 indicated that "heteroaryl" was not tolerated in this position, but the data did support this as a blanket conclusion. Pyridinyl was found in 2014 (file mirror) to be a poor substituent, though one inherited compound containing a substituted pyridine was active.
 
-![Heteroaryl as the Triazole's Aromatic Substituent](http://www.openwetware.org/images/e/e1/Aromatic_Variants_in_Northeast.png)
+<a href="url"><img src="https://github.com/OpenSourceMalaria/Series4/blob/master/Wiki%20Files/SAR%20Pyridine%20in%20Northeast.png?raw=true" align="centre" height="400" ></a>
 
 Where an aromatic ring has been used in this position, it appears that a _para_-OCF<sub>3</sub> and -OCHF<sub>2</sub> groups generate higher potency than -OCH<sub>3</sub> (data from 2014, [ELN entry](https://malaria.ourexperiment.org/biological_data/11216/Evaluation_of_Latest_Series_4_Analogs_in_Ether_and_Amide_Series.html), [file mirror](https://github.com/OpenSourceMalaria/Series4/tree/master/Molecule%20Evaluations/2014%20Nov%20Syngene))
 
