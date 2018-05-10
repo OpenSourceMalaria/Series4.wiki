@@ -10,7 +10,7 @@ Attempts at lowering the lipophilicity of the compounds by replacing the triazol
 
 Where an aromatic ring has been used in this position, it appears that a _para_-OCF<sub>3</sub> and -OCHF<sub>2</sub> groups generate higher potency than -OCH<sub>3</sub> (data from 2014, [ELN entry](https://malaria.ourexperiment.org/biological_data/11216/Evaluation_of_Latest_Series_4_Analogs_in_Ether_and_Amide_Series.html), [file mirror](https://github.com/OpenSourceMalaria/Series4/tree/master/Molecule%20Evaluations/2014%20Nov%20Syngene))
 
-<a href="url"><img src="https://github.com/OpenSourceMalaria/Series4/blob/master/Wiki%20Files/CH3%20vs%20CHF2%20vs%20CF3%20Northeast.png?raw=true" align="centre" height="500" ></a>
+<a href="url"><img src="https://github.com/OpenSourceMalaria/Series4/blob/master/Wiki%20Files/CH3%20vs%20CHF2%20vs%20CF3%20Northeast.png?raw=true" align="centre" height="400" ></a>
 
 Sets of (undergraduate-derived) compounds were evaluated in [2015](https://malaria.ourexperiment.org/biological_data/13863/Activity_Data_from_Syngene__November_2015_Compounds.html) and [2016](https://malaria.ourexperiment.org/biological_data/14142/Biological_Data_Received_from_Syngene.html) with variation in the phenyl ring attached to the triazole while holding the phenethyl ether pyrazine substituent constant, revealing a high level of dependence of potency on the substitution of the phenyl ring. Thus while a _para_-chloro substitution pattern (MMV663915) gave rise to high potency, the other isomers and the des-chloro compound (MMV689970) were not potent. Some (low) potency was observed when there was anything other than C-H in the _para_ position.
 
