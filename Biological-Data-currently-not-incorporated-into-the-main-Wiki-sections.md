@@ -38,11 +38,10 @@ Syngene May 2016
 
 Below this line are biological evaluations that have been installed on the wiki, and are listed as such in the section on [Sources of Data](https://github.com/OpenSourceMalaria/Series4/wiki/Sources-of-Data#biological-evaluations)
 
-[Syngene Nov 2015](https://malaria.ourexperiment.org/biological_data/13863/Activity_Data_from_Syngene__November_2015_Compounds.html) and the [File Mirror on Github](https://github.com/OpenSourceMalaria/Series4/tree/master/Molecule%20Evaluations/2015%20Nov%20Syngene)
-
-
 [Single shot potencies GSK June 2014](https://malaria.ourexperiment.org/biological_data/10252/Single_Shot_Potencies_for_Compounds_Submitted_to_GSK.html) plus [July analysis of the actives](https://malaria.ourexperiment.org/biological_data/10456/IC50_determination_of_Compounds_Sent_to_GSK.html) and the [File Mirror on Github](https://github.com/OpenSourceMalaria/Series4/tree/master/Molecule%20Evaluations/2014%20Jun%20GSK%20Single%20Shot)
 
 2014 hERG data (figure in terms of [IC50](https://malaria.ourexperiment.org/biological_data/11075) or [pIC50](https://malaria.ourexperiment.org/biological_data/11081)) [file mirror](https://github.com/OpenSourceMalaria/Series4/tree/master/Molecule%20Evaluations/2014%20hERG)
 
-[2014 Syngene Potency Received (Nov)](https://malaria.ourexperiment.org/biological_data/11216/Evaluation_of_Latest_Series_4_Analogs_in_Ether_and_Amide_Series.html) and [Sent (Sept)](http://malaria.ourexperiment.org/biological_data/11018/Samples_sent_for_in_vitro_efficacy_evaluation_against_Plasmodium_falciparum_asexual_blood_stage.html) 
+[2014 Syngene Potency Received (Nov)](https://malaria.ourexperiment.org/biological_data/11216/Evaluation_of_Latest_Series_4_Analogs_in_Ether_and_Amide_Series.html) and [Sent (Sept)](http://malaria.ourexperiment.org/biological_data/11018/Samples_sent_for_in_vitro_efficacy_evaluation_against_Plasmodium_falciparum_asexual_blood_stage.html) [file mirror](https://github.com/OpenSourceMalaria/Series4/tree/master/Molecule%20Evaluations/2014%20Nov%20Syngene) 
+
+[Syngene Potency Nov 2015](https://malaria.ourexperiment.org/biological_data/13863/Activity_Data_from_Syngene__November_2015_Compounds.html) and the [File Mirror on Github](https://github.com/OpenSourceMalaria/Series4/tree/master/Molecule%20Evaluations/2015%20Nov%20Syngene)
