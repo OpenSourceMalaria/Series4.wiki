@@ -22,7 +22,7 @@
 
 ## **Biological Evaluations**
 
-[2014 (Jun) GSK Single shot potencies](https://malaria.ourexperiment.org/biological_data/10252/Single_Shot_Potencies_for_Compounds_Submitted_to_GSK.html) (all data on Wiki and in Master List, checked by MHT)
+[2014 (Jun) GSK Single shot potencies](https://malaria.ourexperiment.org/biological_data/10252/Single_Shot_Potencies_for_Compounds_Submitted_to_GSK.html) and [July analysis of the actives](https://malaria.ourexperiment.org/biological_data/10456/IC50_determination_of_Compounds_Sent_to_GSK.html) (all data on Wiki and in Master List, checked by MHT)
 
 [2015 (Nov) Syngene Potency](https://malaria.ourexperiment.org/biological_data/13863/Activity_Data_from_Syngene__November_2015_Compounds.html) (all data on Wiki and in Master List, checked by MHT)
 
