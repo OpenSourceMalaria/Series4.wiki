@@ -30,6 +30,8 @@
 
 [2015 (Nov) Syngene Potency](https://malaria.ourexperiment.org/biological_data/13863/Activity_Data_from_Syngene__November_2015_Compounds.html) (all data on Wiki and in Master List, checked by MHT)
 
+[2016 (June) Syngene Potency](https://malaria.ourexperiment.org/biological_data/14142/Biological_Data_Received_from_Syngene.html) ([sent May 2016](https://malaria.ourexperiment.org/biological_data/14124/Compounds_Shipped_to_Syngene_May_2016.html))
+
 [Metabolic/Physchem Data from Monash](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/484)
 
 Dundee Feb 2018 - [ELN link](https://au-mynotebook.labarchives.com/share/David%2520Smith%2520OSM/MjQ4LjN8MzAxNzEvMTkxL1RyZWVOb2RlLzc1OTA1MzMzMXw2MzAuMw==)
@@ -46,10 +48,6 @@ Syngene-Kirk Correlation Nov 2016
 
 Syngene Nov 2016
 [Labtrove](https://malaria.ourexperiment.org/biological_data/15741/Biological_Data_from_Dundee__November_2016_Compounds.html)
-
-Syngene May 2016
-
-[Labtrove](https://malaria.ourexperiment.org/biological_data/14142/Biological_Data_Received_from_Syngene.html)
 
 
 
