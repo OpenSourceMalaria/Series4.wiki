@@ -30,7 +30,7 @@
 
 [2015 (Nov) Syngene Potency](https://malaria.ourexperiment.org/biological_data/13863/Activity_Data_from_Syngene__November_2015_Compounds.html) (all data on Wiki and in Master List, checked by MHT)
 
-[2016 (June) Syngene Potency](https://malaria.ourexperiment.org/biological_data/14142/Biological_Data_Received_from_Syngene.html) ([sent May 2016](https://malaria.ourexperiment.org/biological_data/14124/Compounds_Shipped_to_Syngene_May_2016.html))
+[2016 (June) Syngene Potency](https://malaria.ourexperiment.org/biological_data/14142/Biological_Data_Received_from_Syngene.html) ([sent May 2016](https://malaria.ourexperiment.org/biological_data/14124/Compounds_Shipped_to_Syngene_May_2016.html)) (all data on Wiki and in Master List, checked by MHT)
 
 [Metabolic/Physchem Data from Monash](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/484)
 
