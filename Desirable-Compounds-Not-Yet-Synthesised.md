@@ -71,7 +71,7 @@ KALFSUSYOZTBSP-UHFFFAOYSA-N
 <img src="http://www.openwetware.org/images/3/31/The_Ketone.png" alt="The Ketone" width="140" height="230">
 
 
-The **Urea** was suggested [here](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/487).
+The **Urea** was suggested [here](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/487). Further planning [here](https://github.com/OpenSourceMalaria/Series4/issues/43)
 ClC(C=C1)=CC=C1C2=NN=C3C=NC=C(NC(NC4=CC=CC=C4)=O)N32
 InChI=1S/C18H13ClN6O/c19-13-8-6-12(7-9-13)17-24-23-16-11-20-10-15(25(16)17)22-18(26)21-14-4-2-1-3-5-14/h1-11H,(H2,21,22,26)
 MNPRTDCYYNHGPG-UHFFFAOYSA-N
