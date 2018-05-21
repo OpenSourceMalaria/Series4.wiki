@@ -1,6 +1,6 @@
 This part of the wiki tracks suggestions of molecules that have yet to be completed. To suggest a molecule, it's best to start an Issue (tab above; use the tag "Molecule Suggestion") so that the suggestion can be explained/justified/debated. If the suggestion is good, the molecule can be added below, the original Issue can be linked and the Issue can be closed.
 
-(Synthetic planning from Nov 2015 can be seen [here](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/358))
+Example synthetic planning threads: [Nov 2015](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/358), [May 2018](https://github.com/OpenSourceMalaria/Series4/issues/40)
 
 The **Tianyi** compound (contains methylated imidazopyrazine core, analogous to MMV669846): Discussion of Desirability: [GHI358](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/358), [GHI390](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/390) [Haverford Planning](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/410)
 OC(C1=CC=CC=C1)COC2=CN=CC3=NC(C)=C(C4=CC=C(OC(F)F)C=C4)N32 InChI=1S/C22H19F2N3O3/c1-14-21(16-7-9-17(10-8-16)30-22(23)24)27-19(26-14)11-25-12-20(27)29-13-18(28)15-5-3-2-4-6-15/h2-12,18,22,28H,13H2,1H3 VGNPLLBRBOUQAA-UHFFFAOYSA-N
