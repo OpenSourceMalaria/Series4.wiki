@@ -78,6 +78,13 @@ MNPRTDCYYNHGPG-UHFFFAOYSA-N
 
 <img src="https://raw.githubusercontent.com/OpenSourceMalaria/Series4/master/Wiki%20Files/Files%20from%20Claire%20Littler/The%20urea.png" alt="The Urea" height="220">
 
+The **Carbamate** was suggested [here](https://github.com/OpenSourceMalaria/Series4/issues/40) and planning [here](https://github.com/OpenSourceMalaria/Series4/issues/43)
+[H]N(C(=O)OC1=CN=CC2=NN=C(N12)C1=CC=C(Cl)C=C1)C1=CC=CC=C1
+InChI=1S/C18H12ClN5O2/c19-13-8-6-12(7-9-13)17-23-22-15-10-20-11-16(24(15)17)26-18(25)21-14-4-2-1-3-5-14/h1-11H,(H,21,25)
+InChIKey=XHDAJNDREKWQAL-UHFFFAOYSA-N
+
+<img src="https://github.com/OpenSourceMalaria/Series4/blob/master/Wiki%20Files/DCNYS/Carbamates.png" alt="The Carbamate" height="220">
+
 The **Chase Difluorobenzamide** [was suggested as a result of the SAR associated with related "reversed amide" compounds](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/487).
 O=C(C1=CC(F)=C(F)C=C1)NC2=CN=CC3=NN=C(C4=CC=C(C#N)C=C4)N32
 InChI=1S/C19H10F2N6O/c20-14-6-5-13(7-15(14)21)19(28)24-16-9-23-10-17-25-26-18(27(16)17)12-3-1-11(8-22)2-4-12/h1-7,9-10H,(H,24,28)
