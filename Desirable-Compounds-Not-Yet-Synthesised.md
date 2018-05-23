@@ -83,7 +83,7 @@ The **Carbamate** was suggested [here](https://github.com/OpenSourceMalaria/Seri
 InChI=1S/C18H12ClN5O2/c19-13-8-6-12(7-9-13)17-23-22-15-10-20-11-16(24(15)17)26-18(25)21-14-4-2-1-3-5-14/h1-11H,(H,21,25)
 InChIKey=XHDAJNDREKWQAL-UHFFFAOYSA-N
 
-<img src="https://github.com/OpenSourceMalaria/Series4/blob/master/Wiki%20Files/DCNYS/Carbamates.png" alt="The Carbamate" height="220">
+<img src="https://github.com/OpenSourceMalaria/Series4/blob/master/Wiki%20Files/DCNYS/The%20Carbamate.png" alt="The Carbamate" height="220">
 
 The **Chase Difluorobenzamide** [was suggested as a result of the SAR associated with related "reversed amide" compounds](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/487).
 O=C(C1=CC(F)=C(F)C=C1)NC2=CN=CC3=NN=C(C4=CC=C(C#N)C=C4)N32
