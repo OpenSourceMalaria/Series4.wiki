@@ -8,7 +8,7 @@ The following five compounds inherited compounds were evaluated in parasite ion 
 
 There is a correlation: compounds inactive in these assays are not potent vs the parasite.
 
-Testing was carried out vs. PfATP4-resistant mutants ([ELN entry](http://malaria.ourexperiment.org/biological_data/10943) and GHI [251](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/251)) in the laboratories of Kiaran Kirk and David Fidock [data here](http://malaria.ourexperiment.org/biological_data/11448/post.html). These results have more recently been complemented by a similar experiment from [Chase Smith and the Broad Institute](https://github.com/OpenSourceMalaria/Series4/issues/16), also indicating a shared MoA.
+Three Series 4 compounds were evaluated against four resistant strains (Dd2 parent and three different PfATP4 mutants) ([ELN entry](http://malaria.ourexperiment.org/biological_data/10943) and GHI [251](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/251)) in the laboratories of Kiaran Kirk and David Fidock [data here](http://malaria.ourexperiment.org/biological_data/11448/post.html). The compounds were found to have reduced efficacy against the PfATP4 mutants when compared to the parent Dd2 strain. These results have more recently been complemented by a similar experiment from [Chase Smith and the Broad Institute](https://github.com/OpenSourceMalaria/Series4/issues/16), also indicating a shared MoA.
 
 Following the synthesis of the 18 compounds for the [Frontrunners campaign](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/400) in 2016, these and another 18 novel compounds were evaluated in the Ion Regulation assay. Data is posted [here](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/477).
 
