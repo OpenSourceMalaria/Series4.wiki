@@ -1,6 +1,6 @@
 # **Mechanism of Action: Possible PfATP4 Activity Deduced from Parasite Ion Regulation Assays**
 
-The following five compounds were evaluated in parasite ion regulation assays in the [Kirk Laboratory](http://biology.anu.edu.au/research/labs/kirk-lab-membrane-transport-parasites); the hypothesis is that PfATP4 is a Na<sup>+</sup> ATPase that exports Na<sup>+</sup> and imports H<sup>+</sup> (or equivalent) and that the effects of the compounds on Na<sup>+</sup> concentration and pH are attributable to inhibition of this activity. Structures, potency, metabolism/solubility and raw PfATP4 assay data are [here](http://malaria.ourexperiment.org/biological_data/7934/).
+The following five compounds inherited compounds were evaluated in parasite ion regulation assays in the [Kirk Laboratory](http://biology.anu.edu.au/research/labs/kirk-lab-membrane-transport-parasites) in 2013, with a subsequent set of seven compounds evaluated in 2014; the hypothesis is that PfATP4 is a Na<sup>+</sup> ATPase that exports Na<sup>+</sup> and imports H<sup>+</sup> (or equivalent) and that the effects of the compounds on Na<sup>+</sup> concentration and pH are attributable to inhibition of this activity. Structures, potency, metabolism/solubility and raw PfATP4 assay data are [here](http://malaria.ourexperiment.org/biological_data/7934/).
 
 ![Compounds so far Evaluated in the Kirk Ion Regulation Assay](http://www.openwetware.org/images/5/5d/Updated_PfATP4_Activities.jpg)
 
@@ -9,6 +9,12 @@ The following five compounds were evaluated in parasite ion regulation assays in
 There is a correlation: compounds inactive in these assays are not potent vs the parasite.
 
 Testing was carried out vs. PfATP4-resistant mutants ([ELN entry](http://malaria.ourexperiment.org/biological_data/10943) and GHI [251](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/251)) in the laboratories of Kiaran Kirk and David Fidock [data here](http://malaria.ourexperiment.org/biological_data/11448/post.html). These results have more recently been complemented by a similar experiment from [Chase Smith and the Broad Institute](https://github.com/OpenSourceMalaria/Series4/issues/16), also indicating a shared MoA.
+
+Following the synthesis of the 18 compounds for the [Frontrunners campaign](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/400) in 2016, these and another 18 novel compounds were evaluated in the Ion Regulation assay. Data is posted [here](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/477).
+
+![](https://raw.githubusercontent.com/OpenSourceMalaria/Series4/master/Wiki%20Files/PfATP4_2016.png)
+
+~92% of the 2016 data set shows correlation between potency and PfATP4 activity. **However**, the three compounds highlighted in red appear to not follow this trend, with them having activity in one assay but not the other.
 
 [PfATP4 is the apparent target of a number of different chemotypes](http://www.sciencedirect.com/science/article/pii/S2211320715300051).
 
