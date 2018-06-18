@@ -11,7 +11,7 @@
 ## **Lab Notebooks**
 
 [The principal Labtrove ELN](http://malaria.ourexperiment.org/triazolopyrazine_se)<br>
-[Ed Tse's Labarchives ELN](https://au-mynotebook.labarchives.com/share/Edwin%2520Tse/MTYzLjh8MTUwOS8xMjYvVHJlZU5vZGUvMjUxNDEwNDEwOHw0MTUuOA==)<br>
+[Ed Tse's Labarchives ELN](https://au-mynotebook.labarchives.com/share/Edwin%2520Tse/MTYzLjh8MTUwOS8xMjYvVHJlZU5vZGUvMjUxNDEwNDEwOHw0MTUuOA==) Short URL: https://tinyurl.com/OSM-Ed-Tse<br>
 [Jasper Tyler's Lab Notebook](https://au-mynotebook.labarchives.com/share/Jasper%2520Tyler%2520OSM%2520Project/MC4wfDI1NDI0LzAvVHJlZU5vZGUvMTUwOTcxNjE4OXwwLjA=)<br>
 [Marat Korsik's Lab Notebook](http://tinyurl.com/OSM-Marat)<br>
 [David Smith's Lab Notebook](https://au-mynotebook.labarchives.com/share/David%2520Smith%2520OSM/NTAuN3wzMDE3MS8zOS9UcmVlTm9kZS8yNDQ0Njg5OTg2fDEyOC43)<br>
