@@ -30,7 +30,7 @@ The benzylic functionalised derivatives **40** and **41** were hypothesised to b
 
 ![](https://user-images.githubusercontent.com/11593225/42131816-738e22bc-7d4e-11e8-96d2-3d2958250646.png)
 
-With the failure of using catalytic methods to functionalise the substrate, we turned to a reagent-based method. Dimethyldioxirane (DMDO) (42) and methyl(trifluoromethyl)dioxirane (TFDO) (43) are three-membered ring peroxides, used as effective mild oxidising reagents with a wide variety of applications. 
+With the failure of using catalytic methods to functionalise the substrate, we turned to a reagent-based method. Dimethyldioxirane (DMDO) (**42**) and methyl(trifluoromethyl)dioxirane (TFDO) (**43**) are three-membered ring peroxides, used as effective mild oxidising reagents with a wide variety of applications. 
 
 TFDO is a similar oxidant to DMDO, but is more electrophilic due to the highly electron-withdrawing CF3 group, making it a useful alternative where DMDO fails. Rather than hydrogen-atom transfer, the mechanism of these reagents occurs through electrophilic oxygen atom transfer
 
