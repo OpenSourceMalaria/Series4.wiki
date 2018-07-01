@@ -6,6 +6,10 @@ Further, innate methodologies such as hydrogen-atom transfer are biomimetic in t
 
 _Images and compound numbering are directly from thesis and so may not be in numerical order_
 
+
+***
+
+
 # C-H Hydroxylation
 
 The late-stage installation of a hydroxyl group (-OH) into a drug-like molecule is a major area of research within the field of LSF. Hydroxylation can improve a lead compound's drug-like properties by increasing hydrophilicity, or by providing hydrogen bond donor and acceptor motifs to the molecule to better affect target-binding. As a reactive polar protic group, hydroxyl typically requires protection when installed in earlier stages. Despite the obvious advantages of a late-stage method of C-H hydroxylation, there are still only a few methods able to perform such a transformation under mild conditions. 
