@@ -8,6 +8,7 @@ To produce a hydroxylated derivative of an active OSM Series 4 compound, we used
 
 The two catalysts used have both previously demonstrated hydrogen substitution at unactivated aliphatic positions. The first catalyst, Fe(II)PDP (AKA Chen-White catalyst, 5) was chosen for its ability to hydroxylate unactivated sp3 C-H positions on complex molecules with high regioselectivity. The second catalyst, Fe(II)TPA was chosen for its ability to functionalise simple substrates with low selectivity, forming hydroxylated products at C-H centres in simple alkanes like trans-1,2-dimethylcyclohexane with secondary and tertiary alcohols in a 1:1 ratio, and with retention of stereochemistry for tertiary functionalisation. Using the iterative addition protocol (described in the original Chen-White paper) for both catalysts was resulted in an intractable mixture that did not contain derivatised products. 
 
+![](https://user-images.githubusercontent.com/11593225/42131816-738e22bc-7d4e-11e8-96d2-3d2958250646.png)
 
 
 
