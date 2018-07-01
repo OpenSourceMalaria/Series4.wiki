@@ -32,7 +32,7 @@ The benzylic functionalised derivatives **40** and **41** were hypothesised to b
 
 With the failure of using catalytic methods to functionalise the substrate, we turned to a reagent-based method. Dimethyldioxirane (DMDO) (**42**) and methyl(trifluoromethyl)dioxirane (TFDO) (**43**) are three-membered ring peroxides, used as effective mild oxidising reagents with a wide variety of applications. 
 
-TFDO is a similar oxidant to DMDO, but is more electrophilic due to the highly electron-withdrawing CF3 group, making it a useful alternative where DMDO fails. Rather than hydrogen-atom transfer, the mechanism of these reagents occurs through electrophilic oxygen atom transfer
+TFDO is a similar oxidant to DMDO, but is more electrophilic due to the highly electron-withdrawing CF3 group, making it a useful alternative where DMDO fails. Rather than hydrogen-atom transfer, the mechanism of these reagents occurs through electrophilic oxygen-atom transfer
 
 Due to their sensitivity to heat and light, they are usually synthesised in low yield in a dilute solution with acetone/trifluoroacetone, by oxidation of acetone/trifluoroacetone with oxone (AKA potassium peroxymonosulfate). The volatile product is collected at -78 °C as a distillate via a cold finger condenser. Special care must be taken to ensure glassware is free of any trace metal contaminants, and that the reaction is shielded from light.
 
