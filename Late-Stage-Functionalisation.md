@@ -1,6 +1,6 @@
 A late-stage functionalisation strategy was assessed for its ability to diversify OSM Series 4 compounds, exploring methods of C-H hydroxylation, fluorination and trifluoromethylation. 
 
-Methods of C-H substitution that occur through innate reactivity pathways were specifically explored, as it was hoped that such reactivity patterns would exhibit regionon-selectivity. Such non-selectivity would be advantageous for a drug development strategy, as it would allow the rapid synthesis of derivatives to be assessed for biological activity. 
+Methods of C-H substitution that occur through innate reactivity pathways were specifically explored, as it was hoped that such reactivity patterns would exhibit regio-nonselectivity. Such non-selectivity would be advantageous for a drug development strategy, as it would allow the rapid synthesis of derivatives to be assessed for biological activity. 
 
 Further, innate methodologies such as hydrogen-atom transfer are biomimetic in their substitution pattern, reacting similarly to cytochrome P450 enzymes. This was hoped to confer enhanced metabolic stability to the derived molecules by substitution with a metabolically resistant atom (fluorine, deuterium, etc.).
 
