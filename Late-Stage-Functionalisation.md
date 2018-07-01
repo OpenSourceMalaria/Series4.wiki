@@ -4,7 +4,7 @@ Methods of C-H substitution that occur through innate reactivity pathways were s
 
 Further, innate methodologies such as hydrogen-atom transfer are biomimetic in their substitution pattern, reacting similarly to cytochrome P450 enzymes. This was hoped to confer enhanced metabolic stability to the derived molecules by substitution with a metabolically resistant atom (fluorine, deuterium, etc.).
 
-A metric for the comparison of the ability of a reaction to form many derivatives in good yield was developed, the reaction non-selectivity score (RNS). It can be easily computed in three steps, for example, where a reaction has formed three products, n1, n2, n3 and n4 with yields of 8%, 18%, 22% and 33% respectively, acomparison to ideal product formation can be made in three steps as follows:
+A metric for the comparison of the ability of a reaction to form many derivatives in good yield was developed, the reaction non-selectivity score (RNS). It can be easily computed in three steps, for example, where a reaction has formed three products, n1, n2, n3 and n4 with yields of 8%, 18%, 22% and 33% respectively, a comparison to ideal product formation can be made in three steps as follows:
 
 ![](https://user-images.githubusercontent.com/11593225/42133137-dcef155e-7d67-11e8-9d8c-2ddbe8e32f3c.png)
 
