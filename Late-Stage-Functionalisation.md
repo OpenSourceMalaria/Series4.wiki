@@ -49,7 +49,7 @@ The low yield of this reaction was hypothesised to be due to catalytic decomposi
 # C-H Fluorination
 
 
-
+A photocatalytic method using tetrabutylammonium decatungstate ((NBu)4W10O32, TBADT)
 
 
 
