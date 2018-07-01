@@ -19,5 +19,7 @@ Due to their sensitivity to heat and light, they are usually synthesised in low 
 
 Attempts at using DMDO to afford a hydroxylated product of an OSM Series 4 compound were unsuccessful, with no conversion of starting material taking place. However, TFDO produced an oxidised derivative of 20 in low yield (23%).
 
+![](https://user-images.githubusercontent.com/11593225/42131891-ce746cbc-7d4f-11e8-87ca-70be60e75347.png)
+
 
 Photochemical possibilities have been discussed in ([Feb, May 2018](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/560))
