@@ -4,8 +4,13 @@ Methods of C-H substitution that occur through innate reactivity pathways were s
 
 Further, innate methodologies such as hydrogen-atom transfer are biomimetic in their substitution pattern, reacting similarly to cytochrome P450 enzymes. This was hoped to confer enhanced metabolic stability to the derived molecules by substitution with a metabolically resistant atom (fluorine, deuterium, etc.).
 
-_Images and compound numbering are directly from thesis and so may not be in consecutive order_
+A metric for the comparison of the ability of a reaction to form many derivatives in good yield was developed, the reaction non-selectivity score (RNS). It can be easily computed in three steps, for example, where a reaction has formed three products, n1, n2, n3 and n4 with yields of 8%, 18%, 22% and 33% respectively, acomparison to ideal product formation can be made in three steps as follows:
 
+![](https://user-images.githubusercontent.com/11593225/42133137-dcef155e-7d67-11e8-9d8c-2ddbe8e32f3c.png)
+
+The use of a metric to define reaction success for multi-product forming reactions allows quantitative analysis to be used to improve total reaction yield, for example, by using it as the response variable in a design of experiments (DOE) protocol.
+
+_Images and compound numbering are directly from honours thesis (Conor Graham, University of Sydney) and so may not be in consecutive order._
 
 ***
 
@@ -21,7 +26,7 @@ The two catalysts used have both previously demonstrated hydrogen substitution a
 
 ![](https://user-images.githubusercontent.com/11593225/42132963-23a29c80-7d65-11e8-9e5f-becf2de879d0.png)
 
-Using the iterative addition protocol (described in the original Chen-White paper) for both catalysts resulted in an intractable mixture that did not contain derivatised products. Starting material (58%) was reclaimed from the reaction using Fe(II)TPA as catalyst, while none reclaimed using Fe(II)PDP. Longer reaction times and slower oxidant addition times did not significantly affect the outcome.
+Using the iterative addition protocol (described in the original Chen-White paper) for both catalysts resulted in an intractable mixture that did not contain derivatised products. Starting material (58%) was reclaimed from the reaction using Fe(II)TPA as catalyst, while none was reclaimed using Fe(II)PDP. Longer reaction times and slower oxidant addition times did not significantly affect the outcome.
 
 ![](https://user-images.githubusercontent.com/11593225/42131816-738e22bc-7d4e-11e8-96d2-3d2958250646.png)
 
@@ -29,7 +34,7 @@ With the failure of using catalytic methods to functionalise the substrate, we t
 
 TFDO is a similar oxidant to DMDO, but is more electrophilic due to the highly electron-withdrawing CF3 group, making it a useful alternative where DMDO fails. Rather than hydrogen-atom transfer, the mechanism of these reagents occurs through electrophilic oxygen atom transfer
 
-Due to their sensitivity to heat and light, they are usually synthesised in low yield in a dilute solution with acetone/trifluoroacetone, by oxidation of acetone/trifluoroacetone with oxone (AKA potassium peroxymonosulfate). The volatile product is collected at -78 °C as a distillate via a cold finger condenser. Care must be taken to ensure glassware is free of any trace metal contaminants.
+Due to their sensitivity to heat and light, they are usually synthesised in low yield in a dilute solution with acetone/trifluoroacetone, by oxidation of acetone/trifluoroacetone with oxone (AKA potassium peroxymonosulfate). The volatile product is collected at -78 °C as a distillate via a cold finger condenser. Special care must be taken to ensure glassware is free of any trace metal contaminants, and that the reaction is shielded from light.
 
 ![](https://user-images.githubusercontent.com/11593225/42131855-1c892826-7d4f-11e8-8fa0-1c14b5181215.png)
 
@@ -47,7 +52,7 @@ The low yield of this reaction was hypothesised to be due to catalytic decomposi
 
 # C-H Fluorination
 
-A photocatalytic method using tetrabutylammonium decatungstate ((NBu)4W10O32, TBADT) as photocatalyst and _N_-fluorobenzenesulfonimide as a source of electrophilic fluorine was trialled, using ibuprofen methyl-ester as a model compound. The reaction succeeded with 60% conversion according to an analysis of the crude reaction mixture by 1H NMR spectroscopy.
+A photocatalytic method using tetrabutylammonium decatungstate ((NBu)4W10O32, TBADT) as photocatalyst and _N_-fluorobenzenesulfonimide as a source of electrophilic fluorine was trialled, using ibuprofen methyl-ester (**11**) as a model compound. The reaction succeeded with 60% conversion according to an analysis of the crude reaction mixture by 1H NMR spectroscopy.
 
 ![](https://user-images.githubusercontent.com/11593225/42132748-577087c4-7d61-11e8-9ea5-475b07276b4d.png)
 
@@ -88,6 +93,15 @@ Interestingly, when we performed the _same_ procedure on 20, we were surprised t
 ![](https://user-images.githubusercontent.com/11593225/42132927-3b3d331a-7d64-11e8-8b42-efbfe922d880.png)
 
 The very small isolated yield of this reaction is not indicative of conversion, which was near complete; isolation of the product was difficult due to its co-elution with two other products that were not isolated or fully characterised. LCMS analysis was performed on the crude reaction mixture to assess the presence of other compounds (Appendix A.3). Ions with m/z values 519 and 587 indicate di- or tri-trifluoromethylated products. The ratio of the areas under their peaks, monitored at 254 nm was 8.6:3.5:1, indicating a favourable RNS(3) of 36%. Neither the di- or tri-trifluoromethylated products could be isolated in the time available but this separation is clearly of importance for future work. Analysis showed no other ions with the same mass as the isolated mono-functionalised product, suggesting no other (separable) regioisomers were present.
+
+***
+
+# Present Conclusion
+
+A number of LSF strategies were assessed, successfully establishing preparative and analytical methods towards the non-selective functionalisation of C–H bonds in drug-like molecules. These methods were used to generate several LSF-derived compounds, providing useful SAR data to a currently-active medicinal chemistry campaign.
+
+Identification and isolation of regioisomers of derivatised products was not successful, although multi-functionalised trifluoromethylated derivatives of **20** were identified by LC-MS. 
+
 
 
 Photochemical possibilities have been discussed in ([Feb, May 2018](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/560))
