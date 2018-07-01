@@ -12,18 +12,21 @@ _Images and compound numbering are directly from thesis and so may not be in con
 
 # C-H Hydroxylation
 
-The late-stage installation of a hydroxyl group (-OH) into a drug-like molecule is a major area of research within the field of LSF. Hydroxylation can improve a lead compound's drug-like properties by increasing hydrophilicity, or by providing hydrogen bond donor and acceptor motifs to the molecule to better affect target-binding. As a reactive polar protic group, hydroxyl typically requires protection when installed in earlier stages. Despite the obvious advantages of a late-stage method of C-H hydroxylation, there are still only a few methods able to perform such a transformation under mild conditions. 
+The late-stage installation of a hydroxyl group (-OH) into a drug-like molecule is a major area of research within the field of LSF. Hydroxylation can improve a lead compound's drug-like properties by increasing hydrophilicity, or by providing hydrogen bond donor and acceptor motifs to the molecule to better affect target-binding. 
+
+As a reactive polar protic group, hydroxyl typically requires protection when installed in earlier stages. Despite the obvious advantages of a late-stage method of C-H hydroxylation, there are still only a few methods able to perform such a transformation under mild conditions. 
+
 To produce a hydroxylated derivative of an active OSM Series 4 compound, we used two catalyst-based strategies, and two reagent-based strategies. 
 
 The two catalysts used have both previously demonstrated hydrogen substitution at unactivated aliphatic positions. The first catalyst, Fe(II)PDP (AKA Chen-White catalyst, 5) was chosen for its ability to hydroxylate unactivated sp3 C-H positions on complex molecules with high regioselectivity, while the second catalyst, Fe(II)TPA was chosen for its ability to functionalise simple substrates with low selectivity. The benzylic functionalised derivatives **40** and **41** were hypothesised to be the major products.
 
-Using the iterative addition protocol (described in the original Chen-White paper) for both catalysts was resulted in an intractable mixture that did not contain derivatised products. Starting material (58%) was reclaimed from the reaction using Fe(II)TPA as catalyst, while none reclaimed using Fe(II)PDP. Longer reaction times and slower oxidant addition times did not significantly affect the outcome.
+Using the iterative addition protocol (described in the original Chen-White paper) for both catalysts resulted in an intractable mixture that did not contain derivatised products. Starting material (58%) was reclaimed from the reaction using Fe(II)TPA as catalyst, while none reclaimed using Fe(II)PDP. Longer reaction times and slower oxidant addition times did not significantly affect the outcome.
 
 ![](https://user-images.githubusercontent.com/11593225/42131816-738e22bc-7d4e-11e8-96d2-3d2958250646.png)
 
 With the failure of using catalytic methods to functionalise the substrate, we turned to a reagent-based method. Dimethyldioxirane (DMDO) (42) and methyl(trifluoromethyl)dioxirane (TFDO) (43) are three-membered ring peroxides, used as effective mild oxidising reagents with a wide variety of applications. TFDO is a similar oxidant to DMDO, but is more electrophilic due to the highly electron-withdrawing CF3 group, making it a useful alternative where DMDO fails. Rather than hydrogen-atom transfer, the mechanism of these reagents occurs through electrophilic oxygen atom transfer
 
-Due to their sensitivity to heat and light, they are usually synthesised in low yield in a dilute solution with acetone/trifluoroacetone, by oxidation of acetone/trifluoroacetone with oxone (AKA potassium peroxymonosulfate). The volatile product is collected at -78 °C as a distillate via a cold finger condenser (Appendix A.8). Care must be taken to ensure glassware is free of any trace metal contaminants.
+Due to their sensitivity to heat and light, they are usually synthesised in low yield in a dilute solution with acetone/trifluoroacetone, by oxidation of acetone/trifluoroacetone with oxone (AKA potassium peroxymonosulfate). The volatile product is collected at -78 °C as a distillate via a cold finger condenser. Care must be taken to ensure glassware is free of any trace metal contaminants.
 
 ![](https://user-images.githubusercontent.com/11593225/42131855-1c892826-7d4f-11e8-8fa0-1c14b5181215.png)
 
