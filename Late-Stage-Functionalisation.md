@@ -49,7 +49,42 @@ The low yield of this reaction was hypothesised to be due to catalytic decomposi
 # C-H Fluorination
 
 
-A photocatalytic method using tetrabutylammonium decatungstate ((NBu)4W10O32, TBADT)
+A photocatalytic method using tetrabutylammonium decatungstate ((NBu)4W10O32, TBADT) as photocatalyst and _N_-fluorobenzenesulfonimide as a source of electrophilic fluorine was trialled, using ibuprofen methyl-ester as a model compound. The reaction succeeded with 60% conversion according to an analysis of the crude reaction mixture by 1H NMR spectroscopy.
+
+![](https://user-images.githubusercontent.com/11593225/42132748-577087c4-7d61-11e8-9ea5-475b07276b4d.png)
+
+When the same reaction was attempted on an active substrate, the reaction did not progress, with no new peaks observed in the 19F NMR spectrum of the crude reaction mixture. A small amount of an uncharacterised, intractable mixture of non-fluorine containing products eluted in hexanes, suggesting possible photo-decomposition of the starting material. 
+
+
+***
+
+# C-H Trifluoromethylation
+
+As an alternative to reactions which form C–F bonds, we investigated strategies for the formation of the C-CF3 group instead. Despite a major concern of the OSM Series 4 compounds being their high lipophilicity, trifluoromethylation may still provide important new SAR data and permit the probing of positions on the molecule that are important for metabolic clearance. We explored a radical trifluoromethylation strategy, following a recent modification of an older reaction, which uses sodium trifluoromethanesulfinate as reagent. 
+
+We applied this reaction to our model compound 19, to assess the regioselectivity of the reaction on a compound with more than one heterocycle. Two additions of Langlois’ salt (7 equivalents) and two additions dropwise of tert-butylhydroperoxide (12 equivalents) yielded a single major product in 29% yield after 48 hours’ reaction time, with a small recovery of starting material (16%). The structure of the major product was proven by X-ray crystallography, generating the first structure of a Series 4 compound derived from a late stage functionalization. Functionalisation was shown to occur at the C8 position
+
+![](https://user-images.githubusercontent.com/11593225/42132814-9745a68a-7d62-11e8-988c-c763e323a63c.png)
+
+With the X-ray structure of the starting material, and a comparison showed only minor changes to the molecule conformation resulting from the substitution of the aromatic hydrogen with the CF3 group. For example, the dihedral angle between the planes occupied by the triazolopyrazine and pendant aromatic rings. 
+
+When **46** was evaluated for biological activity, it was found to have no activity (> 10 μM), which was unsurprising considering the parent compound, **19**, also had no activity (> 10 μM).
+
+19F NMR spectroscopy of the crude reaction mixture showed trace amounts of other fluorinated material, with a single main singlet peak at d –66.64 ppm, while baseline spots and streaking visualised on TLC further supported the idea of competitive pathways. A possible source of side-products is from the decomposition of the tert-butylhydroperoxide to isobutene, leading to a fluoroalkyl radical adduct that can add itself to aromatic rings, though such species were not specifically identified in our procedure.
+
+We hypothesised that attack occurred at the C8 position rather than the C6 position for the following reasons: 
+*  First, the heteroaromatic core is more electron rich, as compared to the pyridine ring: the electronegativity of the pyridine nitrogen makes the adjacent C–H bonds comparatively electron poor, while the two C–H groups of the core benefit from electron donation through the ether side-group. It may be further stabilised through delocalisation of p-electrons from the adjacent triazolo ring. For this reason, the heteroaromatic core may be more prone to attack by an electrophilic radical such as •CF3 than the pyridine side-group.
+*  Second, the resonance structures generated from attack at the C8-position may be more stable than the C6-position. Attack at the alpha-ether positon generates a structure for which there are two resonance forms with partially-positively charged radicals (on the ring-**N** and on the ether-**O**). The electron deficiency of these atoms destabilises these resonance structures. Attack at the C8 position is comparatively more stabilised, resulting in resonance forms with a partially-positive radical on only the oxygen: the nitrogen-centred radical occurring from attack at the para-position is stabilised by favourable p-system interactions from its remaining lone-pair.
+* Third, approach of the •CF3 radical to the heteroaromatic ring system may also be affected by steric factors. Attack at the alpha-ether position may be less likely due to unfavourable steric issues arising from the attached phenyl ethyl ether group, which blocks attack from one side, while the C8-position has no such hindrance. Further, the high barrier to inversion of the pyramidal •CF3 radical may slow substitutions where steric factors are involved.
+
+![](https://user-images.githubusercontent.com/11593225/42132904-e03b681a-7d63-11e8-9ade-cfd6125208ec.png)
+
+The ease and lower costs of this procedure, as compared to other methods, as well as the simplicity of product isolation, demonstrates this procedure to be a useful tool in the LSF toolbox for trifluoromethylation.
+
+Interestingly, when we performed the _same_ procedure on 20, we were surprised to find that reaction did _not_ proceed in the same dichloromethane (DCM)/water (2.5:1) mixture as described for the general procedure of the original report. A dimethyl sulfoxide (DMSO)/water (4:1) mixture was employed instead, following suggestion from the original paper. Despite a more tedious work-up procedure (extensive washing of the organic layer with a water/ice mixture), this solvent mixture allowed conversion to a trifluoromethylated derivative in a yield of 4%.
+
+![](https://user-images.githubusercontent.com/11593225/42132927-3b3d331a-7d64-11e8-8b42-efbfe922d880.png)
+
 
 
 
