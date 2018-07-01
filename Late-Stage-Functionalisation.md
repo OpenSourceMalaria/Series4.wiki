@@ -1,3 +1,14 @@
-This page needs a major section for Conor Graham's work on late stage functionalisation (LSF) approaches.
+A late-stage functionalisation strategy was assessed for its ability to diversify OSM Series 4 compounds, exploring methods of C-H hydroxylation, fluorination and trifluoromethylation. Methods of C-H substitution that occur through innate reactivity pathways were specifically explored, as it was hoped that such reactivity patterns would exhibit regionon-selectivity. Such non-selectivity would be advantageous for a drug development strategy, as it would allow the rapid synthesis of derivatives to be assessed for biological activity. Further, innate methodologies such as hydrogen-atom transfer are biomimetic in their substitution pattern, reacting similarly to cytochrome P450 enzymes. This was hoped to confer enhanced metabolic stability to the derived molecules by substitution with a metabolically resistant atom (fluorine, deuterium, etc.).
+
+
+# C-H Hydroxylation
+
+The late-stage installation of a hydroxyl group (-OH) into a drug-like molecule is a major area of research within the field of LSF. Hydroxylation can improve a lead compound's drug-like properties by increasing hydrophilicity, or by providing hydrogen bond donor and acceptor motifs to the molecule to better affect target-binding. As a reactive polar protic group, hydroxyl typically requires protection when installed in earlier stages. Despite the obvious advantages of a late-stage method of C-H hydroxylation, there are still only a few methods able to perform such a transformation under mild conditions. 
+To produce a hydroxylated derivative of an active OSM Series 4 compound, we used two catalyst-based strategies, and two reagent-based strategies. 
+
+The two catalysts used have both previously demonstrated hydrogen substitution at unactivated aliphatic positions. The first catalyst, Fe(II)PDP (AKA Chen-White catalyst, 5) was chosen for its ability to hydroxylate unactivated sp3 C-H positions on complex molecules with high regioselectivity. The second catalyst, Fe(II)TPA was chosen for its ability to functionalise simple substrates with low selectivity, forming hydroxylated products at C-H centres in simple alkanes like trans-1,2-dimethylcyclohexane with secondary and tertiary alcohols in a 1:1 ratio, and with retention of stereochemistry for tertiary functionalisation. Using the iterative addition protocol (described in the original Chen-White paper) for both catalysts was resulted in an intractable mixture that did not contain derivatised products. 
+
+
+
 
 Photochemical possibilities have been discussed in ([Feb, May 2018](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/560))
