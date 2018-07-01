@@ -37,6 +37,11 @@ Unfortunately, this compound did not exhibit biological activity. Previous attem
 ![](https://user-images.githubusercontent.com/11593225/42131891-ce746cbc-7d4f-11e8-87ca-70be60e75347.png)
 
 
+The low yield of this reaction was hypothesised to be due to catalytic decomposition of the reagent through N-oxide formation.
+
+![](https://user-images.githubusercontent.com/11593225/42132017-aab8716c-7d52-11e8-8a13-ebc39f89ce4f.png)
+
+
 
 ***
 
