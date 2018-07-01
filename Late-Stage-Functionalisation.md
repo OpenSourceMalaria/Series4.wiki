@@ -24,7 +24,9 @@ Using the iterative addition protocol (described in the original Chen-White pape
 
 ![](https://user-images.githubusercontent.com/11593225/42131816-738e22bc-7d4e-11e8-96d2-3d2958250646.png)
 
-With the failure of using catalytic methods to functionalise the substrate, we turned to a reagent-based method. Dimethyldioxirane (DMDO) (42) and methyl(trifluoromethyl)dioxirane (TFDO) (43) are three-membered ring peroxides, used as effective mild oxidising reagents with a wide variety of applications. TFDO is a similar oxidant to DMDO, but is more electrophilic due to the highly electron-withdrawing CF3 group, making it a useful alternative where DMDO fails. Rather than hydrogen-atom transfer, the mechanism of these reagents occurs through electrophilic oxygen atom transfer
+With the failure of using catalytic methods to functionalise the substrate, we turned to a reagent-based method. Dimethyldioxirane (DMDO) (42) and methyl(trifluoromethyl)dioxirane (TFDO) (43) are three-membered ring peroxides, used as effective mild oxidising reagents with a wide variety of applications. 
+
+TFDO is a similar oxidant to DMDO, but is more electrophilic due to the highly electron-withdrawing CF3 group, making it a useful alternative where DMDO fails. Rather than hydrogen-atom transfer, the mechanism of these reagents occurs through electrophilic oxygen atom transfer
 
 Due to their sensitivity to heat and light, they are usually synthesised in low yield in a dilute solution with acetone/trifluoroacetone, by oxidation of acetone/trifluoroacetone with oxone (AKA potassium peroxymonosulfate). The volatile product is collected at -78 °C as a distillate via a cold finger condenser. Care must be taken to ensure glassware is free of any trace metal contaminants.
 
@@ -36,18 +38,13 @@ Unfortunately, this compound did not exhibit biological activity. Previous attem
 
 ![](https://user-images.githubusercontent.com/11593225/42131891-ce746cbc-7d4f-11e8-87ca-70be60e75347.png)
 
-
 The low yield of this reaction was hypothesised to be due to catalytic decomposition of the reagent through N-oxide formation.
 
 ![](https://user-images.githubusercontent.com/11593225/42132017-aab8716c-7d52-11e8-8a13-ebc39f89ce4f.png)
 
-
-
 ***
 
-
 # C-H Fluorination
-
 
 A photocatalytic method using tetrabutylammonium decatungstate ((NBu)4W10O32, TBADT) as photocatalyst and _N_-fluorobenzenesulfonimide as a source of electrophilic fluorine was trialled, using ibuprofen methyl-ester as a model compound. The reaction succeeded with 60% conversion according to an analysis of the crude reaction mixture by 1H NMR spectroscopy.
 
@@ -55,14 +52,15 @@ A photocatalytic method using tetrabutylammonium decatungstate ((NBu)4W10O32, TB
 
 When the same reaction was attempted on an active substrate, the reaction did not progress, with no new peaks observed in the 19F NMR spectrum of the crude reaction mixture. A small amount of an uncharacterised, intractable mixture of non-fluorine containing products eluted in hexanes, suggesting possible photo-decomposition of the starting material. 
 
-
 ***
 
 # C-H Trifluoromethylation
 
-As an alternative to reactions which form C–F bonds, we investigated strategies for the formation of the C-CF3 group instead. Despite a major concern of the OSM Series 4 compounds being their high lipophilicity, trifluoromethylation may still provide important new SAR data and permit the probing of positions on the molecule that are important for metabolic clearance. We explored a radical trifluoromethylation strategy, following a recent modification of an older reaction, which uses sodium trifluoromethanesulfinate as reagent. 
+As an alternative to reactions which form C–F bonds, we investigated strategies for the formation of the C-CF3 group instead. Despite a major concern of the OSM Series 4 compounds being their high lipophilicity, trifluoromethylation may still provide important new SAR data and permit the probing of positions on the molecule that are important for metabolic clearance. 
 
-We applied this reaction to our model compound 19, to assess the regioselectivity of the reaction on a compound with more than one heterocycle. Two additions of Langlois’ salt (7 equivalents) and two additions dropwise of tert-butylhydroperoxide (12 equivalents) yielded a single major product in 29% yield after 48 hours’ reaction time, with a small recovery of starting material (16%). The structure of the major product was proven by X-ray crystallography, generating the first structure of a Series 4 compound derived from a late stage functionalization. Functionalisation was shown to occur at the C8 position
+We explored a radical trifluoromethylation strategy, following a recent modification of an older reaction, which uses sodium trifluoromethanesulfinate as reagent. We applied this reaction to our model compound, **19**, to assess the regioselectivity of the reaction on a compound with more than one heterocycle. 
+
+Two additions of Langlois’ salt (7 equivalents) and two additions dropwise of tert-butylhydroperoxide (12 equivalents) yielded a single major product in 29% yield after 48 hours’ reaction time, with a small recovery of starting material (16%). The structure of the major product was elucidated by X-ray crystallography, generating the first structure of a Series 4 compound derived from a late stage functionalisation. Functionalisation was shown to occur at the C8 position
 
 ![](https://user-images.githubusercontent.com/11593225/42132814-9745a68a-7d62-11e8-988c-c763e323a63c.png)
 
@@ -73,8 +71,11 @@ When **46** was evaluated for biological activity, it was found to have no activ
 19F NMR spectroscopy of the crude reaction mixture showed trace amounts of other fluorinated material, with a single main singlet peak at d –66.64 ppm, while baseline spots and streaking visualised on TLC further supported the idea of competitive pathways. A possible source of side-products is from the decomposition of the tert-butylhydroperoxide to isobutene, leading to a fluoroalkyl radical adduct that can add itself to aromatic rings, though such species were not specifically identified in our procedure.
 
 We hypothesised that attack occurred at the C8 position rather than the C6 position for the following reasons: 
+
 *  First, the heteroaromatic core is more electron rich, as compared to the pyridine ring: the electronegativity of the pyridine nitrogen makes the adjacent C–H bonds comparatively electron poor, while the two C–H groups of the core benefit from electron donation through the ether side-group. It may be further stabilised through delocalisation of p-electrons from the adjacent triazolo ring. For this reason, the heteroaromatic core may be more prone to attack by an electrophilic radical such as •CF3 than the pyridine side-group.
+
 *  Second, the resonance structures generated from attack at the C8-position may be more stable than the C6-position. Attack at the alpha-ether positon generates a structure for which there are two resonance forms with partially-positively charged radicals (on the ring-_N_ and on the ether-_O_). The electron deficiency of these atoms destabilises these resonance structures. Attack at the C8 position is comparatively more stabilised, resulting in resonance forms with a partially-positive radical on only the oxygen: the nitrogen-centred radical occurring from attack at the para-position is stabilised by favourable p-system interactions from its remaining lone-pair.
+
 * Third, approach of the •CF3 radical to the heteroaromatic ring system may also be affected by steric factors. Attack at the alpha-ether position may be less likely due to unfavourable steric issues arising from the attached phenyl ethyl ether group, which blocks attack from one side, while the C8-position has no such hindrance. Further, the high barrier to inversion of the pyramidal •CF3 radical may slow substitutions where steric factors are involved.
 
 ![](https://user-images.githubusercontent.com/11593225/42132904-e03b681a-7d63-11e8-9ade-cfd6125208ec.png)
@@ -85,7 +86,7 @@ Interestingly, when we performed the _same_ procedure on 20, we were surprised t
 
 ![](https://user-images.githubusercontent.com/11593225/42132927-3b3d331a-7d64-11e8-8b42-efbfe922d880.png)
 
-
+The very small isolated yield of this reaction is not indicative of conversion, which was near complete; isolation of the product was difficult due to its co-elution with two other products that were not isolated or fully characterised. LCMS analysis was performed on the crude reaction mixture to assess the presence of other compounds (Appendix A.3). Ions with m/z values 519 and 587 indicate di- or tri-trifluoromethylated products. The ratio of the areas under their peaks, monitored at 254 nm was 8.6:3.5:1, indicating a favourable RNS(3) of 36%. Neither the di- or tri-trifluoromethylated products could be isolated in the time available but this separation is clearly of importance for future work. Analysis showed no other ions with the same mass as the isolated mono-functionalised product, suggesting no other (separable) regioisomers were present.
 
 
 Photochemical possibilities have been discussed in ([Feb, May 2018](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/560))
