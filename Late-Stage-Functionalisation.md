@@ -30,7 +30,7 @@ Due to their sensitivity to heat and light, they are usually synthesised in low 
 
 ![](https://user-images.githubusercontent.com/11593225/42131855-1c892826-7d4f-11e8-8fa0-1c14b5181215.png)
 
-Attempts at using DMDO to afford a hydroxylated product of an OSM Series 4 compound were unsuccessful, with no conversion of starting material taking place. However, TFDO produced an oxidised derivative of **20** in low yield (**44**, 23%). Unfortunately, this compound did not exhibit biological activity.
+Attempts at using DMDO to afford a hydroxylated product of an OSM Series 4 compound were unsuccessful, with no conversion of starting material taking place. However, TFDO produced an oxidised derivative of **20** in low yield (**44**, 23%). Unfortunately, this compound did not exhibit biological activity. Previous attempts at improving activity with hydroxylation at this position were also unsuccessful (MMV669025 and MMV675960).
 
 ![](https://user-images.githubusercontent.com/11593225/42131891-ce746cbc-7d4f-11e8-87ca-70be60e75347.png)
 
