@@ -11,6 +11,13 @@ The two catalysts used have both previously demonstrated hydrogen substitution a
 
 ![](https://user-images.githubusercontent.com/11593225/42131816-738e22bc-7d4e-11e8-96d2-3d2958250646.png)
 
+With the failure of using catalytic methods to functionalise the substrate, we turned to a reagent-based method. Dimethyldioxirane (DMDO) (42) and methyl(trifluoromethyl)dioxirane (TFDO) (43) are three-membered ring peroxides, used as effective mild oxidising reagents with a wide variety of applications. TFDO is a similar oxidant to DMDO, but is more electrophilic due to the highly electron-withdrawing CF3 group, making it a useful alternative where DMDO fails. Rather than hydrogen-atom transfer, the mechanism of these reagents occurs through electrophilic oxygen atom transfer
+
+Due to their sensitivity to heat and light, they are usually synthesised in low yield in a dilute solution with acetone/trifluoroacetone, by oxidation of acetone/trifluoroacetone with oxone (AKA potassium peroxymonosulfate). The volatile product is collected at -78 °C as a distillate via a cold finger condenser (Appendix A.8). Care must be taken to ensure glassware is free of any trace metal contaminants.
+
+![](https://user-images.githubusercontent.com/11593225/42131855-1c892826-7d4f-11e8-8fa0-1c14b5181215.png)
+
+Attempts at using DMDO to afford a hydroxylated product of an OSM Series 4 compound were unsuccessful, with no conversion of starting material taking place. However, TFDO produced an oxidised derivative of 20 in low yield (23%).
 
 
 Photochemical possibilities have been discussed in ([Feb, May 2018](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/560))
