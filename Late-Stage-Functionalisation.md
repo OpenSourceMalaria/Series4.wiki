@@ -37,4 +37,15 @@ Unfortunately, this compound did not exhibit biological activity. Previous attem
 ![](https://user-images.githubusercontent.com/11593225/42131891-ce746cbc-7d4f-11e8-87ca-70be60e75347.png)
 
 
+
+***
+
+
+# C-H Fluorination
+
+
+
+
+
+
 Photochemical possibilities have been discussed in ([Feb, May 2018](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/560))
