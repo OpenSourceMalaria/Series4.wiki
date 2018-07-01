@@ -4,7 +4,7 @@ Methods of C-H substitution that occur through innate reactivity pathways were s
 
 Further, innate methodologies such as hydrogen-atom transfer are biomimetic in their substitution pattern, reacting similarly to cytochrome P450 enzymes. This was hoped to confer enhanced metabolic stability to the derived molecules by substitution with a metabolically resistant atom (fluorine, deuterium, etc.).
 
-_Images and compound numbering are directly from thesis and so may not be in numerical order_
+_Images and compound numbering are directly from thesis and so may not be in consecutive order_
 
 
 ***
@@ -27,7 +27,7 @@ Due to their sensitivity to heat and light, they are usually synthesised in low 
 
 ![](https://user-images.githubusercontent.com/11593225/42131855-1c892826-7d4f-11e8-8fa0-1c14b5181215.png)
 
-Attempts at using DMDO to afford a hydroxylated product of an OSM Series 4 compound were unsuccessful, with no conversion of starting material taking place. However, TFDO produced an oxidised derivative of 20 in low yield (23%).
+Attempts at using DMDO to afford a hydroxylated product of an OSM Series 4 compound were unsuccessful, with no conversion of starting material taking place. However, TFDO produced an oxidised derivative of 20 in low yield (23%). Unfortunately, this compound did not exhibit biological activity.
 
 ![](https://user-images.githubusercontent.com/11593225/42131891-ce746cbc-7d4f-11e8-87ca-70be60e75347.png)
 
