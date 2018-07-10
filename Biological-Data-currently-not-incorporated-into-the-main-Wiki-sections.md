@@ -6,11 +6,11 @@ Once new biological data has been received on new compounds, the data will be pu
 
 [Feb 2017 Metabolic/Physchem Data from Monash](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/484)
 
-Dundee Jun 2018 [ELN link](https://au-mynotebook.labarchives.com/share/David%2520Smith%2520OSM/MTc2Ljh8MzAxNzEvMTM2L1RyZWVOb2RlLzI4NTM1NTQ3OTB8NDQ4Ljc5OTk5OTk5OTk5OTk1)
+Dundee Jun 2018 potency evaluation [ELN link](https://au-mynotebook.labarchives.com/share/David%2520Smith%2520OSM/MTc2Ljh8MzAxNzEvMTM2L1RyZWVOb2RlLzI4NTM1NTQ3OTB8NDQ4Ljc5OTk5OTk5OTk5OTk1)
 ------------------------
 ![](https://github.com/OpenSourceMalaria/Series4/blob/master/Molecule%20Evaluations/Dundee%20Results%20150618.jpg)
 
-Dundee Dec 2017 [ELN link](https://au-mynotebook.labarchives.com/share/David%2520Smith%2520OSM/MTc2Ljh8MzAxNzEvMTM2L1RyZWVOb2RlLzI4NTM1NTQ3OTB8NDQ4Ljc5OTk5OTk5OTk5OTk1)
+Dundee Dec 2017 potency evaluation [ELN link](https://au-mynotebook.labarchives.com/share/David%2520Smith%2520OSM/MTc2Ljh8MzAxNzEvMTM2L1RyZWVOb2RlLzI4NTM1NTQ3OTB8NDQ4Ljc5OTk5OTk5OTk5OTk1)
 ------------------------
 ![](https://github.com/OpenSourceMalaria/Series4/blob/master/Molecule%20Evaluations/Dundee%20December%20Results.jpg)
 
@@ -18,15 +18,15 @@ Dundee Feb 2018 - [ELN link](https://au-mynotebook.labarchives.com/share/David%2
 ------------------------
 ![](https://user-images.githubusercontent.com/30584472/37860262-de1a8f8e-2f75-11e8-9f85-f6a94a002685.png)
 
-Pfizer Jan 2018
+Pfizer Jan 2018 metabolite experiments 
 ------------------------
 ![](https://user-images.githubusercontent.com/30584472/37750876-3c932196-2de3-11e8-936a-aa4bc2acdaa4.jpg)
 
-Dundee Oct 2017
+Dundee Oct 2017 potency evaluation
 ------------------------
 ![](https://raw.githubusercontent.com/OpenSourceMalaria/Series4/master/Wiki%20Files/Dundee%20Oct%202017.png)
 
-Dundee July 2017
+Dundee July 2017 potency evaluation
 ------------------------
 ![](https://raw.githubusercontent.com/OpenSourceMalaria/Series4/master/Wiki%20Files/Dundee%20July%202017.png)
 
