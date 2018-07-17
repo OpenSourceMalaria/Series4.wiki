@@ -62,6 +62,8 @@
 
 [[Alternative Routes to the Triazolopyrazine Core]]
 
+[[8-Substituted Series]]
+
 [[Biofunctionalisation]]
 
 [[Late Stage Functionalisation]]
