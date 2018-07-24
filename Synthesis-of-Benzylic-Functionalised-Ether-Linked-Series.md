@@ -3,7 +3,7 @@
 
 The OHOH compounds [originated](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/513) from a potent lead produced during a Pfizer biosynthesis. The chemistry lab synthesis is fairly lengthy at six steps from a common intermediate. 
 
-The synthesis starts with the diol protection of [Tris](https://en.m.wikipedia.org/wiki/Tris) to give **1** followed by oxidative cleavage to the ketone **2**. The appropriate Grignard reagent is then prepared and reacted with **2** to give **3**. This then needs to be deprotected, and subsequently re-protected to leave one of the secondary alcohols free, compound **5**. Compound **5** is then reacted with the core using the NaH method to give the protected-OHOH. Acid deprotection using HCl gives the final OHOH compound.
+The synthesis starts with the diol protection of [Tris](https://en.m.wikipedia.org/wiki/Tris) to give **1** followed by oxidative cleavage to the ketone **2**. The appropriate Grignard reagent is then prepared and reacted with **2** to give **3**. This then needs to be deprotected, and subsequently re-protected to leave one of the secondary alcohols free, compound **5**. Compound **5** is then coupled to the core using the sodium hydride to give the protected OHOH **6**. Acid deprotection using HCl gives the final OHOH compound.
 
 [ELN](https://au-mynotebook.labarchives.com/share/David%2520Smith%2520OSM/MjcwLjQwMDAwMDAwMDAwMDAzfDMwMTcxLzIwOC9UcmVlTm9kZS8xMDY5MDIyNjYyfDY4Ni40) link for the synthesis of the phenyl, 3,4-difluoro and _N_-dimethylaniline.
 
