@@ -64,7 +64,7 @@
 
 [[Alternative Routes to the Triazolopyrazine Core]]
 
-[[Triazolopyrazine tele-substitution]]
+[[Triazolopyrazine telesubstitution]]
 
 [[Biofunctionalisation]]
 
