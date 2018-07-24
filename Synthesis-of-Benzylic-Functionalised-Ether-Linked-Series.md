@@ -7,5 +7,5 @@ The synthesis starts with the diol protection of Tris to give **1** followed by 
 
 [ELN](https://au-mynotebook.labarchives.com/share/David%2520Smith%2520OSM/MjcwLjQwMDAwMDAwMDAwMDAzfDMwMTcxLzIwOC9UcmVlTm9kZS8xMDY5MDIyNjYyfDY4Ni40) link for the synthesis of the phenyl, 3,4-difluoro and _N_-dimethylaniline.
 
-Note, attempts to use the unprotected triol, **4**,  directly in the substitution step were [unsuccessful](https://github.com/OpenSourceMalaria/Series4/issues/41), with a number of unstable side-products produced.
+Attempts to use the unprotected triol, **4**,  directly in the substitution step were [unsuccessful](https://github.com/OpenSourceMalaria/Series4/issues/41), with a number of unstable side-products produced.
 
