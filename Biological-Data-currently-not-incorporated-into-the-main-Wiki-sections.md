@@ -6,6 +6,10 @@ Once new biological data has been received on new compounds, the data will be pu
 
 [Feb 2017 Metabolic/Physchem Data from Monash](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/484)
 
+Dundee April 2018 potency evaluation [ELN link](https://au-mynotebook.labarchives.com/share/David%2520Smith%2520OSM/MzgyLjJ8MzAxNzEvMjk0L1RyZWVOb2RlLzI0ODE1NzQ4NTF8OTcwLjE5OTk5OTk5OTk5OTk=)
+------------------------
+![](https://user-images.githubusercontent.com/30584472/43172437-a10b82dc-8ff2-11e8-87d4-538c7f849f58.jpg)
+
 Dundee Jun 2018 potency evaluation [ELN link](https://au-mynotebook.labarchives.com/share/David%2520Smith%2520OSM/MTc2Ljh8MzAxNzEvMTM2L1RyZWVOb2RlLzI4NTM1NTQ3OTB8NDQ4Ljc5OTk5OTk5OTk5OTk1)
 ------------------------
 ![](https://github.com/OpenSourceMalaria/Series4/blob/master/Molecule%20Evaluations/Dundee%20Results%20150618.jpg)
