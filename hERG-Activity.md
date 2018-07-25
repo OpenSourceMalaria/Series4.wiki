@@ -4,7 +4,8 @@ MMV669844 and MMV670944 ([OSM-S-175](http://malaria.ourexperiment.org/osm_proced
 
 ![Cumulative hERG Data on Series 4 Compounds](http://www.openwetware.org/images/e/ee/HERG_Results_Aug_2014_AEW_MHT.png)
 
-A further 9 compounds have been [screened for hERG activity](https://github.com/OpenSourceMalaria/Series4/issues/37), including the lead compound from Series 3 and one molecule from the [Open Source Mycetoma project](https://github.com/OpenSourceMycetoma).
+A further 9 compounds have been [screened for hERG activity](https://github.com/OpenSourceMalaria/Series4/issues/37), including the lead compound from [Series 3](https://github.com/OpenSourceMalaria/Series3/) and one molecule from the [Open Source Mycetoma project](https://github.com/OpenSourceMycetoma):
+<br> </br>
 ![](https://github.com/OpenSourceMalaria/Series4/blob/master/Molecule%20Evaluations/Malaria_Mycetoma_HERG_eval.png)
 
 <br> </br>
