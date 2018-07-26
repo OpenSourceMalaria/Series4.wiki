@@ -16,6 +16,15 @@ Another approach to enantioenriched compounds in this series is through benzylic
 
 ![Known Chiral Series 4 Ethers with Benzylic Amine Substitution](http://www.openwetware.org/images/d/df/Benzylic_amines.png)
 
-**Enantioselective Approaches:** 
+## **Enantioselective Approaches:** 
 
-Alice Williamson proposed an enantioselective approach to the benzylic-functionalized ether compounds (GHI[167](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/167)).
+Enantioselective approaches have been proposed to access enantiopure/enriched compounds with a chiral centre at the benzylic position in compounds where there is a phenylethylether on the LHS.
+
+One proposed route for where this substituent is an alcohol arm, suggested an enantioselective approach to the benzylic-functionalized ether compounds (GHI#[167](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/167)).
+
+![](https://github.com/OpenSourceMalaria/Series4/blob/master/Wiki%20Files/e184c9e8-b583-11e3-8080-dae31037fc37.png)
+
+
+Another proposal towards tertiary alcohhols  involved the catalytic enantioselective desymmetrising benzoylation of meso-2-substituted glycerols - the intermediates used in the [synthesis](https://github.com/OpenSourceMalaria/Series4/wiki/Synthesis-of-Benzylic-Functionalised-Ether-Linked-Series#synthesis-of-the-ohoh-series) of the OHOH compounds. Two papers show how chiral tertiary alcohols can be formed in this way with high enantioselectivity - one using a [bisoxazoline-copper](https://onlinelibrary.wiley.com/doi/epdf/10.1002/anie.200604977) complex and the other an [imine copper chloride](http://www.pnas.org/content/pnas/104/5/1471.full.pdf) complex (GHI#[xxx](xxx)). 
+
+![](https://github.com/OpenSourceMalaria/Series4/blob/master/Wiki%20Files/untitled.jpg)
