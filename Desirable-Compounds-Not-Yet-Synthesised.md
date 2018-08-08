@@ -89,7 +89,7 @@ The **Chase Difluorobenzamide** [was suggested as a result of the SAR associated
 O=C(C1=CC(F)=C(F)C=C1)NC2=CN=CC3=NN=C(C4=CC=C(C#N)C=C4)N32
 InChI=1S/C19H10F2N6O/c20-14-6-5-13(7-15(14)21)19(28)24-16-9-23-10-17-25-26-18(27(16)17)12-3-1-11(8-22)2-4-12/h1-7,9-10H,(H,24,28)
 IAUQUTZYIOSAOR-UHFFFAOYSA-N
-
+CLogP 2.81 (SwissADME)
 <img src="https://github.com/OpenSourceMalaria/Series4/blob/master/Wiki%20Files/DCNYS/Chase%20Difluorobenzamide.png" alt="The Chase Difluorobenzamide" height="220">
 
 The **Dimethyl** [proposed synthesis from Haverford College](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/475).
