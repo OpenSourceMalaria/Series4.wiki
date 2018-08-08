@@ -10,10 +10,16 @@ An alternative synthetic route was successfully executed via Buchwald–Hartwig 
 
 <a href="url"><img src="https://github.com/OpenSourceMalaria/Series4/blob/master/Wiki%20Files/Files%20from%20Claire%20Littler/Reverse%20Amide%20Synthesis%202v2.png" align="centre" height="150" ></a>
 
-A important analogue of the reversed amide compounds has yet not been synthesized but can be prepared from mostly inexpensive reagents (discussion is in issue #57 of this repository) 
+Two important analogues of the reversed amide compounds has yet not been synthesized but can be prepared from mostly inexpensive reagents (discussion is in issue #57 of this repository) 
 
 <img src="https://github.com/OpenSourceMalaria/Series4/blob/master/Wiki%20Files/chase_benzamide_mod.png">
 
 `InChI=1S/C19H13F2N5O2/c20-19(21)28-14-8-6-12(7-9-14)17-25-24-16-11-22-10-15(26(16)17)23-18(27)13-4-2-1-3-5-13/h1-11,19H,(H,23,27)`
 `HHRGGCROWSDATP-UHFFFAOYSA-N `
 `FC(OC1=CC=C(C=C1)C1=NN=C2N1C(=CN=C2)NC(C2=CC=CC=C2)=O)F`
+
+<img src="https://github.com/OpenSourceMalaria/Series4/blob/master/Wiki%20Files/chase_benzamide_mod2.png">
+
+`InChI=1S/C19H12N6O/c20-10-13-6-8-14(9-7-13)18-24-23-17-12-21-11-16(25(17)18)22-19(26)15-4-2-1-3-5-15/h1-9,11-12H,(H,22,26)`
+`KVBLUVJYRHBFTE-UHFFFAOYSA-N `
+`C(#N)C1=CC=C(C=C1)C1=NN=C2N1C(=CN=C2)NC(C2=CC=CC=C2)=O`
