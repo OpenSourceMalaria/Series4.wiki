@@ -10,9 +10,9 @@ An alternative synthetic route was successfully executed via Buchwald–Hartwig 
 
 <a href="url"><img src="https://github.com/OpenSourceMalaria/Series4/blob/master/Wiki%20Files/Files%20from%20Claire%20Littler/Reverse%20Amide%20Synthesis%202v2.png" align="centre" height="150" ></a>
 
-A important analogue of the reversed amide compounds has not been synthesized but can be prepared from mostly inexpensive reagents (discussion is in issue #57 of this repository) 
+A important analogue of the reversed amide compounds has yet not been synthesized but can be prepared from mostly inexpensive reagents (discussion is in issue #57 of this repository) 
 
-<a href="url"><img src="https://github.com/OpenSourceMalaria/Series4/blob/master/Wiki%20Files/chase_benzamide_mod.png"></a>
+<img src="https://github.com/OpenSourceMalaria/Series4/blob/master/Wiki%20Files/chase_benzamide_mod.png">
 
 `InChI=1S/C19H13F2N5O2/c20-19(21)28-14-8-6-12(7-9-14)17-25-24-16-11-22-10-15(26(16)17)23-18(27)13-4-2-1-3-5-13/h1-11,19H,(H,23,27)`
 `HHRGGCROWSDATP-UHFFFAOYSA-N `
