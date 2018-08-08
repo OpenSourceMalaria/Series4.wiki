@@ -1,5 +1,7 @@
 This part of the wiki tracks suggestions of molecules that have yet to be completed. To suggest a molecule, it's best to start an Issue (tab above; use the tag "Molecule Suggestion") so that the suggestion can be explained/justified/debated. If the suggestion is good, the molecule can be added below, the original Issue can be linked and the Issue can be closed.
 
+_The chase benzamide compounds have been moved to [here](https://github.com/OpenSourceMalaria/Series4/wiki/Synthesis-of-the-Reverse-Amide--Linked-Series)_
+
 Example synthetic planning threads: [Nov 2015](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/358), [May 2018](https://github.com/OpenSourceMalaria/Series4/issues/40)
 
 The **Tianyi** compound (contains methylated imidazopyrazine core, analogous to MMV669846): Discussion of Desirability: [GHI358](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/358), [GHI390](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/390) [Haverford Planning](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/410)
@@ -84,13 +86,6 @@ InChI=1S/C18H12ClN5O2/c19-13-8-6-12(7-9-13)17-23-22-15-10-20-11-16(24(15)17)26-1
 InChIKey=XHDAJNDREKWQAL-UHFFFAOYSA-N
 
 <img src="https://github.com/OpenSourceMalaria/Series4/blob/master/Wiki%20Files/DCNYS/The%20Carbamate.png" alt="The Carbamate" height="220">
-
-The **Chase Difluorobenzamide** [was suggested as a result of the SAR associated with related "reversed amide" compounds](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/487).
-O=C(C1=CC(F)=C(F)C=C1)NC2=CN=CC3=NN=C(C4=CC=C(C#N)C=C4)N32
-InChI=1S/C19H10F2N6O/c20-14-6-5-13(7-15(14)21)19(28)24-16-9-23-10-17-25-26-18(27(16)17)12-3-1-11(8-22)2-4-12/h1-7,9-10H,(H,24,28)
-IAUQUTZYIOSAOR-UHFFFAOYSA-N
-CLogP 2.81 (SwissADME)
-<img src="https://github.com/OpenSourceMalaria/Series4/blob/master/Wiki%20Files/DCNYS/Chase%20Difluorobenzamide.png" alt="The Chase Difluorobenzamide" height="220">
 
 The **Dimethyl** [proposed synthesis from Haverford College](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/475).
 FC(F)OC(C=C1)=CC=C1C2=NN=C3C(C)=NC(C)=C(OCC(O)C4=CC=CC=C4)N32
