@@ -1,6 +1,6 @@
 This part of the wiki tracks suggestions of molecules that have yet to be completed. To suggest a molecule, it's best to start an Issue (tab above; use the tag "Molecule Suggestion") so that the suggestion can be explained/justified/debated. If the suggestion is good, the molecule can be added below, the original Issue can be linked and the Issue can be closed.
 
-_The chase benzamide compounds have been moved to [here](https://github.com/OpenSourceMalaria/Series4/wiki/Synthesis-of-the-Reverse-Amide--Linked-Series)_
+_The Chase Smith benzamide compounds have been moved to [here](https://github.com/OpenSourceMalaria/Series4/wiki/Synthesis-of-the-Reverse-Amide--Linked-Series)_
 
 Example synthetic planning threads: [Nov 2015](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/358), [May 2018](https://github.com/OpenSourceMalaria/Series4/issues/40)
 
