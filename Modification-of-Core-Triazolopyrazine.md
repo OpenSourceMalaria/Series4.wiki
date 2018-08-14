@@ -4,7 +4,7 @@ To assess modification of the triazole part of the core, two compounds based on 
 
 ![Modification of Core Triazole](http://www.openwetware.org/images/6/6d/Core_Mods_Triazole.png)
 
-The ring system in MMV669846 (imidazo[1,2-a]pyrazine) is also contained in the similar-looking Novartis series around compound [KAI407](http://aac.asm.org/content/early/2013/12/17/AAC.01927-13.abstract), but the compounds [apparently possess distinct mechanisms of action](http://malaria.ourexperiment.org/triazolopyrazine_se/8912).
+The imidazo[1,2-a]pyrazine ring system in MMV669846 is also the basis of the similar-looking Novartis compound [KAI407](http://aac.asm.org/content/early/2013/12/17/AAC.01927-13.abstract), but KAI407 [apparently possess a distinct mechanism of action](http://malaria.ourexperiment.org/triazolopyrazine_se/8912).
 
 Modifications to the pyrazine part of the core were not well tolerated. Several aromatic variations were tried.
 
