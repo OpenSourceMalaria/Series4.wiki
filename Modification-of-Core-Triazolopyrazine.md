@@ -16,7 +16,7 @@ Several replacements of the aromatic ring with aliphatic rings were assayed.
 
 As most of the analogs arising from core modifications were >1 μM potency, fewer were tested in RLM (though quite a few were tested in HLM). Of the 4 tested in RLM, the greatest stability had a Clint of 109, (HLM 9.5), several had HLM Clint 8 or less, particularly after moving or removing the N from the pyrazine ring. _(<--need to locate primary data, since this disagrees with what is in the pictures here - MHT)_.
 
-A selection of triazolopyridines were synthesised by Jamie Scott at The University of Sydney. Both ethers and amides were synthesised and found to be less potent than the corresponding trizaolopyrazine compounds.
+A selection of [1,2,4]triazolo[4,3‐a]pyridines were synthesized by Jamie Scott at The University of Sydney. Both ethers and amides were evaluated and found to be less potent than the corresponding triazolopyrazines
 
-![Modification of Core Pyrazine, Replacing with a Pyridine](http://www.openwetware.org/images/6/69/Core_Mod_Triazolopyridines.png)
+![ [1,2,4]triazolo[4,3‐a]pyridine series](http://www.openwetware.org/images/6/69/Core_Mod_Triazolopyridines.png)
 
