@@ -4,6 +4,6 @@ This is an open source project, so anyone may edit this wiki, but if you do so, 
 
 For problems/suggestions/discussion for this wiki, create an Issue (tab is above, on this page).
 
-The files (e.g. pictures and their source files) are all in this repo (i.e. https://github.com/OpenSourceMalaria/Series4/tree/master/Wiki%20Files)
+The files (e.g. molecule files and images used on the wiki) are all in this repo (https://github.com/OpenSourceMalaria/Series4/tree/master/Wiki%20Files)
 
-An older (now out of date) version of the Series 4 wiki is still at [http://tinyurl.com/OSM-Series4](http://www.openwetware.org/wiki/OpenSourceMalaria:Triazolopyrazine_(TP)_Series)
+An older (ultra out-of-date) version of the Series 4 wiki is still at http://www.openwetware.org/wiki/OpenSourceMalaria:Triazolopyrazine_(TP)_Series
