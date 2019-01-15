@@ -12,4 +12,6 @@ A further 9 compounds have been [screened for hERG activity](https://github.com/
 
 <br> </br>
 
+[Discussion of next set for evaluation (Dec 2018)](https://github.com/OpenSourceMalaria/Series4/issues/63)
+
 Former OSM postdoc Murray Robertson is applying literature hERG pharmacophore models to the series (GH Issue [#188](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/188)), and a community appeal is active for a laboratory willing to run higher-throughput binding assays (GH Issue [#192](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/192)). There is a lot of literature on hERG models (i.e. how to reduce hERG activity) with the most recent being an [analysis of the ChEMBL database](http://pubs.acs.org/doi/abs/10.1021/ci400308z) concluding that the dominant influence remains lipophilicity. [A cryoEM structure has been published by Rod Mackinnon](http://www.cell.com/cell/fulltext/S0092-8674(17)30410-5).
