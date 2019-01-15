@@ -54,7 +54,9 @@ Syngene Nov 2016
 ## **Papers**
 
 First paper based on this series is [being written up here](https://github.com/OpenSourceMalaria/OSMSeries4Paper1).
-[Relevant 2016 review from MMV](http://www.nature.com/nrd/journal/v15/n10/full/nrd.2016.154.html). [ 2017 New developments in anti-malarial target candidate and product profiles](https://malariajournal.biomedcentral.com/articles/10.1186/s12936-016-1675-x)
+[Relevant 2016 review from MMV](http://www.nature.com/nrd/journal/v15/n10/full/nrd.2016.154.html). [ 2017 New developments in anti-malarial target candidate and product profiles](https://malariajournal.biomedcentral.com/articles/10.1186/s12936-016-1675-x).
+
+There is also a place on the separate [Talks-Meetings-Publicity wiki](https://github.com/OpenSourceMalaria/Talks-Meetings-Publicity) for other items such as talks given, meetings and articles about OSM.
 
 ## **How To Join In**
 
