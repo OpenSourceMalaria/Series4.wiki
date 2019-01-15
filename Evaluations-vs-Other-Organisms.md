@@ -1,0 +1,1 @@
+Selection of compounds sent to CO-ADD in late 2018 for evaluation against bacteria and yeast ([1](https://github.com/OpenSourceMalaria/Series4/issues/64), [2](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/577)).
