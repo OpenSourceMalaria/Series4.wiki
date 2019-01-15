@@ -2,8 +2,7 @@ A selection of series 4 molecules ( + the s3 singleton) were sent to CO-ADD for 
 
 ![yeastbacteriascreen](https://github.com/OpenSourceMalaria/Series4/blob/master/Molecule%20Evaluations/coadd_final.png)
 
---------------------------------------------------------------------------------------------------						
---------------------------------------------------------------------------------------------------						
+--------------------------------------------------------------------------------------------------					
 Internal ID 	|	SMILES	|	InChI	|	CnChI Key
 --	|	--	|	--	|	--
 MK113-1a	|	C12=NN=C(C3=CC=CC=C3)N1C(OCCC4=CC=CC=C4)=CN=C2	|	"InChI=1S/C19H16N4O/c1-3-7-15(8-4-1)11-12-24-18-14-20-13-17-21-22-19(23(17)18)16-9-5-2-6-10-16/h1-10,13-14H,11-12H2"	|	YRTHPBSIEMFKFB-UHFFFAOYSA-N
