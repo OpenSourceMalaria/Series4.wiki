@@ -2,7 +2,7 @@
 
 Attempts at lowering the lipophilicity of the compounds by replacing the triazole aryl substituent with a cyclo(hetero)aliphatic group, linked either by the heteroatom or otherwise (e.g. piperidine, tetrahydropyran, indoline or isoindoline) lowered the potency against PfNF54, as did an aniline substituent. A dimethylpyrazole substituent was also deleterious - note the comparison with MMV670944, which is potent. 
 
-<a href="url"><img src="https://github.com/OpenSourceMalaria/Series4/blob/master/Wiki%20Files/Cycloaliphatic%20Triazole%20Subst.png?raw=true" align="centre" height="800" ></a>
+<a href="url"><img src="https://github.com/OpenSourceMalaria/Series4/blob/master/Wiki%20Files/Cycloaliphatic%20Triazole%20Subst.png?raw=true" align="centre" height="500" ></a>
 
 [One of the original inherited documents](http://malaria.ourexperiment.org/biological_data/7960/post.html) for Series 4 indicated that "heteroaryl" was not tolerated in this position, but the data did support this as a blanket conclusion. Pyridinyl [was found in 2014](https://malaria.ourexperiment.org/biological_data/11216/Evaluation_of_Latest_Series_4_Analogs_in_Ether_and_Amide_Series.html) ([file mirror](https://github.com/OpenSourceMalaria/Series4/tree/master/Molecule%20Evaluations/2014%20Nov%20Syngene)) to be a poor substituent, though one inherited compound containing a substituted pyridine was active.
 
