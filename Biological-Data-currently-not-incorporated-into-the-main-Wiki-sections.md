@@ -22,10 +22,6 @@ Dundee Feb 2018 - [ELN link](https://au-mynotebook.labarchives.com/share/David%2
 ------------------------
 ![](https://user-images.githubusercontent.com/30584472/37860262-de1a8f8e-2f75-11e8-9f85-f6a94a002685.png)
 
-Pfizer Jan 2018 metabolite experiments 
-------------------------
-![](https://user-images.githubusercontent.com/30584472/37750876-3c932196-2de3-11e8-936a-aa4bc2acdaa4.jpg)
-
 Dundee Oct 2017 potency evaluation
 ------------------------
 ![](https://raw.githubusercontent.com/OpenSourceMalaria/Series4/master/Wiki%20Files/Dundee%20Oct%202017.png)
