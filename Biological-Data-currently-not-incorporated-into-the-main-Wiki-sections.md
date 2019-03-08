@@ -36,10 +36,6 @@ Dundee July 2017 potency evaluation
 
 [Also Dundee Jan 2017 re-evaluation of Frontrunners](https://malaria.ourexperiment.org/biological_data/15747/Biological_Data_from_Dundee__Frontrunner_Compounds.html)
 
-Syngene-Kirk Correlation Nov 2016
-------------------------
-![](https://raw.githubusercontent.com/OpenSourceMalaria/Series4/master/Wiki%20Files/Syngene-Kirk%20Nov%202016.png)
-
 ## Done
 
 Below this line are biological evaluations that have been installed on the wiki, and are listed as such in the section on [Sources of Data](https://github.com/OpenSourceMalaria/Series4/wiki/Sources-of-Data#biological-evaluations)
