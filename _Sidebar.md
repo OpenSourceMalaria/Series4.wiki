@@ -20,6 +20,8 @@
 
 [[Pyrazine Side Chain Modifications - Others]]
 
+[[Metabolites]]
+
 [[Biological Data Currently not Incorporated into the Main Wiki Sections]]
 
 ### Physicochemical/Metabolic Parameters
