@@ -40,12 +40,6 @@ Syngene-Kirk Correlation Nov 2016
 ------------------------
 ![](https://raw.githubusercontent.com/OpenSourceMalaria/Series4/master/Wiki%20Files/Syngene-Kirk%20Nov%202016.png)
 
-Dundee Nov 2016
-------------------------
-![](https://raw.githubusercontent.com/OpenSourceMalaria/Series4/master/Wiki%20Files/Syngene%20Nov%202016.png)
-[Labtrove](https://malaria.ourexperiment.org/biological_data/15741/Biological_Data_from_Dundee__November_2016_Compounds.html)
-
-
 ## Done
 
 Below this line are biological evaluations that have been installed on the wiki, and are listed as such in the section on [Sources of Data](https://github.com/OpenSourceMalaria/Series4/wiki/Sources-of-Data#biological-evaluations)
@@ -58,4 +52,6 @@ Below this line are biological evaluations that have been installed on the wiki,
 
 [2015 Nov Syngene Potency](https://malaria.ourexperiment.org/biological_data/13863/Activity_Data_from_Syngene__November_2015_Compounds.html) and the [File Mirror on Github](https://github.com/OpenSourceMalaria/Series4/tree/master/Molecule%20Evaluations/2015%20Nov%20Syngene)
 
-[2016 (June) Syngene Potency](https://malaria.ourexperiment.org/biological_data/14142/Biological_Data_Received_from_Syngene.html) ([sent May 2016](https://malaria.ourexperiment.org/biological_data/14124/Compounds_Shipped_to_Syngene_May_2016.html)) [File Mirror on Github](https://github.com/OpenSourceMalaria/Series4/tree/master/Molecule%20Evaluations/2016%20May%20Syngene)
+[2016 June Syngene Potency](https://malaria.ourexperiment.org/biological_data/14142/Biological_Data_Received_from_Syngene.html) ([sent May 2016](https://malaria.ourexperiment.org/biological_data/14124/Compounds_Shipped_to_Syngene_May_2016.html)) [File Mirror on Github](https://github.com/OpenSourceMalaria/Series4/tree/master/Molecule%20Evaluations/2016%20May%20Syngene)
+
+[2016 Nov Dundee Potency](https://malaria.ourexperiment.org/biological_data/15741/Biological_Data_from_Dundee__November_2016_Compounds.html) and the [File Mirror on Github](https://github.com/OpenSourceMalaria/Series4/tree/master/Molecule%20Evaluations/2016%20Nov%20Dundee)
