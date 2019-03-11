@@ -6,6 +6,10 @@ The phenethyl ether side-chain on the pyrazine ring is a metabolic hot-spot and 
 * Heteroatoms within the linking side-chain lower potency with the exception of MMV669848 (not an ether - features an isoindolino-methyl group on the pyrazine ring - see later section) although this compound had poor RLM stability.
 * Constraining the linear side-chain into ring systems (e.g, azetidines, pyrrolidines, pyrazoles) severely reduces potency.
 
+**SAR related to Ar-C-C-C-O side chains**
+
+<a href="url"><img src="https://github.com/OpenSourceMalaria/Series4/blob/master/Wiki%20Files/SAR%20Pyrazine%20Side%20Chain%20CCCO%20spacer.png?raw=true" align="centre" height="250" ></a>
+
 **SAR related to Ar-C-C-O side chains (i.e. variants on the phenethyl ether)**
 
 High potency observed with a number of variants of the Ar-C-C-O side chain. The benzylic position in the phenethyl side-chain is expected to be prone to metabolic oxidation, so several compounds having mono- and di-substitution in this position were made. Di-substitution lowered the potency considerably whereas mono-substitution with OMe, OCHF<sub>2</sub>, CH<sub>2</sub>OH, NMe<sub>2</sub> groups retained good potency. This pattern was confirmed with the synthesis of phenyl analogues (MMV6888-96, -98 and 99) _add amines_. Additional substitution alpha- to the ether oxygen led to complete loss of potency (_single?_ example MMV672626). The alpha-OCHF<sub>2</sub> compound MMV670652, with a p-CN-phenyl group on the triazole ring, showed better RLM stability (cLogP effect). _(Inherited, what is the number?)_
@@ -16,7 +20,7 @@ High potency observed with a number of variants of the Ar-C-C-O side chain. The 
 
 Chris Swain suggested the synthesis of some benzyl ethers. A single benzyl ether was present in the inherited compound set. MMV675959 was made and found to possess moderate activity (By Jo Ubels, [thesis](https://github.com/OpenSourceMalaria/Series4/blob/master/Student%20Reports/2014%20Honours%20Thesis%20Ubels.pdf)). Other benzylic ethers executed thus far are shown below. MMV693148 (OSM-S-346), MMV693149 (OSM-S-347) and MMV693150 (OSM-S-348) [were evaluated at Syngene in 2016](https://malaria.ourexperiment.org/biological_data/14142/Biological_Data_Received_from_Syngene.html). The thioether, sulfoxide and sulfone analogs of this modification were [inactive](https://github.com/OpenSourceMalaria/Series4/wiki/Pyrazine-Side-Chain-Modifications---Others).
 
-<a href="url"><img src="https://github.com/OpenSourceMalaria/Series4/blob/master/Wiki%20Files/SAR%20Pyrazine%20Side%20Chain%20Benzylic%20Spacer.png?raw=true" align="centre" height="400" ></a>
+<a href="url"><img src="https://github.com/OpenSourceMalaria/Series4/blob/master/Wiki%20Files/SAR%20Pyrazine%20Side%20Chain%20Benzylic%20Spacer.png?raw=true" align="centre" height="200" ></a>
 
 The undesirability of these benzylic ethers was underscored by a further exploration of structures around MMV689977, in which a further three analogs with a pyridyl benzyl ether were evaluated against their counterparts with a simple phenethyl ether, clearly indicating that the benzylic ether eliminated potency.
 
