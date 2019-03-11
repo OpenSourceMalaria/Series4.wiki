@@ -6,4 +6,8 @@ Another set of four compounds were [evaluated in 2018](https://github.com/OpenSo
 
 <a href="url"><img src="https://github.com/OpenSourceMalaria/Series4/blob/master/Wiki%20Files/Biofunc%202018.png?raw=true" align="centre" height="400" ></a>
 
-Further compounds were [proposed and sent in March-May 2018](https://github.com/OpenSourceMalaria/Series4/issues/32).
+
+Further compounds were [proposed and sent in March-May 2018](https://github.com/OpenSourceMalaria/Series4/issues/32) 
+
+
+<img src="https://user-images.githubusercontent.com/30584472/38406083-c1e5e5f2-39b6-11e8-9df7-2376fea5c007.jpg"> </img>
