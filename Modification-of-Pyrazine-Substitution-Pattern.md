@@ -7,3 +7,7 @@ It was thought possible that the pyrazine moiety of the triazolopyrazine could u
 Side chain transposition was investigated. The side-chain on the pyrazine ring was shifted to the adjacent carbon. The chain length was varied (n= 0,1,2) and linked through either O or N. Among the ethers, the phenethyl ether MMV670945 showed good potency (Pfal IC50 34 nM) but a poor stability in RLM (Cl 100 mL/min/Kg).
 
 ![Transposition of the Pyrazine Side Chain and Comparisons with Closely Related Compounds](http://www.openwetware.org/images/5/50/Pyrazine_Transposition.png)
+
+**Tele-substitution**
+
+<a href="url"><img src="https://github.com/OpenSourceMalaria/Series4/blob/master/Wiki%20Files/Tele%20substitution.png?raw=true" align="centre" height="500" ></a>
