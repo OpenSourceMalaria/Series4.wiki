@@ -6,12 +6,6 @@ Once new biological data has been received on new compounds, the data will be pu
 
 [Feb 2017 Metabolic/Physchem Data from Monash](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/484)
 
-Dundee July 2017 potency evaluation
-------------------------
-![](https://raw.githubusercontent.com/OpenSourceMalaria/Series4/master/Wiki%20Files/Dundee%20July%202017.png)
-
-[Also Dundee Jan 2017 re-evaluation of Frontrunners](https://malaria.ourexperiment.org/biological_data/15747/Biological_Data_from_Dundee__Frontrunner_Compounds.html)
-
 ## Done
 
 Below this line are biological evaluations that have been installed on the wiki, and are listed as such in the section on [Sources of Data](https://github.com/OpenSourceMalaria/Series4/wiki/Sources-of-Data#biological-evaluations)
@@ -24,9 +18,11 @@ Below this line are biological evaluations that have been installed on the wiki,
 
 [2015 Nov Syngene Potency](https://malaria.ourexperiment.org/biological_data/13863/Activity_Data_from_Syngene__November_2015_Compounds.html) and the [File Mirror on Github](https://github.com/OpenSourceMalaria/Series4/tree/master/Molecule%20Evaluations/2015%20Nov%20Syngene)
 
-[2016 June Syngene Potency](https://malaria.ourexperiment.org/biological_data/14142/Biological_Data_Received_from_Syngene.html) ([sent May 2016](https://malaria.ourexperiment.org/biological_data/14124/Compounds_Shipped_to_Syngene_May_2016.html)) [File Mirror on Github](https://github.com/OpenSourceMalaria/Series4/tree/master/Molecule%20Evaluations/2016%20May%20Syngene)
+[2016 Jun Syngene Potency](https://malaria.ourexperiment.org/biological_data/14142/Biological_Data_Received_from_Syngene.html) ([sent May 2016](https://malaria.ourexperiment.org/biological_data/14124/Compounds_Shipped_to_Syngene_May_2016.html)) [File Mirror on Github](https://github.com/OpenSourceMalaria/Series4/tree/master/Molecule%20Evaluations/2016%20May%20Syngene)
 
 [2016 Nov Dundee Potency](https://malaria.ourexperiment.org/biological_data/15741/Biological_Data_from_Dundee__November_2016_Compounds.html) and the [File Mirror on Github](https://github.com/OpenSourceMalaria/Series4/tree/master/Molecule%20Evaluations/2016%20Nov%20Dundee)
+
+[2017 Jul Dundee Potency](https://au-mynotebook.labarchives.com/share/Edwin%2520Tse/NzEyLjR8MTUwOS81NDgvVHJlZU5vZGUvMzU4OTEzMDg4N3wxODA4LjM5OTk5OTk5OTk5OTk=) and the File Mirror on Github
 
 [2017 Oct Dundee Potency](https://au-mynotebook.labarchives.com/share/Edwin%2520Tse/Nzg5LjF8MTUwOS82MDcvVHJlZU5vZGUvNDg3MjUwMjcwfDIwMDMuMQ==) and the [File Mirror on Github](https://github.com/OpenSourceMalaria/Series4/tree/master/Molecule%20Evaluations/2017%20Oct%20Dundee)
 
