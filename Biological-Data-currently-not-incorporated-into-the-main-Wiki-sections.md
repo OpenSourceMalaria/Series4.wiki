@@ -6,10 +6,6 @@ Once new biological data has been received on new compounds, the data will be pu
 
 [Feb 2017 Metabolic/Physchem Data from Monash](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/484)
 
-Dundee Jun 2018 potency evaluation [ELN link](https://au-mynotebook.labarchives.com/share/David%2520Smith%2520OSM/MTc2Ljh8MzAxNzEvMTM2L1RyZWVOb2RlLzI4NTM1NTQ3OTB8NDQ4Ljc5OTk5OTk5OTk5OTk1)
-------------------------
-![](https://github.com/OpenSourceMalaria/Series4/blob/master/Molecule%20Evaluations/Dundee%20Results%20150618.jpg)
-
 Dundee Dec 2017 potency evaluation [ELN link](https://au-mynotebook.labarchives.com/share/David%2520Smith%2520OSM/MTc2Ljh8MzAxNzEvMTM2L1RyZWVOb2RlLzI4NTM1NTQ3OTB8NDQ4Ljc5OTk5OTk5OTk5OTk1)
 ------------------------
 ![](https://github.com/OpenSourceMalaria/Series4/blob/master/Molecule%20Evaluations/Dundee%20December%20Results.jpg)
@@ -41,3 +37,5 @@ Below this line are biological evaluations that have been installed on the wiki,
 [2018 Feb Dundee Potency](https://au-mynotebook.labarchives.com/share/David%2520Smith%2520OSM/MjQ4LjN8MzAxNzEvMTkxL1RyZWVOb2RlLzc1OTA1MzMzMXw2MzAuMw==) and the [File Mirror on Github](https://github.com/OpenSourceMalaria/Series4/tree/master/Molecule%20Evaluations/2018%20Feb%20Dundee)
 
 [2018 Apr Dundee Potency](https://au-mynotebook.labarchives.com/share/David%2520Smith%2520OSM/MzgyLjJ8MzAxNzEvMjk0L1RyZWVOb2RlLzI0ODE1NzQ4NTF8OTcwLjE5OTk5OTk5OTk5OTk=) and the File Mirror on Github
+
+[2018 Jun Dundee Potency](https://au-mynotebook.labarchives.com/share/David%2520Smith%2520OSM/MTc2Ljh8MzAxNzEvMTM2L1RyZWVOb2RlLzI4NTM1NTQ3OTB8NDQ4Ljc5OTk5OTk5OTk5OTk1) and the [File Mirror on Github](https://github.com/OpenSourceMalaria/Series4/tree/master/Molecule%20Evaluations/2018%20Jun%20Dundee)
