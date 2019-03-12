@@ -10,4 +10,4 @@ Side chain transposition was investigated. The side-chain on the pyrazine ring w
 
 **Tele-substitution**
 
-<a href="url"><img src="https://github.com/OpenSourceMalaria/Series4/blob/master/Wiki%20Files/Tele%20substitution.png?raw=true" align="centre" height="500" ></a>
+<a href="url"><img src="https://github.com/OpenSourceMalaria/Series4/blob/master/Wiki%20Files/Tele%20substitution.png?raw=true" align="centre" height="400" ></a>
