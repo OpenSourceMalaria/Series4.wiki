@@ -22,10 +22,6 @@ Dundee Feb 2018 - [ELN link](https://au-mynotebook.labarchives.com/share/David%2
 ------------------------
 ![](https://user-images.githubusercontent.com/30584472/37860262-de1a8f8e-2f75-11e8-9f85-f6a94a002685.png)
 
-Dundee Oct 2017 potency evaluation
-------------------------
-![](https://raw.githubusercontent.com/OpenSourceMalaria/Series4/master/Wiki%20Files/Dundee%20Oct%202017.png)
-
 Dundee July 2017 potency evaluation
 ------------------------
 ![](https://raw.githubusercontent.com/OpenSourceMalaria/Series4/master/Wiki%20Files/Dundee%20July%202017.png)
@@ -47,3 +43,5 @@ Below this line are biological evaluations that have been installed on the wiki,
 [2016 June Syngene Potency](https://malaria.ourexperiment.org/biological_data/14142/Biological_Data_Received_from_Syngene.html) ([sent May 2016](https://malaria.ourexperiment.org/biological_data/14124/Compounds_Shipped_to_Syngene_May_2016.html)) [File Mirror on Github](https://github.com/OpenSourceMalaria/Series4/tree/master/Molecule%20Evaluations/2016%20May%20Syngene)
 
 [2016 Nov Dundee Potency](https://malaria.ourexperiment.org/biological_data/15741/Biological_Data_from_Dundee__November_2016_Compounds.html) and the [File Mirror on Github](https://github.com/OpenSourceMalaria/Series4/tree/master/Molecule%20Evaluations/2016%20Nov%20Dundee)
+
+[2017 Oct Dundee Potency](https://au-mynotebook.labarchives.com/share/Edwin%2520Tse/Nzg5LjF8MTUwOS82MDcvVHJlZU5vZGUvNDg3MjUwMjcwfDIwMDMuMQ==) and the [File Mirror on Github](https://github.com/OpenSourceMalaria/Series4/tree/master/Molecule%20Evaluations/2017%20Oct%20Dundee)
