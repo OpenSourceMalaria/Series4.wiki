@@ -16,6 +16,8 @@ Sets of (undergraduate-derived) compounds were evaluated in [2015](https://malar
 
 <a href="url"><img src="https://github.com/OpenSourceMalaria/Series4/blob/master/Wiki%20Files/Triazole%20Phenyl%20Subst.png" align="centre" height="300" ></a>
 
+<a href="url"><img src="https://github.com/OpenSourceMalaria/Series4/blob/master/Wiki%20Files/SSP%202017.png?raw=true" align="centre" height="300" ></a>
+
 A selection of benzylic alcohols were synthesised containing different substitution on the triazole ring. Once again, a paraphenyl-OCHF<sub>2</sub> group led to potency whereas interestingly, a phenyl substituent led to inactivity, 2-substituted pyridine displayed micromolar activity, again suggesting that substituted pyridines could be further explored. Both cyclic and acyclic aliphatic compounds were inactive.
 
 ![Sensitivity to different aromatic and aliphatic substituents](http://www.openwetware.org/images/b/bd/Benzylic_Alcohols.png)
