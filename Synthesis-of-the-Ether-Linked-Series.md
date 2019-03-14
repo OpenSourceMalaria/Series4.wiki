@@ -10,23 +10,17 @@ The union of the alcohol fragment with the chloro-intermediate was for a long ti
 
 A synthetic challenge was the efficiency of the oxidative cyclization to form the triazolopyrazine. There was much discussion of the use of oxidants such as PIDA and chloramine T (Overview GHI [206](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/206)) as well as the possibility that hydrazone isomers were cyclising at different rates (both Github Issue [97](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/97)).
 
-Some of the ether compounds contain a stereogenic centre in the benzylic position - structures are in the SAR section above, and the syntheses of these are dealt with below in the section of stereochemistry.
+Some of the ether compounds contain a stereogenic centre in the benzylic position - structures are in the SAR section above, and the syntheses of these are dealt with in the stereochemistry page of this wiki.
 
 ## Methods for attachment of the alcohol to the triazolopyrazine core
-Generally, we have used one of the following three methods for the SnAr reaction of attaching the alcohol fragment to the chlorotriazolopyrazine core.
+Generally, we have used one of the following three methods for the SnAr attachment of the alcohol fragment to the monochlorotriazolopyrazine core.
 
-### Method A - KOH and crown ether
-![](https://github.com/OpenSourceMalaria/Series4/blob/master/Wiki%20Files/KOH%20method.JPG)
+### Method A - KOH in crown ether + toluene
+![](https://github.com/OpenSourceMalaria/Series4/blob/master/Wiki%20Files/KOH%20method.JPG) [Representative ELN entry](https://au-mynotebook.labarchives.com/share/Edwin%2520Tse/NzczLjV8MTUwOS81OTUvVHJlZU5vZGUvMzA2MjkzNzA0NnwxOTYzLjU=)
 
-Representative example: [ELN](https://au-mynotebook.labarchives.com/share/Edwin%2520Tse/NzczLjV8MTUwOS81OTUvVHJlZU5vZGUvMzA2MjkzNzA0NnwxOTYzLjU=)
+### Method B - potassium tert-butoxide in 1,4 dioxane
+![](https://github.com/OpenSourceMalaria/Series4/blob/master/Wiki%20Files/tBuOK%20method.JPG)[Representative ELN entry](https://au-mynotebook.labarchives.com/share/Edwin%2520Tse/ODA2LjB8MTUwOS82MjAvVHJlZU5vZGUvMzUxOTMxNjc1MXwyMDQ2LjA=)
 
-### Method B - tert-Butoxide
-![](https://github.com/OpenSourceMalaria/Series4/blob/master/Wiki%20Files/tBuOK%20method.JPG)
-
-Representative example: [ELN](https://au-mynotebook.labarchives.com/share/Edwin%2520Tse/ODA2LjB8MTUwOS82MjAvVHJlZU5vZGUvMzUxOTMxNjc1MXwyMDQ2LjA=)
-
-### Method C - NaH
-![](https://github.com/OpenSourceMalaria/Series4/blob/master/Wiki%20Files/NaH%20method.JPG)
-
-Representative example: [ELN](https://au-mynotebook.labarchives.com/share/David%2520Smith%2520OSM/MjExLjl8MzAxNzEvMTYzL1RyZWVOb2RlLzE2Nzc4NDg0MDZ8NTM3Ljk=)
+### Method C - NaH in DMF
+![](https://github.com/OpenSourceMalaria/Series4/blob/master/Wiki%20Files/NaH%20method.JPG)[Representative ELN entry](https://au-mynotebook.labarchives.com/share/David%2520Smith%2520OSM/MjExLjl8MzAxNzEvMTYzL1RyZWVOb2RlLzE2Nzc4NDg0MDZ8NTM3Ljk=)
 
