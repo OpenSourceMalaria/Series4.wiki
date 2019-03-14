@@ -2,5 +2,5 @@
 
 Additionally, when OSM-W-7 was evaluated in the [aldehyde oxidase assay](https://github.com/OpenSourceMalaria/Series4/wiki/Aldehyde-Oxidase-Assay), the compound displayed moderate clearance, meaning the amide reversal did not prevent the molecule being a substrate for that enzyme (which was the original intent). Furthermore, OSM-W-7 also showed rapid clearance in a generalized HLM stability assay.
 
-<a href="url"><img src="https://github.com/OpenSourceMalaria/Series4/blob/master/Wiki%20Files/Files%20from%20Claire%20Littler/ReversedAmides_SAR_Update_Wiley.png" align="centre"></a>
-<a href="url"><img src="https://github.com/OpenSourceMalaria/Series4/blob/master/Wiki%20Files/Files%20from%20Claire%20Littler/MetabolicStability.PNG" align="centre"></a>
+<img src="https://github.com/OpenSourceMalaria/Series4/blob/master/Wiki%20Files/Files%20from%20Claire%20Littler/ReversedAmides_SAR_Update_Wiley.png" align="centre"> </img>
+<img src="https://github.com/OpenSourceMalaria/Series4/blob/master/Wiki%20Files/Files%20from%20Claire%20Littler/MetabolicStability.PNG" align="centre"> </img>
