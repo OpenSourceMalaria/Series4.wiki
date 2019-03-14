@@ -34,4 +34,4 @@ In an attempt to mitigate the potential metabolism in the ethyl chain it was rep
 
 <img src="https://github.com/OpenSourceMalaria/Series4/blob/master/Wiki%20Files/SAR%20Pyrazine%20Side%20Chain%20Phenolic.png" align="centre" width="700" > </img>
 
-<img src="https://github.com/OpenSourceMalaria/Series4/blob/master/Wiki%20Files/Chiral%20resolution.png" align="centre" height="150" > </img?
+<img src="https://github.com/OpenSourceMalaria/Series4/blob/master/Wiki%20Files/Chiral%20resolution.png" align="centre" height="150" > </img>
