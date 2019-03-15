@@ -31,6 +31,6 @@ The undesirability of these benzylic ethers was underscored by a further explora
 
 **SAR related to Ar-O side chains (i.e. phenolic)**
 
-In an attempt to mitigate the potential metabolism in the ethyl chain it was replaced by aromatic groups. A 2-naphthol substituent on the pyrazine ring showed reasonable potency (MMV670659, IC50 114 nM) but suffered from poor RLM stability _(Inherited, need the actual number)_. Hetero-analogs of 2-naphthol (e.g. indole, indazole, quinoline, chroman, benzisoxazole, quinazoline) exhibited reduced potency. Some substituted phenolates were metabolically more stable **in vitro** as well as _in vivo_ in rat, although with reduced potency. _(Inherited, need the actual numbers)_
+In an attempt to mitigate potential metabolic instability, A zero carbon spacer was tried. A 2-naphthol substituent on the pyrazine ring showed reasonable potency (MMV670659, IC50 114 nM) but suffered from poor RLM stability _(Inherited, need the actual number)_. Hetero-analogs of 2-naphthol (e.g. indole, indazole, quinoline, chroman, benzisoxazole, quinazoline) exhibited reduced potency. Some substituted phenolates were metabolically more stable **in vitro** as well as _in vivo_ in rat, although with reduced potency. _(Inherited, need the actual numbers)_
 
 <img src="https://github.com/OpenSourceMalaria/Series4/blob/master/Wiki%20Files/SAR%20Pyrazine%20Side%20Chain%20Phenolic.png" align="centre" width="700" > </img>
