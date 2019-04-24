@@ -2,6 +2,10 @@ A selection of series 4 molecules ( + the s3 singleton) were sent to the CO-ADD 
 
 ![yeastbacteriascreen](https://github.com/OpenSourceMalaria/Series4/blob/master/Molecule%20Evaluations/coadd_final.png)
 
+**Results are in (April 3rd 2019)**
+
+**Unfortunately all tested compounds didn't show inhibition higher than ~30%. All compounds have been tested at a fixed concentration of 32 ug/mL. Here is excel spreadsheet with results.**
+
 --------------------------------------------------------------------------------------------------					
 Internal ID 	|	SMILES	|	InChI	|	CnChI Key
 --	|	--	|	--	|	--
