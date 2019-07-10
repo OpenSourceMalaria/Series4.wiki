@@ -1,6 +1,6 @@
-A selection of series 4 molecules ( + the s3 singleton) were sent to the CO-ADD organisation for testing of possible antibacterial and anti-yeast activity as per https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/577
+A selection of series 4 molecules ( + the s3 singleton) were sent to the CO-ADD organization for testing of possible antibacterial and anti-yeast activity as per https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/577
 
-**Unfortunately all tested compounds didn't show inhibition higher than ~30%. All compounds have been tested at a fixed concentration of 32 ug/mL.**
+**Unfortunately all tested compounds didn't show inhibition higher than ~30%. All compounds were tested at a fixed concentration of 32 ug/mL.**
 
 ![yeastbacteriascreen](https://github.com/OpenSourceMalaria/Series4/blob/master/Molecule%20Evaluations/coadd_final.png)
 
