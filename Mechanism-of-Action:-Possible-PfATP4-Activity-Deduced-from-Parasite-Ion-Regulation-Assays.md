@@ -1,3 +1,22 @@
+# **PfATP4**
+
+## PfATP4
+
+_Plasmodium falciparum_ is an _intraerythrocytic_ (situated or occurring within the red blood cells) malaria parasite. On entering a red blood cell, the environment experienced by the parasite changes from high Na+ concentration and low K+ concentration (blood plasma) to the low [Na+] and high [K+] media of the cytosol. Around 12 hours after invasion, the parasite establishes itself in the host and develops 'new permeability pathways' for the influx of Na+ and efflux of K+, which in turn provide the energy required transport nutrients across it's membrane. The new permeability routes lead to a change in erythroyte cytosol environment so that the ratio of Na+/K+ is again reversed to mirror that of blood plasma. Despite the change surrounding the parasite, it manages to maintain a low cytosolic [Na+] concentration. The mechanism of Na+ homeostasis within the _Plasmodium falciparum_ parasite has been investigated by Prof. Kiaran Kirk's group at the Australian National University. Investigations by the Kirk lab have shown that the cation ATPase PfATP4 is responsible for maintaining low Na+ concentration in healthy parasites.
+
+_P. falciparum_ P-type cation-transporter ATPase 4, or PfATP4 is an integral parasite plasma membrane protein that was originally thought to be a Ca2+ pump. Current evidence suggests that PfATP4 is involved in [Na+] regulation. Currently, the structure of PfATP4 is unknown and Kirk's assays (measuring parasite [Na+]) are indirect measurements of postulated inhibition of PfATP4. Joseph DeRisi built a model of PfATP4 with KAE960 'docked in the presumptive sodium channel'. This is an example of a homology model, as it has been built using known structures of similar ion channels.
+
+Figure: Homology model of PfATP4 with docked compound by J. DeRisi and J. Horst
+
+<img src="https://raw.githubusercontent.com/OpenSourceMalaria/Series4/master/Wiki%20Files/PfATP4%20Homology%20Model.png" align="centre" height="500"> </img>
+
+## The Spiroindolones and KAE690 - 'Novartis Compounds' 
+Millions of compounds have been explored as a potential antimalarials as part of a concerted global effort to find new medicines to combat emerging resistance to existing drugs. Whole cell assays are an essential high throughput screening method for the identification of active compounds. [In 2010](https://onlinelibrary.wiley.com/doi/full/10.1111/mmi.12765), whole cell screening revealed a potent class of compounds, the _spiroindolones_, which were able to inhibit the growth of blood stage malaria parasites _in vitro_.
+
+Following a barrage of other _in vitro_ assays, one of the spirondolones, KAE690, was progressed to Phase II human clinical trials, where it was shown to be effective against uncomplicated _Plasmodium falciparum_ and _P. vivax_. Additionally, the drug was active in late stage gametocyte assays. The ability to inhibit gametocytes is highly prized in antimalarial candidates as gametocytes are the sexual form of the parasite transmitted back to the mosquito. Therefore, drugs that terminate gametocytes play an important role in breaking the cycle of transmission.
+
+KAE690 was next explored in drug pressure experiments. Microbial pathogens, such as plasmodium, are well known to develop resistance to drugs under prolonged exposure to medicines, both in laboratory experiments and in affected populations. Lab experiments can simulate the resistance developed in patients and also provide insight into the mechansims of resistance, which in turn can help to identify the mechanism of action of the therapeutic. Increasing concentrations of KAE609 were applied to particular parasite strain over the course of a few months. The amount of drug required to inhibit parasetemia by 50% (IC50), was found to increase, indicating that the parasite had developed some resistance to the drug. Genetic analysis showed that the 'resistant' parasite had several mutations in a gene located within it's plasma membrane, PfATP4.
+
 # **Mechanism of Action: Possible PfATP4 Activity Deduced from Parasite Ion Regulation Assays**
 
 The following five compounds inherited compounds were evaluated in parasite ion regulation assays in the [Kirk Laboratory](http://biology.anu.edu.au/research/labs/kirk-lab-membrane-transport-parasites) in 2013, with a subsequent set of seven compounds evaluated in 2014; the hypothesis is that PfATP4 is a Na<sup>+</sup> ATPase that exports Na<sup>+</sup> and imports H<sup>+</sup> (or equivalent) and that the effects of the compounds on Na<sup>+</sup> concentration and pH are attributable to inhibition of this activity. Structures, potency, metabolism/solubility and raw PfATP4 assay data are [here](http://malaria.ourexperiment.org/biological_data/7934/).
@@ -17,6 +36,8 @@ Following the synthesis of the 18 compounds for the [Frontrunners campaign](http
 ~92% of the 2016 data set shows correlation between potency and PfATP4 activity. **However**, the three compounds highlighted in red appear to not follow this trend, with them having activity in one assay but not the other.
 
 [PfATP4 is the apparent target of a number of different chemotypes](http://www.sciencedirect.com/science/article/pii/S2211320715300051).
+
+<img src="https://raw.githubusercontent.com/OpenSourceMalaria/Series4/master/Wiki%20Files/PfATP4%20chemotypes.png" align="centre" height="250"> </img>
 
 PfATP4 is implicated in the MoA of several other leading antimalarials in development: [the spiroindolone KAE609](http://www.sciencedirect.com/science/article/pii/S1931312813000358), the [pyrazoleamides](http://www.nature.com/ncomms/2014/141125/ncomms6521/full/ncomms6521.html), the [dihydroisoquinolone (+)-SJ-733](http://www.pnas.org/content/111/50/E5455) and various [aminopyrazoles](http://pubs.acs.org/doi/10.1021/cb500616x).
 A striking diversity of other compounds ([from the malaria box](http://onlinelibrary.wiley.com/doi/10.1111/mmi.12765/abstract)) behave in the same way ([summarised here](http://malaria.ourexperiment.org/the_osm_blog/11547/The_Mysterious_World_of_ATP4_Inhibitors.html)), leading to the question: is PfATP4 really the target?
