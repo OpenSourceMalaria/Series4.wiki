@@ -10,7 +10,7 @@ Figure: Homology model of PfATP4 with docked compound by J. DeRisi and J. Horst
 
 <img src="https://raw.githubusercontent.com/OpenSourceMalaria/Series4/master/Wiki%20Files/PfATP4%20Homology%20Model.png" align="centre" height="500"> </img>
 
-## KAE690/cipargamin- 'The Novartis Compound' 
+## KAE690 A.K.A Cipargamin- 'The Novartis Compound' 
 Millions of compounds have been explored as a potential antimalarials as part of a concerted global effort to find new medicines to combat emerging resistance to existing drugs. Whole cell assays are an essential high throughput screening method for the identification of active compounds. [In 2010](https://onlinelibrary.wiley.com/doi/full/10.1111/mmi.12765), whole cell screening revealed a potent class of compounds, the _spiroindolones_, which were able to inhibit the growth of blood stage malaria parasites _in vitro_.
 
 Following a barrage of other _in vitro_ assays, one of the spirondolones, KAE690, was progressed to Phase II human clinical trials, where it was shown to be effective against uncomplicated _Plasmodium falciparum_ and _P. vivax_. Additionally, the drug was active in late stage gametocyte assays. The ability to inhibit gametocytes is highly prized in antimalarial candidates as gametocytes are the sexual form of the parasite transmitted back to the mosquito. Therefore, drugs that terminate gametocytes play an important role in breaking the cycle of transmission.
