@@ -1,5 +1,7 @@
 Once new biological data has been received on new compounds, the data will be put here in the interim before it is incorporated into the relevant main Wiki section.
 
+[2019 July Dundee Potency](https://github.com/OpenSourceMalaria/Series4/issues/71) and the [File Mirror on Github](https://github.com/OpenSourceMalaria/Series4/tree/master/Molecule%20Evaluations/2019%20Jul%20Dundee)
+
 [July 2019 Metabolic/Physchem Data from Monash](https://github.com/OpenSourceMalaria/Series4/issues/72)
 
 [April 2018 hERG Data from VCI](https://github.com/OpenSourceMalaria/Series4/issues/37)
