@@ -49,7 +49,9 @@ Syngene-Kirk Correlation Nov 2016
 Syngene Nov 2016
 [Labtrove](https://malaria.ourexperiment.org/biological_data/15741/Biological_Data_from_Dundee__November_2016_Compounds.html)
 
+## **Theses**
 
+[Ed Tse's PhD Thesis](https://ses.library.usyd.edu.au/handle/2123/21896) - Open Source Malaria: Potent Triazolopyrazine-Based Antiplasmodium Agents that Probe an Important Mechanism of Action
 
 ## **Papers**
 
